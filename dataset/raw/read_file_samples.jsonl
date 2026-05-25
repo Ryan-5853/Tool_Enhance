@@ -1,0 +1,200 @@
+{"input": "帮我读取一下这个文件 /home/user/data.txt", "output": {"tool": "read_file", "parameters": {"path": "/home/user/data.txt"}}}
+{"input": "打开文件 /etc/config.yaml 看看内容", "output": {"tool": "read_file", "parameters": {"path": "/etc/config.yaml"}}}
+{"input": "把 /var/log/syslog 的内容显示出来", "output": {"tool": "read_file", "parameters": {"path": "/var/log/syslog"}}}
+{"input": "读一下当前目录下的notes.md", "output": {"tool": "read_file", "parameters": {"path": "notes.md"}}}
+{"input": "查看报告文件 ./reports/final.txt", "output": {"tool": "read_file", "parameters": {"path": "./reports/final.txt"}}}
+{"input": "帮我看看/home/user/文档/计划.docx里写了什么", "output": {"tool": "read_file", "parameters": {"path": "/home/user/文档/计划.docx"}}}
+{"input": "读取C:/Users/admin/桌面/说明.txt", "output": {"tool": "read_file", "parameters": {"path": "C:/Users/admin/桌面/说明.txt"}}}
+{"input": "给我读出这个路径：/usr/share/doc/python3/README", "output": {"tool": "read_file", "parameters": {"path": "/usr/share/doc/python3/README"}}}
+{"input": "显示文件内容，文件是 ~/.bashrc", "output": {"tool": "read_file", "parameters": {"path": "~/.bashrc"}}}
+{"input": "把 /tmp/log.txt 的内容打印出来吧", "output": {"tool": "read_file", "parameters": {"path": "/tmp/log.txt"}}}
+{"input": "帮我看看 /etc/passwd 文件里都有啥", "output": {"tool": "read_file", "parameters": {"path": "/etc/passwd"}}}
+{"input": "读取文件 /home/user/项目/代码/main.py", "output": {"tool": "read_file", "parameters": {"path": "/home/user/项目/代码/main.py"}}}
+{"input": "打开settings.json看看", "output": {"tool": "read_file", "parameters": {"path": "settings.json"}}}
+{"input": "你能帮我读取一下这个路径吗？/data/2024/sales.csv", "output": {"tool": "read_file", "parameters": {"path": "/data/2024/sales.csv"}}}
+{"input": "显示 /etc/hosts 的内容", "output": {"tool": "read_file", "parameters": {"path": "/etc/hosts"}}}
+{"input": "我想看看今天生成的日志，文件在 /var/log/nginx/access.log", "output": {"tool": "read_file", "parameters": {"path": "/var/log/nginx/access.log"}}}
+{"input": "帮我读取一下配置文件，路径是 /opt/app/config.ini", "output": {"tool": "read_file", "parameters": {"path": "/opt/app/config.ini"}}}
+{"input": "读一下当前工作目录下的README.md", "output": {"tool": "read_file", "parameters": {"path": "README.md"}}}
+{"input": "打开/home/user/Downloads/文档.txt，我要看里面的内容", "output": {"tool": "read_file", "parameters": {"path": "/home/user/Downloads/文档.txt"}}}
+{"input": "读取文件 ./src/app.js", "output": {"tool": "read_file", "parameters": {"path": "./src/app.js"}}}
+{"input": "帮我看看C盘根目录下的boot.ini", "output": {"tool": "read_file", "parameters": {"path": "C:/boot.ini"}}}
+{"input": "我需要读取 /etc/nginx/nginx.conf 的内容", "output": {"tool": "read_file", "parameters": {"path": "/etc/nginx/nginx.conf"}}}
+{"input": "把 /home/user/笔记.txt 显示出来", "output": {"tool": "read_file", "parameters": {"path": "/home/user/笔记.txt"}}}
+{"input": "请读取 /data/db/mongodb.log", "output": {"tool": "read_file", "parameters": {"path": "/data/db/mongodb.log"}}}
+{"input": "查看文件 /home/user/.ssh/known_hosts", "output": {"tool": "read_file", "parameters": {"path": "/home/user/.ssh/known_hosts"}}}
+{"input": "读取/home/user/document.txt", "output": {"tool": "read_file", "parameters": {"path": "/home/user/document.txt"}}}
+{"input": "把/etc/config.ini的内容发给我", "output": {"tool": "read_file", "parameters": {"path": "/etc/config.ini"}}}
+{"input": "打开那个日志文件", "output": {"tool": "read_file", "parameters": {"path": "log.txt"}}}
+{"input": "帮我看看myfile.txt里写了什么", "output": {"tool": "read_file", "parameters": {"path": "myfile.txt"}}}
+{"input": "读一下/data/report.pdf（我知道是文本，直接读内容）", "output": {"tool": "read_file", "parameters": {"path": "/data/report.pdf"}}}
+{"input": "显示当前目录下的readme.md", "output": {"tool": "read_file", "parameters": {"path": "readme.md"}}}
+{"input": "能帮我把桌面上的notes.txt调出来吗", "output": {"tool": "read_file", "parameters": {"path": "~/Desktop/notes.txt"}}}
+{"input": "看看那个配置文件，就是/etc/nginx/nginx.conf", "output": {"tool": "read_file", "parameters": {"path": "/etc/nginx/nginx.conf"}}}
+{"input": "读取一下项目根目录的package.json", "output": {"tool": "read_file", "parameters": {"path": "package.json"}}}
+{"input": "把./src/index.js的内容给我", "output": {"tool": "read_file", "parameters": {"path": "./src/index.js"}}}
+{"input": "我正在调试，帮我cat一下/tmp/error.log", "output": {"tool": "read_file", "parameters": {"path": "/tmp/error.log"}}}
+{"input": "能不能帮我把users.csv的第一行读出来", "output": {"tool": "read_file", "parameters": {"path": "users.csv"}}}
+{"input": "喂，看下那个备份文件backup_2023.sql", "output": {"tool": "read_file", "parameters": {"path": "backup_2023.sql"}}}
+{"input": "我好像忘了那个证书路径，就是/etc/ssl/certs/ca-certificates.crt，帮我看一下", "output": {"tool": "read_file", "parameters": {"path": "/etc/ssl/certs/ca-certificates.crt"}}}
+{"input": "我需要检查一下~/.bashrc里的别名，读一下", "output": {"tool": "read_file", "parameters": {"path": "~/.bashrc"}}}
+{"input": "把最近下载的data.json的内容展示给我", "output": {"tool": "read_file", "parameters": {"path": "data.json"}}}
+{"input": "读取文件/var/log/syslog（只要最后100行，不过我猜你只能读全部）", "output": {"tool": "read_file", "parameters": {"path": "/var/log/syslog"}}}
+{"input": "我有个笔记在~/Documents/ideas.txt，念一下", "output": {"tool": "read_file", "parameters": {"path": "~/Documents/ideas.txt"}}}
+{"input": "给我看看项目的.env.example", "output": {"tool": "read_file", "parameters": {"path": ".env.example"}}}
+{"input": "帮我打开/home/pi/python_script.py，我想看看循环部分", "output": {"tool": "read_file", "parameters": {"path": "/home/pi/python_script.py"}}}
+{"input": "读一下相对路径../shared/config.yaml", "output": {"tool": "read_file", "parameters": {"path": "../shared/config.yaml"}}}
+{"input": "把C盘下的boot.ini的内容给我（假设是Linux环境，但要路径）", "output": {"tool": "read_file", "parameters": {"path": "/boot.ini"}}}
+{"input": "哎，我那个下载的压缩包里的README有密码吗？你先帮我读一下/Downloads/archive/README.txt", "output": {"tool": "read_file", "parameters": {"path": "/Downloads/archive/README.txt"}}}
+{"input": "帮我看看你当前的工作目录下有没有一个叫test.txt的文件，有就读出来", "output": {"tool": "read_file", "parameters": {"path": "test.txt"}}}
+{"input": "我忘了昨天编辑的那个脚本位置了，大概是~/scripts/backup.sh，读一下", "output": {"tool": "read_file", "parameters": {"path": "~/scripts/backup.sh"}}}
+{"input": "帮我读一下这个文件", "output": {"tool": "read_file", "parameters": {"path": "/home/user/notes.txt"}}}
+{"input": "读取 /data/report.txt 的内容", "output": {"tool": "read_file", "parameters": {"path": "/data/report.txt"}}}
+{"input": "把那个config.json打开看看", "output": {"tool": "read_file", "parameters": {"path": "/etc/config.json"}}}
+{"input": "我想看看日志文件的内容", "output": {"tool": "read_file", "parameters": {"path": "/var/log/app.log"}}}
+{"input": "能不能帮我打开文档", "output": {"tool": "read_file", "parameters": {"path": "/home/user/document.txt"}}}
+{"input": "读一下今天的日记", "output": {"tool": "read_file", "parameters": {"path": "/home/user/diary/2025-04-06.txt"}}}
+{"input": "显示 /etc/passwd 文件内容", "output": {"tool": "read_file", "parameters": {"path": "/etc/passwd"}}}
+{"input": "帮我看看这个配置文件里写了什么", "output": {"tool": "read_file", "parameters": {"path": "/home/user/.config/settings.ini"}}}
+{"input": "读取 /project/code/main.py", "output": {"tool": "read_file", "parameters": {"path": "/project/code/main.py"}}}
+{"input": "把那个txt文件给我看看", "output": {"tool": "read_file", "parameters": {"path": "/home/user/file.txt"}}}
+{"input": "我想打开桌面的readme", "output": {"tool": "read_file", "parameters": {"path": "/home/user/Desktop/readme.txt"}}}
+{"input": "显示文件内容：/usr/local/bin/script.sh", "output": {"tool": "read_file", "parameters": {"path": "/usr/local/bin/script.sh"}}}
+{"input": "帮我读一下上周的会议纪要", "output": {"tool": "read_file", "parameters": {"path": "/home/user/meetings/上周_会议纪要.txt"}}}
+{"input": "读取 /opt/data/input.csv 的内容", "output": {"tool": "read_file", "parameters": {"path": "/opt/data/input.csv"}}}
+{"input": "把那个日志文件读出来", "output": {"tool": "read_file", "parameters": {"path": "/var/log/system.log"}}}
+{"input": "看看这个文件里写了啥", "output": {"tool": "read_file", "parameters": {"path": "/home/user/somefile"}}}
+{"input": "我想查看 /data/backup.sql 的内容", "output": {"tool": "read_file", "parameters": {"path": "/data/backup.sql"}}}
+{"input": "打开 /home/user/.bashrc", "output": {"tool": "read_file", "parameters": {"path": "/home/user/.bashrc"}}}
+{"input": "帮我读一下那个密码文件", "output": {"tool": "read_file", "parameters": {"path": "/home/user/passwords.txt"}}}
+{"input": "显示文档内容", "output": {"tool": "read_file", "parameters": {"path": "/home/user/document"}}}
+{"input": "把 /etc/hosts 的内容给我看", "output": {"tool": "read_file", "parameters": {"path": "/etc/hosts"}}}
+{"input": "我想看看这个文件的全部内容", "output": {"tool": "read_file", "parameters": {"path": "/home/user/unknown_file"}}}
+{"input": "读取 /project/data/raw.txt", "output": {"tool": "read_file", "parameters": {"path": "/project/data/raw.txt"}}}
+{"input": "帮我打开那个配置文件，我忘记路径了，应该在 /home/user 里", "output": {"tool": "read_file", "parameters": {"path": "/home/user/config"}}}
+{"input": "看看 /tmp/temp.log 里面有什么", "output": {"tool": "read_file", "parameters": {"path": "/tmp/temp.log"}}}
+{"input": "帮我读取当前目录下的data.txt文件", "output": {"tool": "read_file", "parameters": {"path": "data.txt"}}}
+{"input": "打开/home/user/report.pdf", "output": {"tool": "read_file", "parameters": {"path": "/home/user/report.pdf"}}}
+{"input": "把config.json的内容读给我听", "output": {"tool": "read_file", "parameters": {"path": "config.json"}}}
+{"input": "查看项目根目录的README.md", "output": {"tool": "read_file", "parameters": {"path": "README.md"}}}
+{"input": "我想读一下notes.txt文件", "output": {"tool": "read_file", "parameters": {"path": "notes.txt"}}}
+{"input": "把桌面上的日记.txt打开", "output": {"tool": "read_file", "parameters": {"path": "桌面/日记.txt"}}}
+{"input": "能不能帮我看看这个文档C:\\Users\\Admin\\document.docx", "output": {"tool": "read_file", "parameters": {"path": "C:\\Users\\Admin\\document.docx"}}}
+{"input": "读取/logs/error.log的内容", "output": {"tool": "read_file", "parameters": {"path": "/logs/error.log"}}}
+{"input": "帮我打开settings.yaml", "output": {"tool": "read_file", "parameters": {"path": "settings.yaml"}}}
+{"input": "喵，帮我看看这个文件~ /usr/share/dict/words", "output": {"tool": "read_file", "parameters": {"path": "/usr/share/dict/words"}}}
+{"input": "把刚刚下载的sample.txt读出来", "output": {"tool": "read_file", "parameters": {"path": "sample.txt"}}}
+{"input": "我需要查看服务器上的/etc/hosts文件", "output": {"tool": "read_file", "parameters": {"path": "/etc/hosts"}}}
+{"input": "读取备份文件backup_2024.sql", "output": {"tool": "read_file", "parameters": {"path": "backup_2024.sql"}}}
+{"input": "把这个ppt文件里的文字读出来：presentation.pptx", "output": {"tool": "read_file", "parameters": {"path": "presentation.pptx"}}}
+{"input": "我想读一下那个日志文件，路径是/var/log/syslog", "output": {"tool": "read_file", "parameters": {"path": "/var/log/syslog"}}}
+{"input": "打开temp.txt看看内容", "output": {"tool": "read_file", "parameters": {"path": "temp.txt"}}}
+{"input": "读取当前工作目录下的package.json", "output": {"tool": "read_file", "parameters": {"path": "package.json"}}}
+{"input": "把/home/user/Downloads/cheatsheet.pdf的内容显示出来", "output": {"tool": "read_file", "parameters": {"path": "/home/user/Downloads/cheatsheet.pdf"}}}
+{"input": "帮我读取一个文件，路径是./src/main.py", "output": {"tool": "read_file", "parameters": {"path": "./src/main.py"}}}
+{"input": "老铁，看看这个文件咋样：C:\\Projects\\app\\config.ini", "output": {"tool": "read_file", "parameters": {"path": "C:\\Projects\\app\\config.ini"}}}
+{"input": "我想检查一下日记.txt的内容，它放在我的文档里", "output": {"tool": "read_file", "parameters": {"path": "我的文档/日记.txt"}}}
+{"input": "读取/opt/app/data.json", "output": {"tool": "read_file", "parameters": {"path": "/opt/app/data.json"}}}
+{"input": "能不能把那个叫readme的文件打开？", "output": {"tool": "read_file", "parameters": {"path": "readme"}}}
+{"input": "查一下文件：/usr/local/bin/script.sh的内容", "output": {"tool": "read_file", "parameters": {"path": "/usr/local/bin/script.sh"}}}
+{"input": "我想看下这个pdf文件的内容：财务报表2024.pdf", "output": {"tool": "read_file", "parameters": {"path": "财务报表2024.pdf"}}}
+{"input": "帮我读一下这个文件 /home/user/notes.txt", "output": {"tool": "read_file", "parameters": {"path": "/home/user/notes.txt"}}}
+{"input": "读取文件内容：C:\\data\\report.pdf", "output": {"tool": "read_file", "parameters": {"path": "C:\\data\\report.pdf"}}}
+{"input": "打开我的日志文件 ./logs/2025-01.log", "output": {"tool": "read_file", "parameters": {"path": "./logs/2025-01.log"}}}
+{"input": "把 /etc/config.json 的内容给我看看", "output": {"tool": "read_file", "parameters": {"path": "/etc/config.json"}}}
+{"input": "读一下 test.txt", "output": {"tool": "read_file", "parameters": {"path": "test.txt"}}}
+{"input": "我想看看我的日记，位置在 D:/MyDocuments/diary.txt", "output": {"tool": "read_file", "parameters": {"path": "D:/MyDocuments/diary.txt"}}}
+{"input": "帮我查看一下那个python脚本 ~/scripts/hello.py", "output": {"tool": "read_file", "parameters": {"path": "~/scripts/hello.py"}}}
+{"input": "能帮我读一下当前目录下的README.md吗", "output": {"tool": "read_file", "parameters": {"path": "README.md"}}}
+{"input": "文件 /data/backup/settings.ini 的内容是啥", "output": {"tool": "read_file", "parameters": {"path": "/data/backup/settings.ini"}}}
+{"input": "读取 /var/log/syslog 前几行", "output": {"tool": "read_file", "parameters": {"path": "/var/log/syslog"}}}
+{"input": "给我显示一下那个下载的压缩包列表，不过先读一下 download_list.txt 吧", "output": {"tool": "read_file", "parameters": {"path": "download_list.txt"}}}
+{"input": "诶帮我看看我桌面上那个 resume.pdf 内容", "output": {"tool": "read_file", "parameters": {"path": "~/Desktop/resume.pdf"}}}
+{"input": "读取文件：/usr/share/applications/firefox.desktop", "output": {"tool": "read_file", "parameters": {"path": "/usr/share/applications/firefox.desktop"}}}
+{"input": "把 projects/notes.md 的内容显示出来", "output": {"tool": "read_file", "parameters": {"path": "projects/notes.md"}}}
+{"input": "我想读一下你们上次给我发的那个报告，路径是 ./reports/Q1_report.xlsx", "output": {"tool": "read_file", "parameters": {"path": "./reports/Q1_report.xlsx"}}}
+{"input": "打开文件 /tmp/errors.log 看看有什么错误", "output": {"tool": "read_file", "parameters": {"path": "/tmp/errors.log"}}}
+{"input": "读取这个文件：C:\\Users\\John\\Documents\\work\\计划表.txt", "output": {"tool": "read_file", "parameters": {"path": "C:\\Users\\John\\Documents\\work\\计划表.txt"}}}
+{"input": "把 /root/.bashrc 的内容给我", "output": {"tool": "read_file", "parameters": {"path": "/root/.bashrc"}}}
+{"input": "快帮我读一下这个配置文件：config.yaml", "output": {"tool": "read_file", "parameters": {"path": "config.yaml"}}}
+{"input": "读取 index.html 看看网页结构", "output": {"tool": "read_file", "parameters": {"path": "index.html"}}}
+{"input": "把 /mnt/usb/backup.sql 文件内容显示一下", "output": {"tool": "read_file", "parameters": {"path": "/mnt/usb/backup.sql"}}}
+{"input": "读一下我放在阿里云盘的那个文件？算了，本地有个 /home/user/data.csv 先读", "output": {"tool": "read_file", "parameters": {"path": "/home/user/data.csv"}}}
+{"input": "帮我看看这篇论文 PDF 内容，路径是 ./papers/paper.pdf", "output": {"tool": "read_file", "parameters": {"path": "./papers/paper.pdf"}}}
+{"input": "读一下文件：/opt/app/config.json 顺便告诉我里面有没有密码", "output": {"tool": "read_file", "parameters": {"path": "/opt/app/config.json"}}}
+{"input": "我想读取文档 /home/user/毕业论文.docx，但先帮我看看有没有权限", "output": {"tool": "read_file", "parameters": {"path": "/home/user/毕业论文.docx"}}}
+{"input": "帮我读取文件", "output": {"tool": "read_file", "parameters": {"path": ""}}}
+{"input": "打开 /etc/passwd 文件", "output": {"tool": "read_file", "parameters": {"path": "/etc/passwd"}}}
+{"input": "看看这个txt里面写了什么", "output": {"tool": "read_file", "parameters": {"path": "这个txt"}}}
+{"input": "读取C盘下的data.txt", "output": {"tool": "read_file", "parameters": {"path": "C:/data.txt"}}}
+{"input": "帮我查看messages.log的内容", "output": {"tool": "read_file", "parameters": {"path": "messages.log"}}}
+{"input": "把/home/user/report.pdf读一下", "output": {"tool": "read_file", "parameters": {"path": "/home/user/report.pdf"}}}
+{"input": "读文件 D:\\config.ini", "output": {"tool": "read_file", "parameters": {"path": "D:\\config.ini"}}}
+{"input": "显示README.md", "output": {"tool": "read_file", "parameters": {"path": "README.md"}}}
+{"input": "给我看看那个日志文件", "output": {"tool": "read_file", "parameters": {"path": "日志文件"}}}
+{"input": "读取当前目录下的app.js", "output": {"tool": "read_file", "parameters": {"path": "app.js"}}}
+{"input": "打开 /var/log/syslog 文件", "output": {"tool": "read_file", "parameters": {"path": "/var/log/syslog"}}}
+{"input": "帮我读一下这个文件", "output": {"tool": "read_file", "parameters": {"path": "这个文件"}}}
+{"input": "看看note.txt里写了啥", "output": {"tool": "read_file", "parameters": {"path": "note.txt"}}}
+{"input": "把 report.docx 的内容给我", "output": {"tool": "read_file", "parameters": {"path": "report.docx"}}}
+{"input": "读取/home/user/data.csv 然后我再做分析", "output": {"tool": "read_file", "parameters": {"path": "/home/user/data.csv"}}}
+{"input": "麻烦帮我看一下这个.py文件的内容", "output": {"tool": "read_file", "parameters": {"path": "这个.py文件"}}}
+{"input": "显示 test.txt 的全部内容", "output": {"tool": "read_file", "parameters": {"path": "test.txt"}}}
+{"input": "读取文件，路径是/tmp/temp.txt", "output": {"tool": "read_file", "parameters": {"path": "/tmp/temp.txt"}}}
+{"input": "把settings.json读出来", "output": {"tool": "read_file", "parameters": {"path": "settings.json"}}}
+{"input": "看看那个配置文件里面有什么", "output": {"tool": "read_file", "parameters": {"path": "配置文件"}}}
+{"input": "读取 C:\\Users\\admin\\文档\\workplan.md", "output": {"tool": "read_file", "parameters": {"path": "C:\\Users\\admin\\文档\\workplan.md"}}}
+{"input": "帮我看看这份合同的PDF内容", "output": {"tool": "read_file", "parameters": {"path": "合同的PDF"}}}
+{"input": "我忘了那个文件叫什么了，大概在桌面，帮我读一下", "output": {"tool": "read_file", "parameters": {"path": "桌面"}}}
+{"input": "读取./notes/diary.txt", "output": {"tool": "read_file", "parameters": {"path": "./notes/diary.txt"}}}
+{"input": "把/home/user/backup.sql的内容打印出来", "output": {"tool": "read_file", "parameters": {"path": "/home/user/backup.sql"}}}
+{"input": "读取文件 /home/user/data.txt", "output": {"tool": "read_file", "parameters": {"path": "/home/user/data.txt"}}}
+{"input": "帮我看下这个文件内容：/var/log/syslog", "output": {"tool": "read_file", "parameters": {"path": "/var/log/syslog"}}}
+{"input": "打开配置文件 /etc/nginx/nginx.conf", "output": {"tool": "read_file", "parameters": {"path": "/etc/nginx/nginx.conf"}}}
+{"input": "我想要读取桌面上那个report.txt", "output": {"tool": "read_file", "parameters": {"path": "~/Desktop/report.txt"}}}
+{"input": "读出 /docs/readme.md 的内容", "output": {"tool": "read_file", "parameters": {"path": "/docs/readme.md"}}}
+{"input": "查一下这个文件讲了啥：./data/summary.csv", "output": {"tool": "read_file", "parameters": {"path": "./data/summary.csv"}}}
+{"input": "帮我看看我的笔记文件 /home/user/notes/2025-01.md", "output": {"tool": "read_file", "parameters": {"path": "/home/user/notes/2025-01.md"}}}
+{"input": "显示 /tmp/error.log", "output": {"tool": "read_file", "parameters": {"path": "/tmp/error.log"}}}
+{"input": "读取本地文件 recent.txt", "output": {"tool": "read_file", "parameters": {"path": "recent.txt"}}}
+{"input": "诶帮我读一下那个代码文件 main.py", "output": {"tool": "read_file", "parameters": {"path": "main.py"}}}
+{"input": "我想看看刚刚下载的文档 /Downloads/manual.pdf 内容", "output": {"tool": "read_file", "parameters": {"path": "/Downloads/manual.pdf"}}}
+{"input": "看下这个文件：project/config.json，顺便帮我查下明天的天气", "output": {"tool": "read_file", "parameters": {"path": "project/config.json"}}}
+{"input": "读取 /var/www/html/index.html 的源代码", "output": {"tool": "read_file", "parameters": {"path": "/var/www/html/index.html"}}}
+{"input": "显示文件内容 backup.sql", "output": {"tool": "read_file", "parameters": {"path": "backup.sql"}}}
+{"input": "快点帮我读一下 /usr/share/nginx/html/404.html", "output": {"tool": "read_file", "parameters": {"path": "/usr/share/nginx/html/404.html"}}}
+{"input": "文件读取：/home/user/.bashrc", "output": {"tool": "read_file", "parameters": {"path": "/home/user/.bashrc"}}}
+{"input": "打开我的日记 ../diary/2025-03-15.txt", "output": {"tool": "read_file", "parameters": {"path": "../diary/2025-03-15.txt"}}}
+{"input": "看看这个路径下的文件内容 D:\\work\\report.docx", "output": {"tool": "read_file", "parameters": {"path": "D:\\work\\report.docx"}}}
+{"input": "读取 /etc/passwd 的内容", "output": {"tool": "read_file", "parameters": {"path": "/etc/passwd"}}}
+{"input": "给我看看这个脚本：/opt/scripts/deploy.sh", "output": {"tool": "read_file", "parameters": {"path": "/opt/scripts/deploy.sh"}}}
+{"input": "我需要读取 /home/user/important_data.txt", "output": {"tool": "read_file", "parameters": {"path": "/home/user/important_data.txt"}}}
+{"input": "显示文件 /mnt/shared/notes.txt", "output": {"tool": "read_file", "parameters": {"path": "/mnt/shared/notes.txt"}}}
+{"input": "帮我打开当前目录下的 todo.txt", "output": {"tool": "read_file", "parameters": {"path": "todo.txt"}}}
+{"input": "读取昨天的日志文件 logs/2025-04-09.log", "output": {"tool": "read_file", "parameters": {"path": "logs/2025-04-09.log"}}}
+{"input": "我想看下这个文件内容，路径是 /home/user/.vimrc", "output": {"tool": "read_file", "parameters": {"path": "/home/user/.vimrc"}}}
+{"input": "帮我看看这个文件的内容", "output": {"tool": "read_file", "parameters": {"path": "未知路径，用户未提供"}}}
+{"input": "读取/home/user/notes.txt", "output": {"tool": "read_file", "parameters": {"path": "/home/user/notes.txt"}}}
+{"input": "打开日志文件 /var/log/syslog", "output": {"tool": "read_file", "parameters": {"path": "/var/log/syslog"}}}
+{"input": "把那个配置文件读一下", "output": {"tool": "read_file", "parameters": {"path": "未知路径，用户未提供"}}}
+{"input": "帮我读一下report.pdf的内容", "output": {"tool": "read_file", "parameters": {"path": "report.pdf"}}}
+{"input": "诶，看看这个data.json里写了啥", "output": {"tool": "read_file", "parameters": {"path": "data.json"}}}
+{"input": "我刚刚下载了一个文件，叫readme.txt，你帮我读一下", "output": {"tool": "read_file", "parameters": {"path": "readme.txt"}}}
+{"input": "我需要读取/etc/hosts文件", "output": {"tool": "read_file", "parameters": {"path": "/etc/hosts"}}}
+{"input": "把桌面上那个python脚本的内容显示一下", "output": {"tool": "read_file", "parameters": {"path": "~/Desktop/脚本.py"}}}
+{"input": "看看~/Documents/letter.txt的内容", "output": {"tool": "read_file", "parameters": {"path": "~/Documents/letter.txt"}}}
+{"input": "帮我打开并显示这个文件：./src/main.js", "output": {"tool": "read_file", "parameters": {"path": "./src/main.js"}}}
+{"input": "我想看看昨天的日记，文件路径是/home/user/diary/2025-01-01.txt", "output": {"tool": "read_file", "parameters": {"path": "/home/user/diary/2025-01-01.txt"}}}
+{"input": "读一下配置，在/etc/nginx/nginx.conf", "output": {"tool": "read_file", "parameters": {"path": "/etc/nginx/nginx.conf"}}}
+{"input": "把那个文件的内容给我打出来，路径是C:\\Users\\admin\\test.txt", "output": {"tool": "read_file", "parameters": {"path": "C:\\Users\\admin\\test.txt"}}}
+{"input": "我忘了这个文件里写了什么，帮我读一下：docs/project_plan.docx", "output": {"tool": "read_file", "parameters": {"path": "docs/project_plan.docx"}}}
+{"input": "帮我看看这个路径下的文件内容：/opt/app/config.yaml", "output": {"tool": "read_file", "parameters": {"path": "/opt/app/config.yaml"}}}
+{"input": "你能读取这个文件吗：./data/input.csv", "output": {"tool": "read_file", "parameters": {"path": "./data/input.csv"}}}
+{"input": "请展示日志文件的内容：/var/log/nginx/error.log", "output": {"tool": "read_file", "parameters": {"path": "/var/log/nginx/error.log"}}}
+{"input": "把那个readme文件的内容告诉我，它就在当前目录下", "output": {"tool": "read_file", "parameters": {"path": "readme"}}}
+{"input": "打开/home/user/settings.ini，我需要检查配置", "output": {"tool": "read_file", "parameters": {"path": "/home/user/settings.ini"}}}
+{"input": "我下载了一个手册，文件名是manual.txt，帮我看看内容", "output": {"tool": "read_file", "parameters": {"path": "manual.txt"}}}
+{"input": "读取~/backup/old_data.sql", "output": {"tool": "read_file", "parameters": {"path": "~/backup/old_data.sql"}}}
+{"input": "帮我把服务器上的/tmp/test.log读出来", "output": {"tool": "read_file", "parameters": {"path": "/tmp/test.log"}}}
+{"input": "看看这个json文件里有什么：./config.json", "output": {"tool": "read_file", "parameters": {"path": "./config.json"}}}
+{"input": "读一下/root/secret.txt的内容，但不要告诉别人", "output": {"tool": "read_file", "parameters": {"path": "/root/secret.txt"}}}

@@ -1,0 +1,200 @@
+{"input": "帮我调试一下这段代码，它总是报错", "output": {"tool": "debug_code", "parameters": {"code": "print('hello')", "error_message": "SyntaxError"}}}
+{"input": "这段Python代码哪里有bug？", "output": {"tool": "debug_code", "parameters": {"code": "for i in range(10)\n    print(i)", "language": "Python"}}}
+{"input": "JavaScript代码出错了，帮忙看看", "output": {"tool": "debug_code", "parameters": {"code": "function add(a,b) { return a+b } console.log(add(1)", "language": "JavaScript"}}}
+{"input": "我写了个C++程序，编译报错说未定义引用", "output": {"tool": "debug_code", "parameters": {"code": "int main() { std::cout << \"hi\"; }", "language": "C++", "error_message": "undefined reference to `std::cout'"}}}
+{"input": "快来救救我的代码，报了个TypeError", "output": {"tool": "debug_code", "parameters": {"code": "x = '1' + 2", "error_message": "TypeError"}}}
+{"input": "这个Java类为什么不能编译？", "output": {"tool": "debug_code", "parameters": {"code": "public class Test { public static void main(String[] args) { System.out.println(\"test\" } }", "language": "Java"}}}
+{"input": "帮我debug一下这段递归，栈溢出了", "output": {"tool": "debug_code", "parameters": {"code": "def fib(n): return fib(n-1) + fib(n-2)", "error_message": "RecursionError"}}}
+{"input": "看看我的Go代码哪里有问题", "output": {"tool": "debug_code", "parameters": {"code": "package main\nimport \"fmt\"\nfunc main() { fmt.Println(\"hello\" }", "language": "Go"}}}
+{"input": "Ruby代码运行报错，说未定义方法", "output": {"tool": "debug_code", "parameters": {"code": "puts \"hello\"\nputs to_s", "language": "Ruby", "error_message": "undefined method `to_s'"}}}
+{"input": "这个Shell脚本怎么一直报错？", "output": {"tool": "debug_code", "parameters": {"code": "echo hello\n$var = 1", "language": "Shell"}}}
+{"input": "PHP的语法错误，帮我修一下", "output": {"tool": "debug_code", "parameters": {"code": "<?php echo 'hello'; ?>", "language": "PHP", "error_message": "Parse error"}}}
+{"input": "C#代码有bug，运行时报空引用异常", "output": {"tool": "debug_code", "parameters": {"code": "string s = null; Console.WriteLine(s.Length);", "language": "C#", "error_message": "NullReferenceException"}}}
+{"input": "帮我看看这段Swift代码为什么崩溃", "output": {"tool": "debug_code", "parameters": {"code": "let arr = [1,2,3]\nprint(arr[5])", "language": "Swift"}}}
+{"input": "Kotlin代码报错：Unresolved reference", "output": {"tool": "debug_code", "parameters": {"code": "fun main() { println(x) }", "language": "Kotlin", "error_message": "Unresolved reference: x"}}}
+{"input": "TypeScript类型错误，帮忙修复", "output": {"tool": "debug_code", "parameters": {"code": "let x: number = 'hello'", "language": "TypeScript"}}}
+{"input": "Rust编译器说borrow checker问题", "output": {"tool": "debug_code", "parameters": {"code": "let s = String::from(\"hello\"); let r = &s; drop(s); println!(\"{}\", r);", "language": "Rust", "error_message": "cannot borrow `s` as immutable because it is also borrowed as mutable"}}}
+{"input": "这段Perl代码有语法问题吗？", "output": {"tool": "debug_code", "parameters": {"code": "print \"hello\"", "language": "Perl"}}}
+{"input": "帮我调试一下这段Python代码，一直报KeyError", "output": {"tool": "debug_code", "parameters": {"code": "d = {'a':1}\nprint(d['b'])", "language": "Python", "error_message": "KeyError"}}}
+{"input": "JavaScript的异步代码出bug了，帮忙看看", "output": {"tool": "debug_code", "parameters": {"code": "async function foo() { await Promise.resolve() } foo().then(() => console.log('done'))", "language": "JavaScript"}}}
+{"input": "这个C语言程序segfault了", "output": {"tool": "debug_code", "parameters": {"code": "#include <stdio.h>\nint main() { int *p = NULL; *p = 1; }", "language": "C", "error_message": "Segmentation fault"}}}
+{"input": "帮我修复一下SQL查询的错误", "output": {"tool": "debug_code", "parameters": {"code": "SELECT * FROM users WHERE id = '1'", "language": "SQL", "error_message": "syntax error"}}}
+{"input": "这个MATLAB代码怎么运行不对？", "output": {"tool": "debug_code", "parameters": {"code": "x = [1 2 3]; y = x + 1;", "language": "MATLAB"}}}
+{"input": "R语言代码报错，说找不到对象", "output": {"tool": "debug_code", "parameters": {"code": "print(a)", "language": "R", "error_message": "object 'a' not found"}}}
+{"input": "帮我debug一下这个HTML+JavaScript的小程序", "output": {"tool": "debug_code", "parameters": {"code": "<!DOCTYPE html><html><body><script>alert('hi'</script></body></html>", "language": "HTML"}}}
+{"input": "这段Python代码逻辑有bug，帮我找找", "output": {"tool": "debug_code", "parameters": {"code": "def add(a,b): return a - b\nprint(add(1,2))"}}}
+{"input": "Java的NullPointerException，怎么解决？", "output": {"tool": "debug_code", "parameters": {"code": "String s = null; s.length();", "language": "Java", "error_message": "NullPointerException"}}}
+{"input": "帮我看看这个Flutter代码为什么报错", "output": {"tool": "debug_code", "parameters": {"code": "import 'package:flutter/material.dart';\nvoid main() { runApp(Text('hello')); }", "language": "Dart"}}}
+{"input": "Django视图函数有bug，帮忙调试", "output": {"tool": "debug_code", "parameters": {"code": "def view(request): return HttpResponse('hello')", "language": "Python"}}}
+{"input": "Node.js代码报错：Cannot find module", "output": {"tool": "debug_code", "parameters": {"code": "const fs = require('fs'); fs.readFileSync('test.txt');", "language": "JavaScript", "error_message": "Cannot find module 'fs'"}}}
+{"input": "这个C++的vector越界了", "output": {"tool": "debug_code", "parameters": {"code": "#include <vector>\nint main() { std::vector<int> v(3); v[10] = 1; }", "language": "C++"}}}
+{"input": "帮我调试一下这个Python的生成器表达式", "output": {"tool": "debug_code", "parameters": {"code": "gen = (x for x in range(10))\nprint(gen[0])", "language": "Python"}}}
+{"input": "这个CSS代码不起作用，帮忙看看", "output": {"tool": "debug_code", "parameters": {"code": ".class { color: red; }", "language": "CSS"}}}
+{"input": "我的Vue组件报错，说模板编译错误", "output": {"tool": "debug_code", "parameters": {"code": "<template><div>{{ message }}</div></template><script>export default { data() { return { message: 'hello' } } }</script>", "language": "JavaScript", "error_message": "Template compilation error"}}}
+{"input": "帮我debug一下这个正则表达式", "output": {"tool": "debug_code", "parameters": {"code": "re.compile('[')", "language": "Python", "error_message": "unterminated character set"}}}
+{"input": "这个Bash脚本中的数组语法对吗？", "output": {"tool": "debug_code", "parameters": {"code": "arr=(1 2 3)\necho ${arr[0]}", "language": "Bash"}}}
+{"input": "Lua代码报错：attempt to index a nil value", "output": {"tool": "debug_code", "parameters": {"code": "local t = nil; print(t.x)", "language": "Lua", "error_message": "attempt to index a nil value"}}}
+{"input": "Haskell的类型错误，怎么改？", "output": {"tool": "debug_code", "parameters": {"code": "add :: Int -> Int -> Int\nadd x y = x ++ y", "language": "Haskell"}}}
+{"input": "Scala代码编译失败，说类型不匹配", "output": {"tool": "debug_code", "parameters": {"code": "val x: Int = \"hello\"", "language": "Scala", "error_message": "type mismatch"}}}
+{"input": "Flutter的Widget树有什么问题？", "output": {"tool": "debug_code", "parameters": {"code": "Column(children: [Text('a'), Text('b')])", "language": "Dart"}}}
+{"input": "这个Python的pip安装脚本报错", "output": {"tool": "debug_code", "parameters": {"code": "import subprocess; subprocess.run(['pip', 'install', 'numpy'])", "error_message": "PermissionError"}}}
+{"input": "帮我修一下这个for循环，死循环了", "output": {"tool": "debug_code", "parameters": {"code": "i=0; while True: i+=1", "language": "Python"}}}
+{"input": "这个JSON解析代码什么毛病？", "output": {"tool": "debug_code", "parameters": {"code": "const data = JSON.parse('{a:1}')", "language": "JavaScript", "error_message": "Unexpected token a"}}}
+{"input": "Python的装饰器用错了，帮忙看看", "output": {"tool": "debug_code", "parameters": {"code": "@decorator\n@decorator\ndef f(): pass", "language": "Python"}}}
+{"input": "帮我调试一下这个React Hooks的无限循环", "output": {"tool": "debug_code", "parameters": {"code": "function App() { const [state, setState] = useState(0); useEffect(() => setState(state+1), [state]); return null; }", "language": "JavaScript"}}}
+{"input": "C#的LINQ查询哪里错了？", "output": {"tool": "debug_code", "parameters": {"code": "var list = new List<int>{1,2,3}; var q = from x in list where x > 5 select x;", "language": "C#"}}}
+{"input": "这个汇编代码有语法错误吗？", "output": {"tool": "debug_code", "parameters": {"code": "mov eax, 1\nret", "language": "Assembly"}}}
+{"input": "帮我检查一下这个Ruby on Rails的模型关联", "output": {"tool": "debug_code", "parameters": {"code": "class User < ApplicationRecord\n  has_many :posts\nend", "language": "Ruby"}}}
+{"input": "Python的import报错：ModuleNotFoundError", "output": {"tool": "debug_code", "parameters": {"code": "import non_existent_module", "language": "Python", "error_message": "ModuleNotFoundError"}}}
+{"input": "这个php的数组遍历怎么不工作？", "output": {"tool": "debug_code", "parameters": {"code": "$arr = [1,2,3]; foreach($arr as $v) { echo $v; }", "language": "PHP"}}}
+{"input": "Swift的强制解包导致了崩溃", "output": {"tool": "debug_code", "parameters": {"code": "let s: String? = nil; print(s!)", "language": "Swift", "error_message": "Fatal error: Unexpectedly found nil while unwrapping an Optional value"}}}
+{"input": "我的Python代码报错了，帮我看看哪里有问题", "output": {"tool": "debug_code", "parameters": {"code": "def add(a, b):\n    return a + b\nprint(add(1))", "language": "python", "error_message": "TypeError: add() missing 1 required positional argument: 'b'"}}}
+{"input": "这段JS代码怎么不工作？", "output": {"tool": "debug_code", "parameters": {"code": "let x = 10;\nconsole.log(x + y);", "language": "javascript", "error_message": "ReferenceError: y is not defined"}}}
+{"input": "帮我debug一下这个C程序，它一直段错误", "output": {"tool": "debug_code", "parameters": {"code": "#include <stdio.h>\nint main() {\n    int *p = NULL;\n    *p = 5;\n    return 0;\n}", "language": "c", "error_message": "Segmentation fault (core dumped)"}}}
+{"input": "诶，我写的这个循环怎么不停啊？", "output": {"tool": "debug_code", "parameters": {"code": "while True:\n    print('hello')", "language": "python", "error_message": ""}}}
+{"input": "能不能帮我查查北京天气，顺便调试下这个前端代码？", "output": {"tool": "debug_code", "parameters": {"code": "<div onclick='alert()'>Click</div>", "language": "html", "error_message": "alert() not defined"}}}
+{"input": "修一下我的Java代码，数组越界了", "output": {"tool": "debug_code", "parameters": {"code": "int[] arr = {1,2,3};\nfor(int i=0; i<=3; i++) System.out.println(arr[i]);", "language": "java", "error_message": "ArrayIndexOutOfBoundsException"}}}
+{"input": "刚写的Go代码编译错误：undefined: fmt", "output": {"tool": "debug_code", "parameters": {"code": "package main\nfunc main() {\n    fmt.Println(\"hello\")\n}", "language": "go", "error_message": "undefined: fmt"}}}
+{"input": "这个Ruby脚本运行出错了，帮我看看", "output": {"tool": "debug_code", "parameters": {"code": "def divide(a,b)\n  a / b\nend\nputs divide(10,0)", "language": "ruby", "error_message": "divided by 0 (ZeroDivisionError)"}}}
+{"input": "下周要出差去上海，先帮我把这个PHP bug修了", "output": {"tool": "debug_code", "parameters": {"code": "<?php\n$result = 10 / 0;\necho $result;\n?>", "language": "php", "error_message": "Division by zero"}}}
+{"input": "帮我搜索一下最新的AI新闻，然后调试这个Python脚本", "output": {"tool": "debug_code", "parameters": {"code": "import requests\nr = requests.get('https://api.example.com')\nprint(r.data)", "language": "python", "error_message": "AttributeError: 'Response' object has no attribute 'data'"}}}
+{"input": "这段代码逻辑有问题，不会报错但结果不对", "output": {"tool": "debug_code", "parameters": {"code": "def factorial(n):\n    if n == 0:\n        return 1\n    else:\n        return n * factorial(n-2)  # bug: n-2 instead of n-1", "language": "python", "error_message": ""}}}
+{"input": "能帮我看看这个C++代码为什么死循环吗？", "output": {"tool": "debug_code", "parameters": {"code": "#include <iostream>\nint main() {\n    int i=0;\n    while(i<10) {\n        std::cout << i;\n        // i++ is missing\n    }\n    return 0;\n}", "language": "cpp", "error_message": ""}}}
+{"input": "我刚写的计算器程序，输入负数就崩溃", "output": {"tool": "debug_code", "parameters": {"code": "def sqrt(x):\n    return x**0.5\nprint(sqrt(-1))", "language": "python", "error_message": "ValueError: math domain error"}}}
+{"input": "帮我查查今天的空气质量，顺便修复这个SQL查询", "output": {"tool": "debug_code", "parameters": {"code": "SELECT * FROM users WHERE id = '1 OR 1=1';", "language": "sql", "error_message": "SQL injection vulnerability"}}}
+{"input": "这个Rust代码编译不过，borrow checker问题", "output": {"tool": "debug_code", "parameters": {"code": "fn main() {\n    let s = String::from(\"hello\");\n    let r = &s;\n    drop(s);\n    println!(\"{}\", r);\n}", "language": "rust", "error_message": "cannot move out of `s` because it is borrowed"}}}
+{"input": "k8s deployment yaml报语法错误", "output": {"tool": "debug_code", "parameters": {"code": "apiVersion: apps/v1\nkind: Deployment\nmetadata:\n  name: myapp\nspec:\n  replicas: 3\n  selector:\n    matchLabels:\n      app: myapp\n  template:\n    metadata:\n      labels:\n        app: myapp\n    spec:\n      containers:\n      - name: myapp\n        image: nginx:latest\n        ports:\n        - containerPort: 80\n        env:\n        - name: FOO\n          value: bar\n          # missing value?", "language": "yaml", "error_message": "mapping values are not allowed here"}}}
+{"input": "帮我调一下这个React组件，它不渲染", "output": {"tool": "debug_code", "parameters": {"code": "function App() {\n  const [count, setCount] = useState(0);\n  return <div>{count}</div>;\n}", "language": "javascript", "error_message": "'useState' is not defined"}}}
+{"input": "这个Dockerfile构建失败，说找不到文件", "output": {"tool": "debug_code", "parameters": {"code": "FROM node:14\nWORKDIR /app\nCOPY package.json .\nRUN npm install\nCOPY . .\nCMD [\"node\", \"index.js\"]", "language": "dockerfile", "error_message": "COPY failed: file not found in build context"}}}
+{"input": "我的机器学习模型训练loss是NaN", "output": {"tool": "debug_code", "parameters": {"code": "import torch\nx = torch.tensor([1.0], requires_grad=True)\ny = torch.log(x)  # log(0) will cause NaN if x becomes 0\nloss = y.mean()\nloss.backward()", "language": "python", "error_message": "Loss is NaN"}}}
+{"input": "帮我debug这个递归函数，它栈溢出了", "output": {"tool": "debug_code", "parameters": {"code": "def foo():\n    foo()\nfoo()", "language": "python", "error_message": "RecursionError: maximum recursion depth exceeded"}}}
+{"input": "这段代码在我电脑上跑没问题，服务器上就报错", "output": {"tool": "debug_code", "parameters": {"code": "import os\nos.path.join('data', 'file.txt')", "language": "python", "error_message": "FileNotFoundError: [Errno 2] No such file or directory"}}}
+{"input": "能帮我检查一下这个JavaScript的==和===混用问题吗？", "output": {"tool": "debug_code", "parameters": {"code": "if (1 == '1') { console.log('true'); }", "language": "javascript", "error_message": ""}}}
+{"input": "帮我翻译这段中文到英文，然后调试这个代码", "output": {"tool": "debug_code", "parameters": {"code": "print('hello world')\nprint(1/0)", "language": "python", "error_message": "ZeroDivisionError"}}}
+{"input": "我刚写了个爬虫，但是一直拿不到数据", "output": {"tool": "debug_code", "parameters": {"code": "import requests\nr = requests.get('https://httpbin.org/status/404')\nif r.status_code == 200:\n    print(r.text)", "language": "python", "error_message": "Status code 404"}}}
+{"input": "这个shell脚本报错 syntax error near unexpected token", "output": {"tool": "debug_code", "parameters": {"code": "#!/bin/bash\nfor i in 1 2 3\ndo\n  echo $i\ndone\nif [ $i -eq 3 ] then\n  echo 'done'\nfi", "language": "bash", "error_message": "syntax error near unexpected token `then'"}}}
+{"input": "帮我看看这个TypeScript类型错误", "output": {"tool": "debug_code", "parameters": {"code": "let x: number = 'hello';", "language": "typescript", "error_message": "Type 'string' is not assignable to type 'number'."}}}
+{"input": "这个Python多线程程序有死锁，帮我查一下", "output": {"tool": "debug_code", "parameters": {"code": "import threading\nlock = threading.Lock()\ndef f():\n    lock.acquire()\n    lock.acquire()  # deadlock\n    lock.release()\nt = threading.Thread(target=f)\nt.start()\nt.join()", "language": "python", "error_message": "Thread deadlock"}}}
+{"input": "帮我debug一个C#的NullReferenceException", "output": {"tool": "debug_code", "parameters": {"code": "string s = null;\nConsole.WriteLine(s.Length);", "language": "csharp", "error_message": "NullReferenceException"}}}
+{"input": "这个Vue模板渲染不出来，也没报错", "output": {"tool": "debug_code", "parameters": {"code": "<template>\n  <div>{{ message }}</div>\n</template>\n<script>\nexport default {\n  data() {\n    return {\n      msg: 'hello'  // property name mismatch\n    }\n  }\n}\n</script>", "language": "vue", "error_message": ""}}}
+{"input": "帮我调一下这个Python的异步代码，它不等待", "output": {"tool": "debug_code", "parameters": {"code": "import asyncio\nasync def foo():\n    print('start')\n    await asyncio.sleep(1)\n    print('end')\nasyncio.run(foo())\nprint('done')", "language": "python", "error_message": "Possible unawaited coroutine"}}}
+{"input": "这个正则表达式写错了，匹配不到", "output": {"tool": "debug_code", "parameters": {"code": "import re\npattern = r'[a-z]+'\ntext = 'Hello'\nprint(re.findall(pattern, text))", "language": "python", "error_message": ""}}}
+{"input": "帮我看看这个CSS样式为什么不生效", "output": {"tool": "debug_code", "parameters": {"code": "<style>\n#myid {\n  color: red;\n}\n.myclass {\n  color: blue;\n}\n</style>\n<div id='myid' class='myclass'>text</div>", "language": "css", "error_message": "Styles conflict"}}}
+{"input": "这个Linux内核模块编译报错", "output": {"tool": "debug_code", "parameters": {"code": "#include <linux/module.h>\n#include <linux/kernel.h>\nint init_module(void) {\n    printk(KERN_INFO \"Hello\\n\");\n    return 0;\n}\nvoid cleanup_module(void) {\n    printk(KERN_INFO \"Goodbye\\n\");\n}", "language": "c", "error_message": "error: implicit declaration of function 'printk'"}}}
+{"input": "帮我调试一下这个Flask API，返回500错误", "output": {"tool": "debug_code", "parameters": {"code": "from flask import Flask\napp = Flask(__name__)\n@app.route('/')\ndef index():\n    return 1/0\nif __name__ == '__main__':\n    app.run()", "language": "python", "error_message": "ZeroDivisionError"}}}
+{"input": "这个Solidity合约有重入漏洞，帮我检查", "output": {"tool": "debug_code", "parameters": {"code": "pragma solidity ^0.8.0;\ncontract Bank {\n    mapping(address => uint) balances;\n    function withdraw(uint amount) public {\n        require(balances[msg.sender] >= amount);\n        payable(msg.sender).transfer(amount);\n        balances[msg.sender] -= amount;\n    }\n}", "language": "solidity", "error_message": "Reentrancy vulnerability"}}}
+{"input": "这个SQL查询太慢了，帮我看看是不是索引问题", "output": {"tool": "debug_code", "parameters": {"code": "SELECT * FROM orders WHERE order_date > '2023-01-01' AND status = 'pending';", "language": "sql", "error_message": "Slow query (full table scan)"}}}
+{"input": "我的Ansible playbook报错了", "output": {"tool": "debug_code", "parameters": {"code": "- hosts: all\n  tasks:\n    - name: Install package\n      apt:\n        name: nginx\n        state: present\n      become: yes", "language": "yaml", "error_message": "ERROR! 'apt' is not a valid attribute for a Task"}}}
+{"input": "帮我调试这个TensorFlow模型训练崩溃问题", "output": {"tool": "debug_code", "parameters": {"code": "import tensorflow as tf\nmodel = tf.keras.Sequential([\n    tf.keras.layers.Dense(10, activation='relu', input_shape=(784,)),\n    tf.keras.layers.Dense(10, activation='softmax')\n])\nmodel.compile(optimizer='sgd', loss='mse')\nmodel.fit(x_train, y_train, epochs=100)", "language": "python", "error_message": "Shape mismatch: expected (None, 10) got (None, 1)"}}}
+{"input": "这个Swift代码编译报错，不能使用可选绑定", "output": {"tool": "debug_code", "parameters": {"code": "let name: String? = \"John\"\nif let name = name {\n    print(\"Hello \\(name)\")\n}", "language": "swift", "error_message": "Cannot use optional binding with non-optional type 'String?'"}}}
+{"input": "帮我查下今天纽约天气，然后修一下这个Java空指针", "output": {"tool": "debug_code", "parameters": {"code": "String s = null;\nSystem.out.println(s.length());", "language": "java", "error_message": "NullPointerException"}}}
+{"input": "这个Lua脚本执行时报错：attempt to index a nil value", "output": {"tool": "debug_code", "parameters": {"code": "local t = nil\nprint(t.x)", "language": "lua", "error_message": "attempt to index a nil value (global 't')"}}}
+{"input": "帮我修复这个Ruby on Rails的安全漏洞", "output": {"tool": "debug_code", "parameters": {"code": "def search\n  @results = Product.where(\"name = '#{params[:q]}'\")\nend", "language": "ruby", "error_message": "SQL injection vulnerability"}}}
+{"input": "这个Powershell脚本运行特别慢", "output": {"tool": "debug_code", "parameters": {"code": "$items = Get-ChildItem -Recurse\nforeach ($item in $items) {\n    if ($item.Length -gt 1MB) {\n        Write-Host $item.FullName\n    }\n}", "language": "powershell", "error_message": "Performance: pipeline vs foreach"}}}
+{"input": "帮我调试这个Makefile，它总是重新编译所有文件", "output": {"tool": "debug_code", "parameters": {"code": "CC=gcc\nCFLAGS=-Wall\n%.o: %.c\n\t$(CC) $(CFLAGS) -c $< -o $@\nprogram: main.o utils.o\n\t$(CC) $^ -o $@\n.PHONY: clean\nclean:\n\trm -f *.o program", "language": "makefile", "error_message": "Missing prerequisites"}}}
+{"input": "这个Perl脚本报错：Global symbol requires explicit package name", "output": {"tool": "debug_code", "parameters": {"code": "use strict;\nmy $x = 10;\nprint $x + $y;", "language": "perl", "error_message": "Global symbol \"$y\" requires explicit package name"}}}
+{"input": "刚写的Haskell代码编译不过，类型推断错误", "output": {"tool": "debug_code", "parameters": {"code": "add :: Int -> Int -> Int\nadd x y = x + y\nmain = print (add 1 \"hello\")", "language": "haskell", "error_message": "Couldn't match expected type 'Int' with actual type '[Char]'"}}}
+{"input": "这个Elixir的GenServer crash了，帮我看看", "output": {"tool": "debug_code", "parameters": {"code": "defmodule MyServer do\n  use GenServer\n  def init(_) do\n    {:ok, %{}}\n  end\n  def handle_call(:crash, _from, state) do\n    raise \"boom\"\n  end\nend", "language": "elixir", "error_message": "GenServer crashed with reason: boom"}}}
+{"input": "帮我调试这个ARM汇编代码的segfault", "output": {"tool": "debug_code", "parameters": {"code": ".global _start\n_start:\n    mov r0, #1\n    mov r7, #1\n    swi 0", "language": "assembly", "error_message": "Segmentation fault"}}}
+{"input": "这个Verilog代码仿真波形不对", "output": {"tool": "debug_code", "parameters": {"code": "module counter(input clk, output reg [3:0] q);\nalways @(posedge clk) begin\n    q <= q + 1;\nend\nendmodule", "language": "verilog", "error_message": "Reset not implemented"}}}
+{"input": "帮我查一下洛杉矶天气预报，然后调试这个Python的lambda函数", "output": {"tool": "debug_code", "parameters": {"code": "lambda x: x + \"1\" if x == 1 else x", "language": "python", "error_message": "TypeError: can only concatenate str (not \"int\") to str"}}}
+{"input": "这个代码中有一个逻辑错误，导致计算结果总是0", "output": {"tool": "debug_code", "parameters": {"code": "def multiply(a, b):\n    return a + b  # should be a * b\nprint(multiply(3, 4))", "language": "python", "error_message": ""}}}
+{"input": "帮我看看这段代码哪里错了", "output": {"tool": "debug_code", "parameters": {"code": "这段代码"}}}
+{"input": "调试一下这个Python程序，报错NameError", "output": {"tool": "debug_code", "parameters": {"code": "这个Python程序", "language": "python", "error_message": "NameError"}}}
+{"input": "我的代码运行出错了，帮我修修", "output": {"tool": "debug_code", "parameters": {"code": "我的代码"}}}
+{"input": "这段JS代码为什么报语法错误？", "output": {"tool": "debug_code", "parameters": {"code": "这段JS代码", "language": "javascript", "error_message": "语法错误"}}}
+{"input": "debug一下这个C++函数，它崩溃了", "output": {"tool": "debug_code", "parameters": {"code": "这个C++函数", "language": "c++", "error_message": "崩溃"}}}
+{"input": "帮我找出代码里的bug", "output": {"tool": "debug_code", "parameters": {"code": "代码"}}}
+{"input": "这段代码逻辑有问题，帮我检查一下", "output": {"tool": "debug_code", "parameters": {"code": "这段代码"}}}
+{"input": "Python代码报错：TypeError: unsupported operand type(s) for +", "output": {"tool": "debug_code", "parameters": {"code": "Python代码", "language": "python", "error_message": "TypeError: unsupported operand type(s) for +"}}}
+{"input": "诶我这段代码怎么不工作了，帮我瞅瞅", "output": {"tool": "debug_code", "parameters": {"code": "我这段代码"}}}
+{"input": "帮我调试一个Java的NullPointerException", "output": {"tool": "debug_code", "parameters": {"code": "一个Java的", "language": "java", "error_message": "NullPointerException"}}}
+{"input": "这里有个代码片段，能帮我修修吗？它一直报错", "output": {"tool": "debug_code", "parameters": {"code": "这里有个代码片段"}}}
+{"input": "我写了个递归函数，栈溢出了，帮我看看", "output": {"tool": "debug_code", "parameters": {"code": "我写了个递归函数", "error_message": "栈溢出"}}}
+{"input": "这段Python代码打印结果不对，帮我找原因", "output": {"tool": "debug_code", "parameters": {"code": "这段Python代码", "language": "python"}}}
+{"input": "帮我debug一下这个Go语言的并发问题", "output": {"tool": "debug_code", "parameters": {"code": "这个Go语言的", "language": "go"}}}
+{"input": "代码在IE上跑不通，但在Chrome可以，咋修？", "output": {"tool": "debug_code", "parameters": {"code": "代码", "error_message": "IE兼容性问题"}}}
+{"input": "这个SQL查询报错1064，帮我看看", "output": {"tool": "debug_code", "parameters": {"code": "这个SQL查询", "language": "sql", "error_message": "1064"}}}
+{"input": "我的Ruby脚本输出乱码，怎么解决？", "output": {"tool": "debug_code", "parameters": {"code": "我的Ruby脚本", "language": "ruby", "error_message": "乱码"}}}
+{"input": "帮我检查一下这个循环是不是死循环了", "output": {"tool": "debug_code", "parameters": {"code": "这个循环"}}}
+{"input": "这个函数返回了undefined，但我明明有返回值", "output": {"tool": "debug_code", "parameters": {"code": "这个函数", "error_message": "返回undefined"}}}
+{"input": "我同事写的代码有bug，帮我找找", "output": {"tool": "debug_code", "parameters": {"code": "我同事写的代码"}}}
+{"input": "帮我修复一个内存泄漏的问题", "output": {"tool": "debug_code", "parameters": {"code": "一个内存泄漏的代码", "error_message": "内存泄漏"}}}
+{"input": "这段C#代码里数组越界了，帮我改改", "output": {"tool": "debug_code", "parameters": {"code": "这段C#代码", "language": "csharp", "error_message": "数组越界"}}}
+{"input": "调试：用户登录后跳转不对", "output": {"tool": "debug_code", "parameters": {"code": "用户登录代码", "error_message": "跳转不对"}}}
+{"input": "我的代码报了一个很奇怪的错误，日志贴下面了", "output": {"tool": "debug_code", "parameters": {"code": "我的代码", "error_message": "奇怪错误"}}}
+{"input": "帮我看看这个Python脚本为什么运行慢", "output": {"tool": "debug_code", "parameters": {"code": "这个Python脚本", "language": "python"}}}
+{"input": "这段代码在Linux上没问题，Windows上就崩，为什么？", "output": {"tool": "debug_code", "parameters": {"code": "这段代码", "error_message": "跨平台崩溃"}}}
+{"input": "我写了个爬虫，但是一直被反爬，怎么破", "output": {"tool": "debug_code", "parameters": {"code": "爬虫代码", "error_message": "反爬"}}}
+{"input": "帮我debug一个多线程死锁的问题", "output": {"tool": "debug_code", "parameters": {"code": "多线程代码", "error_message": "死锁"}}}
+{"input": "这个代码从数据库读数据为空，但数据库有数据", "output": {"tool": "debug_code", "parameters": {"code": "这个代码", "error_message": "读数据为空"}}}
+{"input": "快帮我看看这个正则表达式为什么匹配不到", "output": {"tool": "debug_code", "parameters": {"code": "这个正则表达式", "language": "regex"}}}
+{"input": "我的代码在docker里报错，但本地没事", "output": {"tool": "debug_code", "parameters": {"code": "代码", "error_message": "docker环境报错"}}}
+{"input": "这个API返回500，帮我debug后端代码", "output": {"tool": "debug_code", "parameters": {"code": "后端代码", "error_message": "500"}}}
+{"input": "帮我修复一个XSS漏洞的代码", "output": {"tool": "debug_code", "parameters": {"code": "代码", "error_message": "XSS漏洞"}}}
+{"input": "这段汇编代码有bug吗？", "output": {"tool": "debug_code", "parameters": {"code": "这段汇编代码", "language": "assembly"}}}
+{"input": "我写了一个简单的计算器，但减法总出错", "output": {"tool": "debug_code", "parameters": {"code": "简单计算器代码", "error_message": "减法出错"}}}
+{"input": "帮我看看这个Node.js的异步回调问题", "output": {"tool": "debug_code", "parameters": {"code": "Node.js代码", "language": "javascript", "error_message": "异步回调问题"}}}
+{"input": "代码里用了中文注释乱码了，怎么办", "output": {"tool": "debug_code", "parameters": {"code": "代码", "error_message": "中文注释乱码"}}}
+{"input": "这个代码编译不过，报了很多错误，帮我看看", "output": {"tool": "debug_code", "parameters": {"code": "这个代码", "error_message": "编译错误"}}}
+{"input": "帮我调试一个Lua脚本的bug", "output": {"tool": "debug_code", "parameters": {"code": "Lua脚本", "language": "lua"}}}
+{"input": "我的代码在单元测试中assert失败", "output": {"tool": "debug_code", "parameters": {"code": "我的代码", "error_message": "单元测试assert失败"}}}
+{"input": "这个自动化脚本一直执行不完，卡住了", "output": {"tool": "debug_code", "parameters": {"code": "自动化脚本", "error_message": "卡住"}}}
+{"input": "帮我看看这段代码的性能瓶颈", "output": {"tool": "debug_code", "parameters": {"code": "这段代码"}}}
+{"input": "这个代码在IE11上样式全乱了，怎么改", "output": {"tool": "debug_code", "parameters": {"code": "前端代码", "error_message": "IE11样式乱"}}}
+{"input": "我写了个图像处理的算法，输出不对", "output": {"tool": "debug_code", "parameters": {"code": "图像处理算法代码", "error_message": "输出不对"}}}
+{"input": "帮我查一下这个代码里有没有隐藏的bug", "output": {"tool": "debug_code", "parameters": {"code": "这个代码"}}}
+{"input": "这个代码在手机上显示不全，帮忙调调", "output": {"tool": "debug_code", "parameters": {"code": "前端代码", "error_message": "手机显示不全"}}}
+{"input": "我写的API接口返回了空数组，但数据库有数据", "output": {"tool": "debug_code", "parameters": {"code": "API接口代码", "error_message": "返回空数组"}}}
+{"input": "帮我debug一个Python的Django项目", "output": {"tool": "debug_code", "parameters": {"code": "Django项目", "language": "python"}}}
+{"input": "这个代码片段有安全漏洞吗？帮我检查", "output": {"tool": "debug_code", "parameters": {"code": "这个代码片段"}}}
+{"input": "我的代码在Mac上运行正常，Windows上乱码", "output": {"tool": "debug_code", "parameters": {"code": "我的代码", "error_message": "Windows乱码"}}}
+{"input": "这段代码报错了，帮我看看哪里有问题", "output": {"tool": "debug_code", "parameters": {"code": "代码内容未提供，请提供代码", "language": null, "error_message": null}}}
+{"input": "帮我调试一下这个Python函数，它总是返回None", "output": {"tool": "debug_code", "parameters": {"code": "请提供Python代码", "language": "python", "error_message": "返回None"}}}
+{"input": "我的JavaScript代码在浏览器里报语法错误，能帮我修一下吗？", "output": {"tool": "debug_code", "parameters": {"code": "请提供JavaScript代码", "language": "javascript", "error_message": "语法错误"}}}
+{"input": "这个C++程序编译报错，看一眼哪里不对", "output": {"tool": "debug_code", "parameters": {"code": "请提供C++代码", "language": "cpp", "error_message": "编译错误"}}}
+{"input": "帮我把这段代码的bug找出来，是Java的", "output": {"tool": "debug_code", "parameters": {"code": "请提供Java代码", "language": "java", "error_message": null}}}
+{"input": "我的Python爬虫总是连接超时，看看代码逻辑有没有问题", "output": {"tool": "debug_code", "parameters": {"code": "请提供Python爬虫代码", "language": "python", "error_message": "连接超时"}}}
+{"input": "下面这段代码运行后崩溃了，帮我调试", "output": {"tool": "debug_code", "parameters": {"code": "请提供代码", "language": null, "error_message": "程序崩溃"}}}
+{"input": "那个排序算法写错了，给调一下", "output": {"tool": "debug_code", "parameters": {"code": "请提供排序算法代码", "language": null, "error_message": "排序结果不正确"}}}
+{"input": "我用Python写了个计算器，但除法总报错，帮Debug", "output": {"tool": "debug_code", "parameters": {"code": "请提供计算器代码", "language": "python", "error_message": "除法报错"}}}
+{"input": "这个Go语言代码死循环了，帮忙看看", "output": {"tool": "debug_code", "parameters": {"code": "请提供Go代码", "language": "go", "error_message": "死循环"}}}
+{"input": "帮我调试一下这个PHP函数，它没有按预期输出", "output": {"tool": "debug_code", "parameters": {"code": "请提供PHP代码", "language": "php", "error_message": "输出不符合预期"}}}
+{"input": "这段Ruby代码运行后提示NoMethodError，能修吗？", "output": {"tool": "debug_code", "parameters": {"code": "请提供Ruby代码", "language": "ruby", "error_message": "NoMethodError"}}}
+{"input": "我写了个Rust程序，但生命周期标注有问题，帮忙调试", "output": {"tool": "debug_code", "parameters": {"code": "请提供Rust代码", "language": "rust", "error_message": "生命周期错误"}}}
+{"input": "这个Kotlin代码编译不过，提示类型不匹配，调一下", "output": {"tool": "debug_code", "parameters": {"code": "请提供Kotlin代码", "language": "kotlin", "error_message": "类型不匹配"}}}
+{"input": "Swift代码在Xcode里报错，能帮我看看吗", "output": {"tool": "debug_code", "parameters": {"code": "请提供Swift代码", "language": "swift", "error_message": null}}}
+{"input": "这个TypeScript代码有类型错误，帮修一下", "output": {"tool": "debug_code", "parameters": {"code": "请提供TypeScript代码", "language": "typescript", "error_message": "类型错误"}}}
+{"input": "我的HTML/CSS布局乱了，不是代码问题……算了还是先看看JS逻辑吧，调试一下这段JavaScript", "output": {"tool": "debug_code", "parameters": {"code": "请提供JavaScript代码", "language": "javascript", "error_message": null}}}
+{"input": "这段代码我看了半天没找出bug，你帮我debug一下", "output": {"tool": "debug_code", "parameters": {"code": "请提供代码", "language": null, "error_message": null}}}
+{"input": "帮我调试一个Python的lambda函数，它总是报错说缺少参数", "output": {"tool": "debug_code", "parameters": {"code": "请提供lambda函数代码", "language": "python", "error_message": "缺少参数"}}}
+{"input": "这个C#代码在Unity里报NullReferenceException，帮忙修", "output": {"tool": "debug_code", "parameters": {"code": "请提供C#代码", "language": "csharp", "error_message": "NullReferenceException"}}}
+{"input": "帮我看看这段SQL存储过程哪里写错了，一直执行失败", "output": {"tool": "debug_code", "parameters": {"code": "请提供SQL代码", "language": "sql", "error_message": "执行失败"}}}
+{"input": "这个Shell脚本总是提示权限不足，但chmod设置了，代码有没有问题？", "output": {"tool": "debug_code", "parameters": {"code": "请提供Shell脚本代码", "language": "shell", "error_message": "权限不足"}}}
+{"input": "我的Dockerfile构建失败，帮忙Debug", "output": {"tool": "debug_code", "parameters": {"code": "请提供Dockerfile内容", "language": "dockerfile", "error_message": "构建失败"}}}
+{"input": "这个YAML配置文件解析错误，帮我看一下", "output": {"tool": "debug_code", "parameters": {"code": "请提供YAML内容", "language": "yaml", "error_message": "解析错误"}}}
+{"input": "帮我调试这个Pandas数据处理代码，它一直显示KeyError", "output": {"tool": "debug_code", "parameters": {"code": "请提供Pandas代码", "language": "python", "error_message": "KeyError"}}}
+{"input": "这段机器学习的代码loss不降，看看是不是写错了", "output": {"tool": "debug_code", "parameters": {"code": "请提供机器学习代码", "language": "python", "error_message": "loss不收敛"}}}
+{"input": "我写了个斗地主AI，但出牌逻辑有bug，帮我调试一下", "output": {"tool": "debug_code", "parameters": {"code": "请提供斗地主AI代码", "language": null, "error_message": "出牌逻辑错误"}}}
+{"input": "这个Flask应用返回500错误，帮忙Debug", "output": {"tool": "debug_code", "parameters": {"code": "请提供Flask应用代码", "language": "python", "error_message": "500 Internal Server Error"}}}
+{"input": "帮我调试这个Node.js的异步函数，它总是回调地狱", "output": {"tool": "debug_code", "parameters": {"code": "请提供Node.js代码", "language": "javascript", "error_message": "回调混乱"}}}
+{"input": "这段代码在Python2下运行正常，但Python3报错，帮迁移", "output": {"tool": "debug_code", "parameters": {"code": "请提供代码", "language": "python", "error_message": "Python3兼容性错误"}}}
+{"input": "我写了段汇编代码，但GDB显示段错误，帮我调", "output": {"tool": "debug_code", "parameters": {"code": "请提供汇编代码", "language": "assembly", "error_message": "段错误"}}}
+{"input": "这个正则表达式匹配不到想要的结果，帮忙debug", "output": {"tool": "debug_code", "parameters": {"code": "请提供正则表达式代码", "language": "regex", "error_message": "匹配失败"}}}
+{"input": "帮我看看这个递归函数为什么栈溢出", "output": {"tool": "debug_code", "parameters": {"code": "请提供递归函数代码", "language": null, "error_message": "栈溢出"}}}
+{"input": "这段代码中有一个逻辑错误导致死循环，帮我找出来", "output": {"tool": "debug_code", "parameters": {"code": "请提供代码", "language": null, "error_message": "死循环"}}}
+{"input": "我写的二分查找总是返回-1，但数组里有这个数啊，调试一下", "output": {"tool": "debug_code", "parameters": {"code": "请提供二分查找代码", "language": null, "error_message": "返回错误结果"}}}
+{"input": "这个React组件渲染不出来，帮我看看哪里有问题", "output": {"tool": "debug_code", "parameters": {"code": "请提供React组件代码", "language": "javascript", "error_message": "组件未渲染"}}}
+{"input": "MyBatis的XML映射文件报错，能调吗？", "output": {"tool": "debug_code", "parameters": {"code": "请提供MyBatis XML代码", "language": "xml", "error_message": "映射错误"}}}
+{"input": "这个Android Activity闪退，帮忙Debug", "output": {"tool": "debug_code", "parameters": {"code": "请提供Android Activity代码", "language": "java", "error_message": "闪退"}}}
+{"input": "帮我调试一下这个Vue的watch监听器，它只触发了一次", "output": {"tool": "debug_code", "parameters": {"code": "请提供Vue组件代码", "language": "javascript", "error_message": "watch触发异常"}}}
+{"input": "这个Django ORM查询特别慢，看看代码有没有优化空间", "output": {"tool": "debug_code", "parameters": {"code": "请提供Django ORM代码", "language": "python", "error_message": "查询性能低"}}}
+{"input": "我写了个爬虫，但被网站反爬了，有没有办法？哦不对，先看看代码有没有写错，调试一下", "output": {"tool": "debug_code", "parameters": {"code": "请提供爬虫代码", "language": "python", "error_message": null}}}
+{"input": "这个C语言指针操作导致内存泄漏，帮忙Debug", "output": {"tool": "debug_code", "parameters": {"code": "请提供C语言代码", "language": "c", "error_message": "内存泄漏"}}}
+{"input": "帮我调试一下这个多线程代码，它总是死锁", "output": {"tool": "debug_code", "parameters": {"code": "请提供多线程代码", "language": null, "error_message": "死锁"}}}
+{"input": "这段代码在Linux上正常，在Windows上乱码，帮忙看下", "output": {"tool": "debug_code", "parameters": {"code": "请提供代码", "language": null, "error_message": "跨平台编码问题"}}}
+{"input": "我写的快速排序在数据量大的时候栈溢出，调一下", "output": {"tool": "debug_code", "parameters": {"code": "请提供快速排序代码", "language": null, "error_message": "栈溢出"}}}
+{"input": "这个GraphQL查询返回null，查一下是不是resolver写错了", "output": {"tool": "debug_code", "parameters": {"code": "请提供GraphQL resolver代码", "language": "javascript", "error_message": "返回null"}}}
+{"input": "帮我debug一下这个正则表达式，我想匹配邮箱但一直不对", "output": {"tool": "debug_code", "parameters": {"code": "请提供正则表达式", "language": "regex", "error_message": "匹配邮箱失败"}}}
+{"input": "我写了个游戏，但碰撞检测不生效，帮忙調試", "output": {"tool": "debug_code", "parameters": {"code": "请提供碰撞检测代码", "language": null, "error_message": "碰撞检测失效"}}}
+{"input": "这段代码报IndexOutOfBoundsException，帮修", "output": {"tool": "debug_code", "parameters": {"code": "请提供代码", "language": "java", "error_message": "IndexOutOfBoundsException"}}}

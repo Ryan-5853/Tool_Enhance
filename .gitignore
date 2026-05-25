@@ -1,0 +1,116 @@
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+env/
+ENV/
+
+# Python cache and build outputs
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+build/
+dist/
+*.egg-info/
+
+# Editors and OS files
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Logs and temporary files
+logs/
+*.log
+*.tmp
+*.temp
+tmp/
+temp/
+
+# Training, evaluation, and experiment artifacts
+checkpoints/
+**/checkpoints/
+**/runs/
+**/*_runs/
+train/sweeps/
+wandb/
+mlruns/
+tensorboard/
+lightning_logs/
+
+# Model and optimizer weights
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.gguf
+*.ggml
+*.h5
+*.pb
+
+# Large datasets and generated data
+dataset/raw/all_training_data.jsonl
+data/
+artifacts/
+outputs/
+results/
+*.parquet
+*.arrow
+*.feather
+*.hdf5
+*.h5ad
+*.npy
+*.npz
+*.pkl
+*.pickle
+*.joblib
+
+# Archives and packaged assets
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.tar.bz2
+*.tbz2
+*.tar.xz
+*.txz
+*.7z
+*.rar
+*.gz
+*.bz2
+*.xz
+
+# Large media files
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.webm
+*.mp3
+*.wav
+*.flac
+*.jpg
+*.jpeg
+*.png
+*.tif
+*.tiff
+*.bmp
+*.gif
+
+# Local model links or downloaded model directories
+Qwen2.5-0.5B-Instruct
+models/
+model_cache/
+hf_cache/

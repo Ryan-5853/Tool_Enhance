@@ -1,0 +1,200 @@
+{"input": "现在几点了", "output": {"tool": "get_time", "parameters": {}}}
+{"input": "帮我看看现在东京时间", "output": {"tool": "get_time", "parameters": {"timezone": "Asia/Tokyo"}}}
+{"input": "北京现在几点", "output": {"tool": "get_time", "parameters": {"timezone": "Asia/Shanghai"}}}
+{"input": "查一下纽约时间", "output": {"tool": "get_time", "parameters": {"timezone": "America/New_York"}}}
+{"input": "当前伦敦时间是几点", "output": {"tool": "get_time", "parameters": {"timezone": "Europe/London"}}}
+{"input": "几点了？", "output": {"tool": "get_time", "parameters": {}}}
+{"input": "诶，现在几点钟了", "output": {"tool": "get_time", "parameters": {}}}
+{"input": "帮我查一下悉尼的当前时间", "output": {"tool": "get_time", "parameters": {"timezone": "Australia/Sydney"}}}
+{"input": "我要知道莫斯科现在的时间", "output": {"tool": "get_time", "parameters": {"timezone": "Europe/Moscow"}}}
+{"input": "现在日期和时间是什么", "output": {"tool": "get_time", "parameters": {}}}
+{"input": "能不能告诉我太平洋时间现在几点", "output": {"tool": "get_time", "parameters": {"timezone": "America/Los_Angeles"}}}
+{"input": "我下周要去北京出差，不过先帮我看下现在北京时间", "output": {"tool": "get_time", "parameters": {"timezone": "Asia/Shanghai"}}}
+{"input": "今天几号，顺便告诉我当前时间", "output": {"tool": "get_time", "parameters": {}}}
+{"input": "查一下柏林时间", "output": {"tool": "get_time", "parameters": {"timezone": "Europe/Berlin"}}}
+{"input": "现在UTC时间是多少", "output": {"tool": "get_time", "parameters": {"timezone": "UTC"}}}
+{"input": "帮我看看巴黎现在几点", "output": {"tool": "get_time", "parameters": {"timezone": "Europe/Paris"}}}
+{"input": "几点了？哦对了，我需要伦敦时间", "output": {"tool": "get_time", "parameters": {"timezone": "Europe/London"}}}
+{"input": "现在印度时间是什么", "output": {"tool": "get_time", "parameters": {"timezone": "Asia/Kolkata"}}}
+{"input": "获取当前时间，不要时区", "output": {"tool": "get_time", "parameters": {}}}
+{"input": "请问现在是几点，用美国东部时间", "output": {"tool": "get_time", "parameters": {"timezone": "America/New_York"}}}
+{"input": "我想知道首尔的当前时间", "output": {"tool": "get_time", "parameters": {"timezone": "Asia/Seoul"}}}
+{"input": "现在几点了？我要迪拜时间", "output": {"tool": "get_time", "parameters": {"timezone": "Asia/Dubai"}}}
+{"input": "查一下新加坡时间", "output": {"tool": "get_time", "parameters": {"timezone": "Asia/Singapore"}}}
+{"input": "北京时间现在几点，谢谢", "output": {"tool": "get_time", "parameters": {"timezone": "Asia/Shanghai"}}}
+{"input": "当前时间（默认时区）", "output": {"tool": "get_time", "parameters": {}}}
+{"input": "现在几点了", "output": {"tool": "get_time", "parameters": {}}}
+{"input": "帮我看看北京时间", "output": {"tool": "get_time", "parameters": {"timezone": "Asia/Shanghai"}}}
+{"input": "纽约现在是几点", "output": {"tool": "get_time", "parameters": {"timezone": "America/New_York"}}}
+{"input": "当前日期是多少", "output": {"tool": "get_time", "parameters": {}}}
+{"input": "伦敦时间", "output": {"tool": "get_time", "parameters": {"timezone": "Europe/London"}}}
+{"input": "给我东京的当地时间", "output": {"tool": "get_time", "parameters": {"timezone": "Asia/Tokyo"}}}
+{"input": "今天星期几", "output": {"tool": "get_time", "parameters": {}}}
+{"input": "查一下巴黎现在的时间", "output": {"tool": "get_time", "parameters": {"timezone": "Europe/Paris"}}}
+{"input": "悉尼时间是多少", "output": {"tool": "get_time", "parameters": {"timezone": "Australia/Sydney"}}}
+{"input": "现在几点啦", "output": {"tool": "get_time", "parameters": {}}}
+{"input": "我想知道莫斯科现在的时刻", "output": {"tool": "get_time", "parameters": {"timezone": "Europe/Moscow"}}}
+{"input": "帮我获取当前UTC时间", "output": {"tool": "get_time", "parameters": {"timezone": "UTC"}}}
+{"input": "迪拜现在是几点", "output": {"tool": "get_time", "parameters": {"timezone": "Asia/Dubai"}}}
+{"input": "看一下香港的时间", "output": {"tool": "get_time", "parameters": {"timezone": "Asia/Hong_Kong"}}}
+{"input": "现在北京时间", "output": {"tool": "get_time", "parameters": {"timezone": "Asia/Shanghai"}}}
+{"input": "旧金山时间", "output": {"tool": "get_time", "parameters": {"timezone": "America/Los_Angeles"}}}
+{"input": "给我报一下现在的具体时间，要带日期", "output": {"tool": "get_time", "parameters": {}}}
+{"input": "首尔现在的时间是？", "output": {"tool": "get_time", "parameters": {"timezone": "Asia/Seoul"}}}
+{"input": "帮我查一下柏林时间", "output": {"tool": "get_time", "parameters": {"timezone": "Europe/Berlin"}}}
+{"input": "几点了？顺便帮我查一下北京的天气", "output": {"tool": "get_time", "parameters": {"timezone": "Asia/Shanghai"}}}
+{"input": "我想知道现在是不是晚上，看看时间", "output": {"tool": "get_time", "parameters": {}}}
+{"input": "新加坡时间", "output": {"tool": "get_time", "parameters": {"timezone": "Asia/Singapore"}}}
+{"input": "班加罗尔现在几点", "output": {"tool": "get_time", "parameters": {"timezone": "Asia/Kolkata"}}}
+{"input": "我现在在出差，帮我看看本地时间，时区是America/Chicago", "output": {"tool": "get_time", "parameters": {"timezone": "America/Chicago"}}}
+{"input": "多少号了？", "output": {"tool": "get_time", "parameters": {}}}
+{"input": "现在几点", "output": {"tool": "get_time", "parameters": {}}}
+{"input": "几点了", "output": {"tool": "get_time", "parameters": {}}}
+{"input": "帮我看看现在几点了", "output": {"tool": "get_time", "parameters": {}}}
+{"input": "北京时间是多少", "output": {"tool": "get_time", "parameters": {"timezone": "Asia/Shanghai"}}}
+{"input": "东京现在的时间", "output": {"tool": "get_time", "parameters": {"timezone": "Asia/Tokyo"}}}
+{"input": "纽约现在几点", "output": {"tool": "get_time", "parameters": {"timezone": "America/New_York"}}}
+{"input": "当前日期", "output": {"tool": "get_time", "parameters": {}}}
+{"input": "今天几号", "output": {"tool": "get_time", "parameters": {}}}
+{"input": "伦敦时间", "output": {"tool": "get_time", "parameters": {"timezone": "Europe/London"}}}
+{"input": "悉尼现在几点钟", "output": {"tool": "get_time", "parameters": {"timezone": "Australia/Sydney"}}}
+{"input": "诶，现在几点来着", "output": {"tool": "get_time", "parameters": {}}}
+{"input": "我想知道巴黎的时间", "output": {"tool": "get_time", "parameters": {"timezone": "Europe/Paris"}}}
+{"input": "帮我查一下现在的日期和时间", "output": {"tool": "get_time", "parameters": {}}}
+{"input": "莫斯科时间是多少", "output": {"tool": "get_time", "parameters": {"timezone": "Europe/Moscow"}}}
+{"input": "最近忙死了，都忘了今天是周几，帮我看看", "output": {"tool": "get_time", "parameters": {}}}
+{"input": "UTC时间", "output": {"tool": "get_time", "parameters": {"timezone": "UTC"}}}
+{"input": "新加坡时间", "output": {"tool": "get_time", "parameters": {"timezone": "Asia/Singapore"}}}
+{"input": "给我报一下当前时间，要美国芝加哥的", "output": {"tool": "get_time", "parameters": {"timezone": "America/Chicago"}}}
+{"input": "现在几点？对了我还要查个天气，不过先告诉我时间", "output": {"tool": "get_time", "parameters": {}}}
+{"input": "我想要知道此时此刻的精确时间", "output": {"tool": "get_time", "parameters": {}}}
+{"input": "韩国首尔现在几点", "output": {"tool": "get_time", "parameters": {"timezone": "Asia/Seoul"}}}
+{"input": "迪拜时间", "output": {"tool": "get_time", "parameters": {"timezone": "Asia/Dubai"}}}
+{"input": "帮我看看柏林现在几点了，我有个会议", "output": {"tool": "get_time", "parameters": {"timezone": "Europe/Berlin"}}}
+{"input": "给我当前日期和时间，不用时区", "output": {"tool": "get_time", "parameters": {}}}
+{"input": "北京时间，但要精确到秒", "output": {"tool": "get_time", "parameters": {"timezone": "Asia/Shanghai"}}}
+{"input": "现在几点了", "output": {"tool": "get_time", "parameters": {}}}
+{"input": "当前北京时间是多少", "output": {"tool": "get_time", "parameters": {"timezone": "Asia/Shanghai"}}}
+{"input": "帮我看看伦敦现在几点", "output": {"tool": "get_time", "parameters": {"timezone": "Europe/London"}}}
+{"input": "几点了？我手机没电了", "output": {"tool": "get_time", "parameters": {}}}
+{"input": "纽约现在几点", "output": {"tool": "get_time", "parameters": {"timezone": "America/New_York"}}}
+{"input": "获取当前UTC时间", "output": {"tool": "get_time", "parameters": {"timezone": "UTC"}}}
+{"input": "东京现在几点", "output": {"tool": "get_time", "parameters": {"timezone": "Asia/Tokyo"}}}
+{"input": "悉尼几点了", "output": {"tool": "get_time", "parameters": {"timezone": "Australia/Sydney"}}}
+{"input": "现在是什么时候", "output": {"tool": "get_time", "parameters": {}}}
+{"input": "帮我查一下现在的时间，谢谢", "output": {"tool": "get_time", "parameters": {}}}
+{"input": "北京时间现在几点", "output": {"tool": "get_time", "parameters": {"timezone": "Asia/Shanghai"}}}
+{"input": "我需要知道当前的日期和时间", "output": {"tool": "get_time", "parameters": {}}}
+{"input": "现在巴黎时间是多少", "output": {"tool": "get_time", "parameters": {"timezone": "Europe/Paris"}}}
+{"input": "柏林现在几点", "output": {"tool": "get_time", "parameters": {"timezone": "Europe/Berlin"}}}
+{"input": "莫斯科现在几点啊", "output": {"tool": "get_time", "parameters": {"timezone": "Europe/Moscow"}}}
+{"input": "给我当前UTC日期和时间", "output": {"tool": "get_time", "parameters": {"timezone": "UTC"}}}
+{"input": "我下周要去上海出差，现在几点了", "output": {"tool": "get_time", "parameters": {}}}
+{"input": "请问现在芝加哥几点", "output": {"tool": "get_time", "parameters": {"timezone": "America/Chicago"}}}
+{"input": "现在香港时间", "output": {"tool": "get_time", "parameters": {"timezone": "Asia/Hong_Kong"}}}
+{"input": "帮我看看洛杉矶现在几点", "output": {"tool": "get_time", "parameters": {"timezone": "America/Los_Angeles"}}}
+{"input": "现在加拿大蒙特利尔时间", "output": {"tool": "get_time", "parameters": {"timezone": "America/Montreal"}}}
+{"input": "现在几点几分", "output": {"tool": "get_time", "parameters": {}}}
+{"input": "请告诉我当前格林威治时间", "output": {"tool": "get_time", "parameters": {"timezone": "Europe/London"}}}
+{"input": "现在东京时间（东九区）", "output": {"tool": "get_time", "parameters": {"timezone": "Asia/Tokyo"}}}
+{"input": "今天日期是多少？顺便问下时间", "output": {"tool": "get_time", "parameters": {}}}
+{"input": "现在几点了", "output": {"tool": "get_time", "parameters": {}}}
+{"input": "帮我看看当前时间", "output": {"tool": "get_time", "parameters": {}}}
+{"input": "北京时间是多少", "output": {"tool": "get_time", "parameters": {"timezone": "Asia/Shanghai"}}}
+{"input": "纽约现在几点", "output": {"tool": "get_time", "parameters": {"timezone": "America/New_York"}}}
+{"input": "查一下伦敦的时间", "output": {"tool": "get_time", "parameters": {"timezone": "Europe/London"}}}
+{"input": "现在东京时间", "output": {"tool": "get_time", "parameters": {"timezone": "Asia/Tokyo"}}}
+{"input": "悉尼当前时间", "output": {"tool": "get_time", "parameters": {"timezone": "Australia/Sydney"}}}
+{"input": "几点啦", "output": {"tool": "get_time", "parameters": {}}}
+{"input": "帮我看看莫斯科几点了", "output": {"tool": "get_time", "parameters": {"timezone": "Europe/Moscow"}}}
+{"input": "迪拜现在几点", "output": {"tool": "get_time", "parameters": {"timezone": "Asia/Dubai"}}}
+{"input": "巴黎时间是多少", "output": {"tool": "get_time", "parameters": {"timezone": "Europe/Paris"}}}
+{"input": "给我当前UTC时间", "output": {"tool": "get_time", "parameters": {"timezone": "UTC"}}}
+{"input": "旧金山现在几点", "output": {"tool": "get_time", "parameters": {"timezone": "America/Los_Angeles"}}}
+{"input": "我需要知道现在的时间", "output": {"tool": "get_time", "parameters": {}}}
+{"input": "帮我查一下首尔时间", "output": {"tool": "get_time", "parameters": {"timezone": "Asia/Seoul"}}}
+{"input": "罗马现在几点", "output": {"tool": "get_time", "parameters": {"timezone": "Europe/Rome"}}}
+{"input": "我忘了看时间，现在几点了", "output": {"tool": "get_time", "parameters": {}}}
+{"input": "给我显示当前日期和时间", "output": {"tool": "get_time", "parameters": {}}}
+{"input": "北京时间，拜托了", "output": {"tool": "get_time", "parameters": {"timezone": "Asia/Shanghai"}}}
+{"input": "请问现在柏林几点", "output": {"tool": "get_time", "parameters": {"timezone": "Europe/Berlin"}}}
+{"input": "帮我看看新加坡时间", "output": {"tool": "get_time", "parameters": {"timezone": "Asia/Singapore"}}}
+{"input": "多伦多现在几点", "output": {"tool": "get_time", "parameters": {"timezone": "America/Toronto"}}}
+{"input": "给个时间戳", "output": {"tool": "get_time", "parameters": {}}}
+{"input": "现在日本标准时间是多少", "output": {"tool": "get_time", "parameters": {"timezone": "Asia/Tokyo"}}}
+{"input": "帮我看看洛杉矶时间，谢谢", "output": {"tool": "get_time", "parameters": {"timezone": "America/Los_Angeles"}}}
+{"input": "现在几点", "output": {"tool": "get_time", "parameters": {}}}
+{"input": "当前时间", "output": {"tool": "get_time", "parameters": {}}}
+{"input": "告诉我现在的日期和时间", "output": {"tool": "get_time", "parameters": {}}}
+{"input": "请问现在几点了", "output": {"tool": "get_time", "parameters": {}}}
+{"input": "北京时间是多少", "output": {"tool": "get_time", "parameters": {"timezone": "Asia/Shanghai"}}}
+{"input": "纽约现在的时间", "output": {"tool": "get_time", "parameters": {"timezone": "America/New_York"}}}
+{"input": "帮我查一下东京时间", "output": {"tool": "get_time", "parameters": {"timezone": "Asia/Tokyo"}}}
+{"input": "伦敦现在几点啊", "output": {"tool": "get_time", "parameters": {"timezone": "Europe/London"}}}
+{"input": "我想知道巴黎当前时间", "output": {"tool": "get_time", "parameters": {"timezone": "Europe/Paris"}}}
+{"input": "悉尼时间", "output": {"tool": "get_time", "parameters": {"timezone": "Australia/Sydney"}}}
+{"input": "诶，现在几点了？", "output": {"tool": "get_time", "parameters": {}}}
+{"input": "帮我看看现在时间，我要赶飞机", "output": {"tool": "get_time", "parameters": {}}}
+{"input": "洛杉矶和北京时差多少？算了，你先告诉我洛杉矶现在几点", "output": {"tool": "get_time", "parameters": {"timezone": "America/Los_Angeles"}}}
+{"input": "我忘了看表，现在什么时候了", "output": {"tool": "get_time", "parameters": {}}}
+{"input": "UTC时间", "output": {"tool": "get_time", "parameters": {"timezone": "UTC"}}}
+{"input": "莫斯科当前时间", "output": {"tool": "get_time", "parameters": {"timezone": "Europe/Moscow"}}}
+{"input": "迪拜现在几点", "output": {"tool": "get_time", "parameters": {"timezone": "Asia/Dubai"}}}
+{"input": "首尔时间", "output": {"tool": "get_time", "parameters": {"timezone": "Asia/Seoul"}}}
+{"input": "帮我查一下柏林时间", "output": {"tool": "get_time", "parameters": {"timezone": "Europe/Berlin"}}}
+{"input": "印度时间是多少", "output": {"tool": "get_time", "parameters": {"timezone": "Asia/Kolkata"}}}
+{"input": "新加坡现在几点了", "output": {"tool": "get_time", "parameters": {"timezone": "Asia/Singapore"}}}
+{"input": "多伦多时间", "output": {"tool": "get_time", "parameters": {"timezone": "America/Toronto"}}}
+{"input": "现在是哪年哪月哪日", "output": {"tool": "get_time", "parameters": {}}}
+{"input": "给我调出当前时间，我手表坏了", "output": {"tool": "get_time", "parameters": {}}}
+{"input": "墨西哥城时间", "output": {"tool": "get_time", "parameters": {"timezone": "America/Mexico_City"}}}
+{"input": "现在几点了", "output": {"tool": "get_time", "parameters": {}}}
+{"input": "当前时间是多少", "output": {"tool": "get_time", "parameters": {}}}
+{"input": "帮我查一下现在的时间", "output": {"tool": "get_time", "parameters": {}}}
+{"input": "北京时间现在几点", "output": {"tool": "get_time", "parameters": {"timezone": "Asia/Shanghai"}}}
+{"input": "纽约现在几点了", "output": {"tool": "get_time", "parameters": {"timezone": "America/New_York"}}}
+{"input": "伦敦时间", "output": {"tool": "get_time", "parameters": {"timezone": "Europe/London"}}}
+{"input": "给我东京的当前时间", "output": {"tool": "get_time", "parameters": {"timezone": "Asia/Tokyo"}}}
+{"input": "查一下现在的日期和时间", "output": {"tool": "get_time", "parameters": {}}}
+{"input": "告诉我今天的日期", "output": {"tool": "get_time", "parameters": {}}}
+{"input": "现在几点了？我在北京", "output": {"tool": "get_time", "parameters": {"timezone": "Asia/Shanghai"}}}
+{"input": "诶，现在几点啦？", "output": {"tool": "get_time", "parameters": {}}}
+{"input": "帮我看看现在悉尼时间", "output": {"tool": "get_time", "parameters": {"timezone": "Australia/Sydney"}}}
+{"input": "巴黎现在几点", "output": {"tool": "get_time", "parameters": {"timezone": "Europe/Paris"}}}
+{"input": "我明天要去上海，先帮我查下当前时间", "output": {"tool": "get_time", "parameters": {}}}
+{"input": "北京时间是多少？我手机没电了", "output": {"tool": "get_time", "parameters": {"timezone": "Asia/Shanghai"}}}
+{"input": "现在几点？顺便问一下明天上海天气", "output": {"tool": "get_time", "parameters": {}}}
+{"input": "能告诉我UTC时间吗", "output": {"tool": "get_time", "parameters": {}}}
+{"input": "莫斯科现在几点", "output": {"tool": "get_time", "parameters": {"timezone": "Europe/Moscow"}}}
+{"input": "当前日期是几月几号", "output": {"tool": "get_time", "parameters": {}}}
+{"input": "帮我查一下迪拜的时间", "output": {"tool": "get_time", "parameters": {"timezone": "Asia/Dubai"}}}
+{"input": "现在是凌晨还是下午？", "output": {"tool": "get_time", "parameters": {}}}
+{"input": "来个北京时间，谢谢", "output": {"tool": "get_time", "parameters": {"timezone": "Asia/Shanghai"}}}
+{"input": "旧金山现在几点", "output": {"tool": "get_time", "parameters": {"timezone": "America/Los_Angeles"}}}
+{"input": "我想知道现在确切的时间，精确到秒", "output": {"tool": "get_time", "parameters": {}}}
+{"input": "现在首尔时间是？", "output": {"tool": "get_time", "parameters": {"timezone": "Asia/Seoul"}}}
+{"input": "现在几点了", "output": {"tool": "get_time", "parameters": {}}}
+{"input": "帮我看下北京时间", "output": {"tool": "get_time", "parameters": {"timezone": "Asia/Shanghai"}}}
+{"input": "纽约现在几点", "output": {"tool": "get_time", "parameters": {"timezone": "America/New_York"}}}
+{"input": "我想知道当前时间", "output": {"tool": "get_time", "parameters": {}}}
+{"input": "伦敦时间是多少", "output": {"tool": "get_time", "parameters": {"timezone": "Europe/London"}}}
+{"input": "几点了？", "output": {"tool": "get_time", "parameters": {}}}
+{"input": "东京现在的时间", "output": {"tool": "get_time", "parameters": {"timezone": "Asia/Tokyo"}}}
+{"input": "给我看看悉尼时间", "output": {"tool": "get_time", "parameters": {"timezone": "Australia/Sydney"}}}
+{"input": "现在莫斯科几点", "output": {"tool": "get_time", "parameters": {"timezone": "Europe/Moscow"}}}
+{"input": "能告诉我当前日期和时间吗", "output": {"tool": "get_time", "parameters": {}}}
+{"input": "查一下巴黎时间", "output": {"tool": "get_time", "parameters": {"timezone": "Europe/Paris"}}}
+{"input": "北京时间多少", "output": {"tool": "get_time", "parameters": {"timezone": "Asia/Shanghai"}}}
+{"input": "请问现在几点了，我手机没电了", "output": {"tool": "get_time", "parameters": {}}}
+{"input": "诶帮我看看现在几点钟", "output": {"tool": "get_time", "parameters": {}}}
+{"input": "韩国首尔现在几点", "output": {"tool": "get_time", "parameters": {"timezone": "Asia/Seoul"}}}
+{"input": "我想知道迪拜的时间", "output": {"tool": "get_time", "parameters": {"timezone": "Asia/Dubai"}}}
+{"input": "多伦多现在几点", "output": {"tool": "get_time", "parameters": {"timezone": "America/Toronto"}}}
+{"input": "柏林时间是多少", "output": {"tool": "get_time", "parameters": {"timezone": "Europe/Berlin"}}}
+{"input": "今天几号？", "output": {"tool": "get_time", "parameters": {}}}
+{"input": "我需要知道现在的日期和时间", "output": {"tool": "get_time", "parameters": {}}}
+{"input": "洛杉矶现在的时间", "output": {"tool": "get_time", "parameters": {"timezone": "America/Los_Angeles"}}}
+{"input": "香港时间多少", "output": {"tool": "get_time", "parameters": {"timezone": "Asia/Hong_Kong"}}}
+{"input": "我下周要去纽约，帮我看看现在纽约时间", "output": {"tool": "get_time", "parameters": {"timezone": "America/New_York"}}}
+{"input": "请问UTC时间现在是多少", "output": {"tool": "get_time", "parameters": {"timezone": "UTC"}}}
+{"input": "能报一下当前时间吗", "output": {"tool": "get_time", "parameters": {}}}

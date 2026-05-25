@@ -1,0 +1,200 @@
+{"input": "在日志文件error.log里搜索'ERROR'关键词", "output": {"tool": "search_in_file", "parameters": {"path": "error.log", "keyword": "ERROR"}}}
+{"input": "帮我从notes.txt中查找'会议记录'", "output": {"tool": "search_in_file", "parameters": {"path": "notes.txt", "keyword": "会议记录"}}}
+{"input": "查一下config.ini有没有'debug=true'", "output": {"tool": "search_in_file", "parameters": {"path": "config.ini", "keyword": "debug=true"}}}
+{"input": "在data.csv里搜一下'2024'", "output": {"tool": "search_in_file", "parameters": {"path": "data.csv", "keyword": "2024"}}}
+{"input": "帮我找找README.md中的'安装步骤'", "output": {"tool": "search_in_file", "parameters": {"path": "README.md", "keyword": "安装步骤"}}}
+{"input": "从server.log里搜索'Connection refused'", "output": {"tool": "search_in_file", "parameters": {"path": "server.log", "keyword": "Connection refused"}}}
+{"input": "查一下project文档里有没有'API'这个词", "output": {"tool": "search_in_file", "parameters": {"path": "project", "keyword": "API"}}}
+{"input": "在report.txt中查找'增长趋势'", "output": {"tool": "search_in_file", "parameters": {"path": "report.txt", "keyword": "增长趋势"}}}
+{"input": "帮我搜一下code.py里的'def main'", "output": {"tool": "search_in_file", "parameters": {"path": "code.py", "keyword": "def main"}}}
+{"input": "检查一下settings.json有没有'port'字段", "output": {"tool": "search_in_file", "parameters": {"path": "settings.json", "keyword": "port"}}}
+{"input": "从access.log里找'403'错误", "output": {"tool": "search_in_file", "parameters": {"path": "access.log", "keyword": "403"}}}
+{"input": "在notes.txt里搜一搜'待办事项'", "output": {"tool": "search_in_file", "parameters": {"path": "notes.txt", "keyword": "待办事项"}}}
+{"input": "帮我查下index.html中'contact'的位置", "output": {"tool": "search_in_file", "parameters": {"path": "index.html", "keyword": "contact"}}}
+{"input": "从myfile.txt里搜'重要'", "output": {"tool": "search_in_file", "parameters": {"path": "myfile.txt", "keyword": "重要"}}}
+{"input": "在log.txt中搜索'error'（大小写不敏感）", "output": {"tool": "search_in_file", "parameters": {"path": "log.txt", "keyword": "error"}}}
+{"input": "查一下config.yaml里的'database'配置", "output": {"tool": "search_in_file", "parameters": {"path": "config.yaml", "keyword": "database"}}}
+{"input": "帮我从data.txt里找所有出现'苹果'的行", "output": {"tool": "search_in_file", "parameters": {"path": "data.txt", "keyword": "苹果"}}}
+{"input": "在文档doc.docx里搜索'结论'", "output": {"tool": "search_in_file", "parameters": {"path": "doc.docx", "keyword": "结论"}}}
+{"input": "从source.c中查找'printf'", "output": {"tool": "search_in_file", "parameters": {"path": "source.c", "keyword": "printf"}}}
+{"input": "在test.txt里搜一下'test'", "output": {"tool": "search_in_file", "parameters": {"path": "test.txt", "keyword": "test"}}}
+{"input": "帮我查查readme里有没有'license'", "output": {"tool": "search_in_file", "parameters": {"path": "readme", "keyword": "license"}}}
+{"input": "在error.log中搜索'failed'", "output": {"tool": "search_in_file", "parameters": {"path": "error.log", "keyword": "failed"}}}
+{"input": "从notes.txt里找'生日'这个词", "output": {"tool": "search_in_file", "parameters": {"path": "notes.txt", "keyword": "生日"}}}
+{"input": "帮我搜一下config.ini中的'timeout'值", "output": {"tool": "search_in_file", "parameters": {"path": "config.ini", "keyword": "timeout"}}}
+{"input": "在data.csv中查找'北京'", "output": {"tool": "search_in_file", "parameters": {"path": "data.csv", "keyword": "北京"}}}
+{"input": "查一下server.log有没有'警告'", "output": {"tool": "search_in_file", "parameters": {"path": "server.log", "keyword": "警告"}}}
+{"input": "在project.txt里找'目标'", "output": {"tool": "search_in_file", "parameters": {"path": "project.txt", "keyword": "目标"}}}
+{"input": "从report.pdf中搜索'摘要'（虽然PDF可能不支持，但假设文件为文本）", "output": {"tool": "search_in_file", "parameters": {"path": "report.pdf", "keyword": "摘要"}}}
+{"input": "帮我看看code.js里有没有'console.log'", "output": {"tool": "search_in_file", "parameters": {"path": "code.js", "keyword": "console.log"}}}
+{"input": "在settings.json中找'host'", "output": {"tool": "search_in_file", "parameters": {"path": "settings.json", "keyword": "host"}}}
+{"input": "从access.log里搜'GET /api'", "output": {"tool": "search_in_file", "parameters": {"path": "access.log", "keyword": "GET /api"}}}
+{"input": "在todo.txt中搜索'完成'", "output": {"tool": "search_in_file", "parameters": {"path": "todo.txt", "keyword": "完成"}}}
+{"input": "查一下my_notes.txt里的'密码'", "output": {"tool": "search_in_file", "parameters": {"path": "my_notes.txt", "keyword": "密码"}}}
+{"input": "从test.log里找'异常'", "output": {"tool": "search_in_file", "parameters": {"path": "test.log", "keyword": "异常"}}}
+{"input": "在README中搜索'如何安装'", "output": {"tool": "search_in_file", "parameters": {"path": "README", "keyword": "如何安装"}}}
+{"input": "帮我查查data.txt里有没有'完成'", "output": {"tool": "search_in_file", "parameters": {"path": "data.txt", "keyword": "完成"}}}
+{"input": "在notes.txt里搜一下'购物清单'", "output": {"tool": "search_in_file", "parameters": {"path": "notes.txt", "keyword": "购物清单"}}}
+{"input": "从error.log中查找'StackOverflow'", "output": {"tool": "search_in_file", "parameters": {"path": "error.log", "keyword": "StackOverflow"}}}
+{"input": "在config.ini里搜'username'", "output": {"tool": "search_in_file", "parameters": {"path": "config.ini", "keyword": "username"}}}
+{"input": "查一下code.py中的'#TODO'", "output": {"tool": "search_in_file", "parameters": {"path": "code.py", "keyword": "#TODO"}}}
+{"input": "从server.log里找'500 Internal Server Error'", "output": {"tool": "search_in_file", "parameters": {"path": "server.log", "keyword": "500 Internal Server Error"}}}
+{"input": "在report.txt中搜索'第一季度'", "output": {"tool": "search_in_file", "parameters": {"path": "report.txt", "keyword": "第一季度"}}}
+{"input": "帮我搜一下data.csv中的'总计'", "output": {"tool": "search_in_file", "parameters": {"path": "data.csv", "keyword": "总计"}}}
+{"input": "从notes.txt里找'地址'", "output": {"tool": "search_in_file", "parameters": {"path": "notes.txt", "keyword": "地址"}}}
+{"input": "在project文件里搜'截止日期'", "output": {"tool": "search_in_file", "parameters": {"path": "project", "keyword": "截止日期"}}}
+{"input": "查一下log.txt里有没有'成功'", "output": {"tool": "search_in_file", "parameters": {"path": "log.txt", "keyword": "成功"}}}
+{"input": "从config.json中搜索'verbose'", "output": {"tool": "search_in_file", "parameters": {"path": "config.json", "keyword": "verbose"}}}
+{"input": "帮我看看index.html里的'navigation'", "output": {"tool": "search_in_file", "parameters": {"path": "index.html", "keyword": "navigation"}}}
+{"input": "在test.txt中查找'pass'", "output": {"tool": "search_in_file", "parameters": {"path": "test.txt", "keyword": "pass"}}}
+{"input": "从个人笔记.txt里搜'工作计划'", "output": {"tool": "search_in_file", "parameters": {"path": "个人笔记.txt", "keyword": "工作计划"}}}
+{"input": "在文件README.md里搜索error", "output": {"tool": "search_in_file", "parameters": {"path": "README.md", "keyword": "error"}}}
+{"input": "帮我查一下log.txt里有没有失败记录", "output": {"tool": "search_in_file", "parameters": {"path": "log.txt", "keyword": "失败"}}}
+{"input": "搜一下config.yaml里的port", "output": {"tool": "search_in_file", "parameters": {"path": "config.yaml", "keyword": "port"}}}
+{"input": "在/home/user/report.docx里找'2024'", "output": {"tool": "search_in_file", "parameters": {"path": "/home/user/report.docx", "keyword": "2024"}}}
+{"input": "查一下src/main.py里有没有TODO", "output": {"tool": "search_in_file", "parameters": {"path": "src/main.py", "keyword": "TODO"}}}
+{"input": "search in file notes.txt for apple", "output": {"tool": "search_in_file", "parameters": {"path": "notes.txt", "keyword": "apple"}}}
+{"input": "文件data.csv里找一下张三的电话", "output": {"tool": "search_in_file", "parameters": {"path": "data.csv", "keyword": "张三"}}}
+{"input": "帮我从project/plan.pdf里搜'deadline'", "output": {"tool": "search_in_file", "parameters": {"path": "project/plan.pdf", "keyword": "deadline"}}}
+{"input": "在server.log中查找ERROR", "output": {"tool": "search_in_file", "parameters": {"path": "server.log", "keyword": "ERROR"}}}
+{"input": "搜索文档draft.md里的'注意事项'", "output": {"tool": "search_in_file", "parameters": {"path": "draft.md", "keyword": "注意事项"}}}
+{"input": "诶帮我看看那个配置文件里有没有database字段", "output": {"tool": "search_in_file", "parameters": {"path": "config.json", "keyword": "database"}}}
+{"input": "把test.txt里所有出现'bug'的地方找出来", "output": {"tool": "search_in_file", "parameters": {"path": "test.txt", "keyword": "bug"}}}
+{"input": "在代码文件app.js里搜一下'function'", "output": {"tool": "search_in_file", "parameters": {"path": "app.js", "keyword": "function"}}}
+{"input": "帮我查下/home/data/sales.xlsx里有没有'2023'", "output": {"tool": "search_in_file", "parameters": {"path": "/home/data/sales.xlsx", "keyword": "2023"}}}
+{"input": "搜索一下这个文件：/var/log/syslog，关键字是'ssh'", "output": {"tool": "search_in_file", "parameters": {"path": "/var/log/syslog", "keyword": "ssh"}}}
+{"input": "在readme里找'installation'这个单词", "output": {"tool": "search_in_file", "parameters": {"path": "readme", "keyword": "installation"}}}
+{"input": "帮我把document.txt里的'password'都搜出来", "output": {"tool": "search_in_file", "parameters": {"path": "document.txt", "keyword": "password"}}}
+{"input": "查report.docx里有没有'结论'二字", "output": {"tool": "search_in_file", "parameters": {"path": "report.docx", "keyword": "结论"}}}
+{"input": "在settings.ini中查找'timeout'", "output": {"tool": "search_in_file", "parameters": {"path": "settings.ini", "keyword": "timeout"}}}
+{"input": "我想知道日志文件里有没有'critical'", "output": {"tool": "search_in_file", "parameters": {"path": "app.log", "keyword": "critical"}}}
+{"input": "搜一下checklist.txt里的'已完成'", "output": {"tool": "search_in_file", "parameters": {"path": "checklist.txt", "keyword": "已完成"}}}
+{"input": "在/usr/share/doc/notes.txt里找'重要'", "output": {"tool": "search_in_file", "parameters": {"path": "/usr/share/doc/notes.txt", "keyword": "重要"}}}
+{"input": "帮我从index.html里搜'<div'", "output": {"tool": "search_in_file", "parameters": {"path": "index.html", "keyword": "<div"}}}
+{"input": "文件列表里有个叫draft2.md的，搜一下'附录'", "output": {"tool": "search_in_file", "parameters": {"path": "draft2.md", "keyword": "附录"}}}
+{"input": "我要在配置文件里找一下'localhost'", "output": {"tool": "search_in_file", "parameters": {"path": "config.yml", "keyword": "localhost"}}}
+{"input": "帮我搜一搜inventory.csv里有没有'2024-01'", "output": {"tool": "search_in_file", "parameters": {"path": "inventory.csv", "keyword": "2024-01"}}}
+{"input": "在错误日志error_log.txt里搜索'OutOfMemory'", "output": {"tool": "search_in_file", "parameters": {"path": "error_log.txt", "keyword": "OutOfMemory"}}}
+{"input": "查一下README文件里的'License'", "output": {"tool": "search_in_file", "parameters": {"path": "README", "keyword": "License"}}}
+{"input": "在论文paper.docx里搜'Machine Learning'", "output": {"tool": "search_in_file", "parameters": {"path": "paper.docx", "keyword": "Machine Learning"}}}
+{"input": "帮我搜一下这个文件/backup/data.txt，词是'recovery'", "output": {"tool": "search_in_file", "parameters": {"path": "/backup/data.txt", "keyword": "recovery"}}}
+{"input": "在文件list.txt里搜索'完成'", "output": {"tool": "search_in_file", "parameters": {"path": "list.txt", "keyword": "完成"}}}
+{"input": "我从桌面上那个notes.txt里找一下'会议'", "output": {"tool": "search_in_file", "parameters": {"path": "notes.txt", "keyword": "会议"}}}
+{"input": "帮我查查日志文件中有没有'warning'", "output": {"tool": "search_in_file", "parameters": {"path": "system.log", "keyword": "warning"}}}
+{"input": "在源码文件夹里有个main.py，搜一下'if __name__'", "output": {"tool": "search_in_file", "parameters": {"path": "main.py", "keyword": "if __name__"}}}
+{"input": "我想在data.json里找到所有'id'的出现", "output": {"tool": "search_in_file", "parameters": {"path": "data.json", "keyword": "id"}}}
+{"input": "搜一下notes.txt里的'明天'", "output": {"tool": "search_in_file", "parameters": {"path": "notes.txt", "keyword": "明天"}}}
+{"input": "在config.properties中搜索'debug'", "output": {"tool": "search_in_file", "parameters": {"path": "config.properties", "keyword": "debug"}}}
+{"input": "找一下report.docx里的'Table 1'", "output": {"tool": "search_in_file", "parameters": {"path": "report.docx", "keyword": "Table 1"}}}
+{"input": "帮我从project/report.md里搜索'总结'", "output": {"tool": "search_in_file", "parameters": {"path": "project/report.md", "keyword": "总结"}}}
+{"input": "在/var/www/html/index.html里搜'<title>'", "output": {"tool": "search_in_file", "parameters": {"path": "/var/www/html/index.html", "keyword": "<title>"}}}
+{"input": "搜索文档draft.txt里有没有'版权'", "output": {"tool": "search_in_file", "parameters": {"path": "draft.txt", "keyword": "版权"}}}
+{"input": "在test.log中查找'fail'", "output": {"tool": "search_in_file", "parameters": {"path": "test.log", "keyword": "fail"}}}
+{"input": "帮我查查那个叫article.md的文件里'参考文献'", "output": {"tool": "search_in_file", "parameters": {"path": "article.md", "keyword": "参考文献"}}}
+{"input": "在settings.py里搜索'django'", "output": {"tool": "search_in_file", "parameters": {"path": "settings.py", "keyword": "django"}}}
+{"input": "我想从备忘录memo.txt里找到'经理'", "output": {"tool": "search_in_file", "parameters": {"path": "memo.txt", "keyword": "经理"}}}
+{"input": "搜一下这个文件schema.sql里的'CREATE TABLE'", "output": {"tool": "search_in_file", "parameters": {"path": "schema.sql", "keyword": "CREATE TABLE"}}}
+{"input": "在/root/backup/log.txt里搜索'2024-12'", "output": {"tool": "search_in_file", "parameters": {"path": "/root/backup/log.txt", "keyword": "2024-12"}}}
+{"input": "查一下index.md里的'目录'", "output": {"tool": "search_in_file", "parameters": {"path": "index.md", "keyword": "目录"}}}
+{"input": "在file.txt里找一下'hello world'", "output": {"tool": "search_in_file", "parameters": {"path": "file.txt", "keyword": "hello world"}}}
+{"input": "帮我搜一下这个文件，路径是C:\\Users\\admin\\notes.txt，查'密码'", "output": {"tool": "search_in_file", "parameters": {"path": "C:\\Users\\admin\\notes.txt", "keyword": "密码"}}}
+{"input": "在文件 /home/user/report.txt 中搜索关键词 '错误'", "output": {"tool": "search_in_file", "parameters": {"path": "/home/user/report.txt", "keyword": "错误"}}}
+{"input": "帮我查一下 notes.md 里有没有'会议'这个词", "output": {"tool": "search_in_file", "parameters": {"path": "notes.md", "keyword": "会议"}}}
+{"input": "搜索 ./data/logs/app.log 中的 'ERROR'", "output": {"tool": "search_in_file", "parameters": {"path": "./data/logs/app.log", "keyword": "ERROR"}}}
+{"input": "在配置文件中找一下 'password' 字段", "output": {"tool": "search_in_file", "parameters": {"path": "配置", "keyword": "password"}}}
+{"input": "诶，帮我看看 todo.txt 里有没有'买菜'", "output": {"tool": "search_in_file", "parameters": {"path": "todo.txt", "keyword": "买菜"}}}
+{"input": "在 project/README.md 里搜一下 'installation'", "output": {"tool": "search_in_file", "parameters": {"path": "project/README.md", "keyword": "installation"}}}
+{"input": "我想从 budget.csv 里找所有出现'2024'的行", "output": {"tool": "search_in_file", "parameters": {"path": "budget.csv", "keyword": "2024"}}}
+{"input": "帮我查查 /var/log/syslog 里有没有'failed'", "output": {"tool": "search_in_file", "parameters": {"path": "/var/log/syslog", "keyword": "failed"}}}
+{"input": "搜索文档 合同.docx 中'甲方'出现的位置", "output": {"tool": "search_in_file", "parameters": {"path": "合同.docx", "keyword": "甲方"}}}
+{"input": "在 source/main.py 里搜索 'TODO'", "output": {"tool": "search_in_file", "parameters": {"path": "source/main.py", "keyword": "TODO"}}}
+{"input": "给我查一下 data.txt 里有没有'温度'", "output": {"tool": "search_in_file", "parameters": {"path": "data.txt", "keyword": "温度"}}}
+{"input": "在 /etc/nginx/nginx.conf 中搜索 'server_name'", "output": {"tool": "search_in_file", "parameters": {"path": "/etc/nginx/nginx.conf", "keyword": "server_name"}}}
+{"input": "帮我找 docs/notes.txt 里的'总结'", "output": {"tool": "search_in_file", "parameters": {"path": "docs/notes.txt", "keyword": "总结"}}}
+{"input": "在 access.log 里找所有 '404'", "output": {"tool": "search_in_file", "parameters": {"path": "access.log", "keyword": "404"}}}
+{"input": "搜索 resume.pdf 中的'工作经验'（我知道是PDF，但假装可以搜）", "output": {"tool": "search_in_file", "parameters": {"path": "resume.pdf", "keyword": "工作经验"}}}
+{"input": "在 ~/projects/代码/main.c 里查一下 'printf'", "output": {"tool": "search_in_file", "parameters": {"path": "~/projects/代码/main.c", "keyword": "printf"}}}
+{"input": "帮我搜一下 config.json 里有没有'localhost'", "output": {"tool": "search_in_file", "parameters": {"path": "config.json", "keyword": "localhost"}}}
+{"input": "在备份文件 backup.sql 中查找 'DROP TABLE'", "output": {"tool": "search_in_file", "parameters": {"path": "backup.sql", "keyword": "DROP TABLE"}}}
+{"input": "查一下 essay.txt 里'教育'这个关键词", "output": {"tool": "search_in_file", "parameters": {"path": "essay.txt", "keyword": "教育"}}}
+{"input": "在 /usr/share/nginx/html/index.html 里搜索 '欢迎'", "output": {"tool": "search_in_file", "parameters": {"path": "/usr/share/nginx/html/index.html", "keyword": "欢迎"}}}
+{"input": "帮我找找 report.md 中有没有'结论'", "output": {"tool": "search_in_file", "parameters": {"path": "report.md", "keyword": "结论"}}}
+{"input": "在 .env 文件里搜索 'API_KEY'", "output": {"tool": "search_in_file", "parameters": {"path": ".env", "keyword": "API_KEY"}}}
+{"input": "搜索 /home/user/Documents/letter.txt 里的'你好'", "output": {"tool": "search_in_file", "parameters": {"path": "/home/user/Documents/letter.txt", "keyword": "你好"}}}
+{"input": "在诗词.txt 里找'明月'", "output": {"tool": "search_in_file", "parameters": {"path": "诗词.txt", "keyword": "明月"}}}
+{"input": "帮我查一下 /var/www/html/index.php 中有没有'login'", "output": {"tool": "search_in_file", "parameters": {"path": "/var/www/html/index.php", "keyword": "login"}}}
+{"input": "在 inventory.csv 里搜 'Out of Stock'", "output": {"tool": "search_in_file", "parameters": {"path": "inventory.csv", "keyword": "Out of Stock"}}}
+{"input": "搜索 test.py 中的'assertEqual'", "output": {"tool": "search_in_file", "parameters": {"path": "test.py", "keyword": "assertEqual"}}}
+{"input": "在 notes/读书笔记.txt 里找'深度学习'", "output": {"tool": "search_in_file", "parameters": {"path": "notes/读书笔记.txt", "keyword": "深度学习"}}}
+{"input": "在 /tmp/data.txt 里查一下'临时'", "output": {"tool": "search_in_file", "parameters": {"path": "/tmp/data.txt", "keyword": "临时"}}}
+{"input": "帮我找找 2023-财务报表.xlsx 中'净利润'（假设支持）", "output": {"tool": "search_in_file", "parameters": {"path": "2023-财务报表.xlsx", "keyword": "净利润"}}}
+{"input": "在小说.txt 里搜'主角'", "output": {"tool": "search_in_file", "parameters": {"path": "小说.txt", "keyword": "主角"}}}
+{"input": "搜索 /etc/hosts 里的'127.0.0.1'", "output": {"tool": "search_in_file", "parameters": {"path": "/etc/hosts", "keyword": "127.0.0.1"}}}
+{"input": "在 source/utils.py 里查'def.*'", "output": {"tool": "search_in_file", "parameters": {"path": "source/utils.py", "keyword": "def.*"}}}
+{"input": "帮我搜一下 会议记录.md 中有没有'下次会议'", "output": {"tool": "search_in_file", "parameters": {"path": "会议记录.md", "keyword": "下次会议"}}}
+{"input": "在 history.log 里找'success'", "output": {"tool": "search_in_file", "parameters": {"path": "history.log", "keyword": "success"}}}
+{"input": "在 ./docs/guide.html 中搜索'step'", "output": {"tool": "search_in_file", "parameters": {"path": "./docs/guide.html", "keyword": "step"}}}
+{"input": "检查一下 settings.ini 里有没有'debug'模式", "output": {"tool": "search_in_file", "parameters": {"path": "settings.ini", "keyword": "debug"}}}
+{"input": "在 /root/.bashrc 中搜索'alias'", "output": {"tool": "search_in_file", "parameters": {"path": "/root/.bashrc", "keyword": "alias"}}}
+{"input": "帮我找找 学习计划.txt 里的'英语'", "output": {"tool": "search_in_file", "parameters": {"path": "学习计划.txt", "keyword": "英语"}}}
+{"input": "在 data/sales_2024.csv 里搜'quarter'", "output": {"tool": "search_in_file", "parameters": {"path": "data/sales_2024.csv", "keyword": "quarter"}}}
+{"input": "查一下 poetry.txt 中'雨'这个字", "output": {"tool": "search_in_file", "parameters": {"path": "poetry.txt", "keyword": "雨"}}}
+{"input": "在 /var/log/nginx/error.log 里找'PHP Fatal error'", "output": {"tool": "search_in_file", "parameters": {"path": "/var/log/nginx/error.log", "keyword": "PHP Fatal error"}}}
+{"input": "搜索 项目计划.docx 里的'截止日期'", "output": {"tool": "search_in_file", "parameters": {"path": "项目计划.docx", "keyword": "截止日期"}}}
+{"input": "在 .gitignore 文件中搜索'.idea'", "output": {"tool": "search_in_file", "parameters": {"path": ".gitignore", "keyword": ".idea"}}}
+{"input": "帮我查一下 README.txt 里'安装步骤'", "output": {"tool": "search_in_file", "parameters": {"path": "README.txt", "keyword": "安装步骤"}}}
+{"input": "在 /home/user/代码/app.js 里搜'fetch'", "output": {"tool": "search_in_file", "parameters": {"path": "/home/user/代码/app.js", "keyword": "fetch"}}}
+{"input": "搜索 notes/2024.md 中的'年度总结'", "output": {"tool": "search_in_file", "parameters": {"path": "notes/2024.md", "keyword": "年度总结"}}}
+{"input": "在 /opt/backup/db.sql 里查'INSERT INTO'", "output": {"tool": "search_in_file", "parameters": {"path": "/opt/backup/db.sql", "keyword": "INSERT INTO"}}}
+{"input": "帮我看看 settings.py 里有没'DATABASES'", "output": {"tool": "search_in_file", "parameters": {"path": "settings.py", "keyword": "DATABASES"}}}
+{"input": "在 工作周报.txt 中搜索'本周计划'", "output": {"tool": "search_in_file", "parameters": {"path": "工作周报.txt", "keyword": "本周计划"}}}
+{"input": "在 /var/log/secure 里搜'sshd'错误", "output": {"tool": "search_in_file", "parameters": {"path": "/var/log/secure", "keyword": "sshd"}}}
+{"input": "帮我找一下文件abc.txt里的'error'关键词", "output": {"tool": "search_in_file", "parameters": {"path": "abc.txt", "keyword": "error"}}}
+{"input": "在readme.md里搜索'todo'", "output": {"tool": "search_in_file", "parameters": {"path": "readme.md", "keyword": "todo"}}}
+{"input": "查一下log.txt里面有没有'warning'", "output": {"tool": "search_in_file", "parameters": {"path": "log.txt", "keyword": "warning"}}}
+{"input": "搜索配置文件config.yaml里的'password'", "output": {"tool": "search_in_file", "parameters": {"path": "config.yaml", "keyword": "password"}}}
+{"input": "诶帮我看看report.docx里有没有'budget'这个词", "output": {"tool": "search_in_file", "parameters": {"path": "report.docx", "keyword": "budget"}}}
+{"input": "在source/code.py里找'FIXME'", "output": {"tool": "search_in_file", "parameters": {"path": "source/code.py", "keyword": "FIXME"}}}
+{"input": "帮我从notes.txt里搜一下'meeting'", "output": {"tool": "search_in_file", "parameters": {"path": "notes.txt", "keyword": "meeting"}}}
+{"input": "查一下data.csv文件里有没有'NaN'", "output": {"tool": "search_in_file", "parameters": {"path": "data.csv", "keyword": "NaN"}}}
+{"input": "搜索/home/user/docs/plan.pdf里的'deadline'", "output": {"tool": "search_in_file", "parameters": {"path": "/home/user/docs/plan.pdf", "keyword": "deadline"}}}
+{"input": "在日志文件server.log里找'ERROR 500'", "output": {"tool": "search_in_file", "parameters": {"path": "server.log", "keyword": "ERROR 500"}}}
+{"input": "帮我查一下README里有没有'installation'", "output": {"tool": "search_in_file", "parameters": {"path": "README", "keyword": "installation"}}}
+{"input": "搜一下test.txt里的'bug'", "output": {"tool": "search_in_file", "parameters": {"path": "test.txt", "keyword": "bug"}}}
+{"input": "查找文件input.json里的'email'字段", "output": {"tool": "search_in_file", "parameters": {"path": "input.json", "keyword": "email"}}}
+{"input": "看看notes.md里有没有'important'", "output": {"tool": "search_in_file", "parameters": {"path": "notes.md", "keyword": "important"}}}
+{"input": "在project/docs/requirements.txt中搜索'flask'", "output": {"tool": "search_in_file", "parameters": {"path": "project/docs/requirements.txt", "keyword": "flask"}}}
+{"input": "帮我找一下backup.sql里的'table_name'", "output": {"tool": "search_in_file", "parameters": {"path": "backup.sql", "keyword": "table_name"}}}
+{"input": "搜索Dockerfile里的'COPY'", "output": {"tool": "search_in_file", "parameters": {"path": "Dockerfile", "keyword": "COPY"}}}
+{"input": "查一下.env文件里有没有'API_KEY'", "output": {"tool": "search_in_file", "parameters": {"path": ".env", "keyword": "API_KEY"}}}
+{"input": "在index.html里搜'<script>'", "output": {"tool": "search_in_file", "parameters": {"path": "index.html", "keyword": "<script>"}}}
+{"input": "帮我搜一下logfile2024.txt里的'failed'", "output": {"tool": "search_in_file", "parameters": {"path": "logfile2024.txt", "keyword": "failed"}}}
+{"input": "找找看config.json里的'port'", "output": {"tool": "search_in_file", "parameters": {"path": "config.json", "keyword": "port"}}}
+{"input": "在src/main.py里搜索'todo'", "output": {"tool": "search_in_file", "parameters": {"path": "src/main.py", "keyword": "todo"}}}
+{"input": "查一下/var/log/syslog里的'critical'", "output": {"tool": "search_in_file", "parameters": {"path": "/var/log/syslog", "keyword": "critical"}}}
+{"input": "搜索test_data.csv里的'null'", "output": {"tool": "search_in_file", "parameters": {"path": "test_data.csv", "keyword": "null"}}}
+{"input": "帮我从budget.xlsx里找'Q3'", "output": {"tool": "search_in_file", "parameters": {"path": "budget.xlsx", "keyword": "Q3"}}}
+{"input": "在deployment.yaml里搜索'replicas'", "output": {"tool": "search_in_file", "parameters": {"path": "deployment.yaml", "keyword": "replicas"}}}
+{"input": "查找license.txt里的'MIT'", "output": {"tool": "search_in_file", "parameters": {"path": "license.txt", "keyword": "MIT"}}}
+{"input": "帮我看看changelog.md里有没有'v2.0'", "output": {"tool": "search_in_file", "parameters": {"path": "changelog.md", "keyword": "v2.0"}}}
+{"input": "搜索report.pdf里的'revenue'", "output": {"tool": "search_in_file", "parameters": {"path": "report.pdf", "keyword": "revenue"}}}
+{"input": "在todo.txt里搜一下'urgent'", "output": {"tool": "search_in_file", "parameters": {"path": "todo.txt", "keyword": "urgent"}}}
+{"input": "查一下article.docx里有没有'climate change'", "output": {"tool": "search_in_file", "parameters": {"path": "article.docx", "keyword": "climate change"}}}
+{"input": "帮我找找src/utils/helper.js里的'export'", "output": {"tool": "search_in_file", "parameters": {"path": "src/utils/helper.js", "keyword": "export"}}}
+{"input": "搜索data/raw/input.txt里的'#END'", "output": {"tool": "search_in_file", "parameters": {"path": "data/raw/input.txt", "keyword": "#END"}}}
+{"input": "在results/out.log里查找'success'", "output": {"tool": "search_in_file", "parameters": {"path": "results/out.log", "keyword": "success"}}}
+{"input": "帮我从notes/meeting_notes.md里搜'action item'", "output": {"tool": "search_in_file", "parameters": {"path": "notes/meeting_notes.md", "keyword": "action item"}}}
+{"input": "查一下./config/settings.ini里有没有'debug'", "output": {"tool": "search_in_file", "parameters": {"path": "./config/settings.ini", "keyword": "debug"}}}
+{"input": "搜索archive.zip里的temp.txt? 不是，我要直接搜文件里的关键字，在archive/old_notes.txt里找'project'", "output": {"tool": "search_in_file", "parameters": {"path": "archive/old_notes.txt", "keyword": "project"}}}
+{"input": "帮我看看这个文件有没有错误：error_log.txt里找'Exception'", "output": {"tool": "search_in_file", "parameters": {"path": "error_log.txt", "keyword": "Exception"}}}
+{"input": "在recipes.md里搜索'ingredients'", "output": {"tool": "search_in_file", "parameters": {"path": "recipes.md", "keyword": "ingredients"}}}
+{"input": "找一下合同contract.pdf里的'termination'", "output": {"tool": "search_in_file", "parameters": {"path": "contract.pdf", "keyword": "termination"}}}
+{"input": "搜索/documents/report_final.docx里的'conclusion'", "output": {"tool": "search_in_file", "parameters": {"path": "/documents/report_final.docx", "keyword": "conclusion"}}}
+{"input": "帮我从list.txt里找'completed'", "output": {"tool": "search_in_file", "parameters": {"path": "list.txt", "keyword": "completed"}}}
+{"input": "在代码库的src/views/index.vue里搜索'v-model'", "output": {"tool": "search_in_file", "parameters": {"path": "src/views/index.vue", "keyword": "v-model"}}}
+{"input": "查一下backup/2024-01-01.sql里的'drop'", "output": {"tool": "search_in_file", "parameters": {"path": "backup/2024-01-01.sql", "keyword": "drop"}}}
+{"input": "搜索manual.pdf里的'troubleshooting'", "output": {"tool": "search_in_file", "parameters": {"path": "manual.pdf", "keyword": "troubleshooting"}}}
+{"input": "在playbook.yml里搜索'hosts'", "output": {"tool": "search_in_file", "parameters": {"path": "playbook.yml", "keyword": "hosts"}}}
+{"input": "帮我找找docker-compose.yml里的'volume'", "output": {"tool": "search_in_file", "parameters": {"path": "docker-compose.yml", "keyword": "volume"}}}
+{"input": "查一下schedule.xlsx里有没有'Monday'", "output": {"tool": "search_in_file", "parameters": {"path": "schedule.xlsx", "keyword": "Monday"}}}
+{"input": "搜索inventory.csv里的'item_id'", "output": {"tool": "search_in_file", "parameters": {"path": "inventory.csv", "keyword": "item_id"}}}

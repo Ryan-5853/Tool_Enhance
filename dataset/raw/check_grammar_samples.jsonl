@@ -1,0 +1,200 @@
+{"input": "帮我检查这句话的语法", "output": {"tool": "check_grammar", "parameters": {"text": "帮我检查这句话的语法"}}}
+{"input": "看看这个句子有没有语法错误：He go to school yesterday.", "output": {"tool": "check_grammar", "parameters": {"text": "He go to school yesterday."}}}
+{"input": "语法检查一下：I have went to the store.", "output": {"tool": "check_grammar", "parameters": {"text": "I have went to the store."}}}
+{"input": "检查拼写：recieve", "output": {"tool": "check_grammar", "parameters": {"text": "recieve"}}}
+{"input": "帮我看看这段话有没有语法问题：Their are many people.", "output": {"tool": "check_grammar", "parameters": {"text": "Their are many people."}}}
+{"input": "这句话对吗：She don't like coffee.", "output": {"tool": "check_grammar", "parameters": {"text": "She don't like coffee."}}}
+{"input": "语法纠错：He can sings well.", "output": {"tool": "check_grammar", "parameters": {"text": "He can sings well."}}}
+{"input": "检查这个英文句子：The cat sit on the mat.", "output": {"tool": "check_grammar", "parameters": {"text": "The cat sit on the mat."}}}
+{"input": "帮我看下这个句子有没有毛病：Me and him went to the park.", "output": {"tool": "check_grammar", "parameters": {"text": "Me and him went to the park."}}}
+{"input": "语法检查：He don't have no money.", "output": {"tool": "check_grammar", "parameters": {"text": "He don't have no money."}}}
+{"input": "您好，请帮我检查一下这段话的语法：There is three apples.", "output": {"tool": "check_grammar", "parameters": {"text": "There is three apples."}}}
+{"input": "帮我看看这封邮件有没有语法错误：Dear sir, I am writing to apply for the position.", "output": {"tool": "check_grammar", "parameters": {"text": "Dear sir, I am writing to apply for the position."}}}
+{"input": "检查拼写和语法：accommodation", "output": {"tool": "check_grammar", "parameters": {"text": "accommodation"}}}
+{"input": "有没有语法错误？It is raining outside, so we should bring a umbrella.", "output": {"tool": "check_grammar", "parameters": {"text": "It is raining outside, so we should bring a umbrella."}}}
+{"input": "看看这个句子哪里错了：The childrens are playing.", "output": {"tool": "check_grammar", "parameters": {"text": "The childrens are playing."}}}
+{"input": "帮我语法校正：I go to school everyday.", "output": {"tool": "check_grammar", "parameters": {"text": "I go to school everyday."}}}
+{"input": "检查这段文字：She is more taller than him.", "output": {"tool": "check_grammar", "parameters": {"text": "She is more taller than him."}}}
+{"input": "句子是否有语法问题？This is a book which I bought it yesterday.", "output": {"tool": "check_grammar", "parameters": {"text": "This is a book which I bought it yesterday."}}}
+{"input": "请检查语法错误：I have been to Paris last year.", "output": {"tool": "check_grammar", "parameters": {"text": "I have been to Paris last year."}}}
+{"input": "帮我看看这个拼写对吗：neccessary", "output": {"tool": "check_grammar", "parameters": {"text": "neccessary"}}}
+{"input": "语法检查：Each of the students have a book.", "output": {"tool": "check_grammar", "parameters": {"text": "Each of the students have a book."}}}
+{"input": "检查下这段话：He said that he will come tomorrow.", "output": {"tool": "check_grammar", "parameters": {"text": "He said that he will come tomorrow."}}}
+{"input": "帮我看看这个句子：The dog wagged its tail.", "output": {"tool": "check_grammar", "parameters": {"text": "The dog wagged its tail."}}}
+{"input": "这句子有语法错误吗？I don't know nothing.", "output": {"tool": "check_grammar", "parameters": {"text": "I don't know nothing."}}}
+{"input": "看看这句话：She is one of the best student in the class.", "output": {"tool": "check_grammar", "parameters": {"text": "She is one of the best student in the class."}}}
+{"input": "帮我改一下语法：He go to the store yesterday.", "output": {"tool": "check_grammar", "parameters": {"text": "He go to the store yesterday."}}}
+{"input": "检查拼写错误：embarras", "output": {"tool": "check_grammar", "parameters": {"text": "embarras"}}}
+{"input": "检查语法：If I was you, I would go.", "output": {"tool": "check_grammar", "parameters": {"text": "If I was you, I would go."}}}
+{"input": "这句话对吗：Neither John nor Mary are coming.", "output": {"tool": "check_grammar", "parameters": {"text": "Neither John nor Mary are coming."}}}
+{"input": "帮我看下这个句子语法：There is a lot of people here.", "output": {"tool": "check_grammar", "parameters": {"text": "There is a lot of people here."}}}
+{"input": "语法检查：She enjoy playing tennis.", "output": {"tool": "check_grammar", "parameters": {"text": "She enjoy playing tennis."}}}
+{"input": "帮我检查这段文字：The report was wrote by the team.", "output": {"tool": "check_grammar", "parameters": {"text": "The report was wrote by the team."}}}
+{"input": "请检查这句话的语法：He as well as his friends are here.", "output": {"tool": "check_grammar", "parameters": {"text": "He as well as his friends are here."}}}
+{"input": "帮我看看这个单词拼写：receipt", "output": {"tool": "check_grammar", "parameters": {"text": "receipt"}}}
+{"input": "语法纠错：I am looking forward to meet you.", "output": {"tool": "check_grammar", "parameters": {"text": "I am looking forward to meet you."}}}
+{"input": "检查这个句子：The team are playing well.", "output": {"tool": "check_grammar", "parameters": {"text": "The team are playing well."}}}
+{"input": "句子有无语法错误？This is the man who I saw him yesterday.", "output": {"tool": "check_grammar", "parameters": {"text": "This is the man who I saw him yesterday."}}}
+{"input": "检查一下：I have less friends than him.", "output": {"tool": "check_grammar", "parameters": {"text": "I have less friends than him."}}}
+{"input": "帮我看看这段话的语法对不对：If he would have studied, he would have passed.", "output": {"tool": "check_grammar", "parameters": {"text": "If he would have studied, he would have passed."}}}
+{"input": "检查拼写：occurence", "output": {"tool": "check_grammar", "parameters": {"text": "occurence"}}}
+{"input": "语法检查：She don't like neither coffee nor tea.", "output": {"tool": "check_grammar", "parameters": {"text": "She don't like neither coffee nor tea."}}}
+{"input": "帮我查一下这个句子：Everyone have their own opinion.", "output": {"tool": "check_grammar", "parameters": {"text": "Everyone have their own opinion."}}}
+{"input": "看看这句话：I recommend you to go there.", "output": {"tool": "check_grammar", "parameters": {"text": "I recommend you to go there."}}}
+{"input": "检查语法错误：The book that I bought it is interesting.", "output": {"tool": "check_grammar", "parameters": {"text": "The book that I bought it is interesting."}}}
+{"input": "帮我看看这个句子：He is one of those who is always late.", "output": {"tool": "check_grammar", "parameters": {"text": "He is one of those who is always late."}}}
+{"input": "请问这个句子有语法问题吗？It is important that he be here on time.", "output": {"tool": "check_grammar", "parameters": {"text": "It is important that he be here on time."}}}
+{"input": "检查拼写：calendar", "output": {"tool": "check_grammar", "parameters": {"text": "calendar"}}}
+{"input": "帮我改一下英语：I am interesting in learning Chinese.", "output": {"tool": "check_grammar", "parameters": {"text": "I am interesting in learning Chinese."}}}
+{"input": "语法检查：The data is clear.", "output": {"tool": "check_grammar", "parameters": {"text": "The data is clear."}}}
+{"input": "帮我检查这句话：She is more smarter than him.", "output": {"tool": "check_grammar", "parameters": {"text": "She is more smarter than him."}}}
+{"input": "检查下：I wish I was there.", "output": {"tool": "check_grammar", "parameters": {"text": "I wish I was there."}}}
+{"input": "帮我检查这段话有没有语法错误", "output": {"tool": "check_grammar", "parameters": {"text": "这段话"}}}
+{"input": "看看我写的句子对不对", "output": {"tool": "check_grammar", "parameters": {"text": "我写的句子"}}}
+{"input": "语法纠错：I has a apple", "output": {"tool": "check_grammar", "parameters": {"text": "I has a apple"}}}
+{"input": "检查一下英文拼写：recieve", "output": {"tool": "check_grammar", "parameters": {"text": "recieve"}}}
+{"input": "这句话语法对吗？'He don't like it'", "output": {"tool": "check_grammar", "parameters": {"text": "He don't like it"}}}
+{"input": "帮我改一下这段文字里的错别字", "output": {"tool": "check_grammar", "parameters": {"text": "这段文字"}}}
+{"input": "检查语法：'She go to school yesterday'", "output": {"tool": "check_grammar", "parameters": {"text": "She go to school yesterday"}}}
+{"input": "这段话有没有病句？'因为所以他没来'", "output": {"tool": "check_grammar", "parameters": {"text": "因为所以他没来"}}}
+{"input": "拜托看看我论文摘要的语法", "output": {"tool": "check_grammar", "parameters": {"text": "我论文摘要"}}}
+{"input": "检查拼写：accomodation", "output": {"tool": "check_grammar", "parameters": {"text": "accomodation"}}}
+{"input": "诶帮我看看这句话是不是写错了：'Their is a cat'", "output": {"tool": "check_grammar", "parameters": {"text": "Their is a cat"}}}
+{"input": "我要发邮件，先检查下这段话的语法", "output": {"tool": "check_grammar", "parameters": {"text": "这段话"}}}
+{"input": "这段话有语法问题吗？'如果明天不下雨，我就去公园'", "output": {"tool": "check_grammar", "parameters": {"text": "如果明天不下雨，我就去公园"}}}
+{"input": "帮我检查一下这份英文报告里的语法错误", "output": {"tool": "check_grammar", "parameters": {"text": "这份英文报告"}}}
+{"input": "快速检查作文语法：'I goes to school'", "output": {"tool": "check_grammar", "parameters": {"text": "I goes to school"}}}
+{"input": "看看这段文字有没有错字和语法问题", "output": {"tool": "check_grammar", "parameters": {"text": "这段文字"}}}
+{"input": "语法检查：'He have three book'", "output": {"tool": "check_grammar", "parameters": {"text": "He have three book"}}}
+{"input": "帮我挑出这段话里的语病", "output": {"tool": "check_grammar", "parameters": {"text": "这段话"}}}
+{"input": "检查英文：'She don't know' 正确吗", "output": {"tool": "check_grammar", "parameters": {"text": "She don't know"}}}
+{"input": "我要写个公告，先查下语法", "output": {"tool": "check_grammar", "parameters": {"text": "公告内容"}}}
+{"input": "句子有错吗：'每个人都有自己的梦想，但实现它需要努力'", "output": {"tool": "check_grammar", "parameters": {"text": "每个人都有自己的梦想，但实现它需要努力"}}}
+{"input": "把这个句子做语法检查：'There is many people'", "output": {"tool": "check_grammar", "parameters": {"text": "There is many people"}}}
+{"input": "看看我写的这段话是否有语法错误，谢谢", "output": {"tool": "check_grammar", "parameters": {"text": "我写的这段话"}}}
+{"input": "拼写检查：definitely", "output": {"tool": "check_grammar", "parameters": {"text": "definitely"}}}
+{"input": "语法纠错：'如果我是你，我会做不同选择'", "output": {"tool": "check_grammar", "parameters": {"text": "如果我是你，我会做不同选择"}}}
+{"input": "检查语法：'Yesterday I go to park'", "output": {"tool": "check_grammar", "parameters": {"text": "Yesterday I go to park"}}}
+{"input": "我的演讲稿语法对吗？'我们为了共同的目标而努力奋斗'", "output": {"tool": "check_grammar", "parameters": {"text": "我们为了共同的目标而努力奋斗"}}}
+{"input": "帮我看看这句话有没有语法毛病：'他不但学习好，而且品德也好'", "output": {"tool": "check_grammar", "parameters": {"text": "他不但学习好，而且品德也好"}}}
+{"input": "查一下这个英文短语：'in the other hand'", "output": {"tool": "check_grammar", "parameters": {"text": "in the other hand"}}}
+{"input": "帮我检查下这个句子的语法：'She is one of the student who likes music'", "output": {"tool": "check_grammar", "parameters": {"text": "She is one of the student who likes music"}}}
+{"input": "纠正语法错误：'I am look forward to meeting you'", "output": {"tool": "check_grammar", "parameters": {"text": "I am look forward to meeting you"}}}
+{"input": "看看这段话有没有拼写错误：'I definitely beleive you'", "output": {"tool": "check_grammar", "parameters": {"text": "I definitely beleive you"}}}
+{"input": "语法检查：'这问题太复杂了，以至于我无法解决'", "output": {"tool": "check_grammar", "parameters": {"text": "这问题太复杂了，以至于我无法解决"}}}
+{"input": "帮我查语法，这段话是关于工作的：'由于由于天气原因，会议推迟'", "output": {"tool": "check_grammar", "parameters": {"text": "由于由于天气原因，会议推迟"}}}
+{"input": "检查这段文字：'He go to school everyday'", "output": {"tool": "check_grammar", "parameters": {"text": "He go to school everyday"}}}
+{"input": "帮我看看我的申请信语法", "output": {"tool": "check_grammar", "parameters": {"text": "我的申请信"}}}
+{"input": "语法纠错：'I have two child'", "output": {"tool": "check_grammar", "parameters": {"text": "I have two child"}}}
+{"input": "这段话有语病吗？'通过这次活动，使我们的团队更加团结'", "output": {"tool": "check_grammar", "parameters": {"text": "通过这次活动，使我们的团队更加团结"}}}
+{"input": "快速检查拼写：occassion", "output": {"tool": "check_grammar", "parameters": {"text": "occassion"}}}
+{"input": "帮我检查语法，我想发到群里：'通知：明天下午开会，请准时参加'", "output": {"tool": "check_grammar", "parameters": {"text": "通知：明天下午开会，请准时参加"}}}
+{"input": "看看这句话的语法：'I wish I was there'", "output": {"tool": "check_grammar", "parameters": {"text": "I wish I was there"}}}
+{"input": "检查短文语法：'It is important for us to learn english well, because it is widely used in the world'", "output": {"tool": "check_grammar", "parameters": {"text": "It is important for us to learn english well, because it is widely used in the world"}}}
+{"input": "语法纠错：'The book that I borrowed it is interesting'", "output": {"tool": "check_grammar", "parameters": {"text": "The book that I borrowed it is interesting"}}}
+{"input": "帮我查一下这句中文的病句：'我们要不断提高自己的知识水平和'", "output": {"tool": "check_grammar", "parameters": {"text": "我们要不断提高自己的知识水平和"}}}
+{"input": "检查语法：'Each of the students have a book'", "output": {"tool": "check_grammar", "parameters": {"text": "Each of the students have a book"}}}
+{"input": "看看这段话有没有错别字：'他做的非常认真，值得表扬'", "output": {"tool": "check_grammar", "parameters": {"text": "他做的非常认真，值得表扬"}}}
+{"input": "帮我检查语法，顺便翻译一下（但先检查语法）：'I have been studying english for two year'", "output": {"tool": "check_grammar", "parameters": {"text": "I have been studying english for two year"}}}
+{"input": "这段话的语法对吗？'Not only he is smart, but also diligent'", "output": {"tool": "check_grammar", "parameters": {"text": "Not only he is smart, but also diligent"}}}
+{"input": "查一下这个句子：'The results of the study shows that ...'", "output": {"tool": "check_grammar", "parameters": {"text": "The results of the study shows that ..."}}}
+{"input": "语法检查：'如果我昨天去了，我就会看到他'", "output": {"tool": "check_grammar", "parameters": {"text": "如果我昨天去了，我就会看到他"}}}
+{"input": "检查一下这句话的语法：I goes to school.", "output": {"tool": "check_grammar", "parameters": {"text": "I goes to school."}}}
+{"input": "帮我看下这段话有没有拼写错误：The weater is nice.", "output": {"tool": "check_grammar", "parameters": {"text": "The weater is nice."}}}
+{"input": "语法检查：明天我去图书馆和然后吃饭。", "output": {"tool": "check_grammar", "parameters": {"text": "明天我去图书馆和然后吃饭。"}}}
+{"input": "看看这段英文有没有毛病：He don't like apples.", "output": {"tool": "check_grammar", "parameters": {"text": "He don't like apples."}}}
+{"input": "帮我检查语法：Their are many books on the desk.", "output": {"tool": "check_grammar", "parameters": {"text": "Their are many books on the desk."}}}
+{"input": "这句话对吗：She have a car.", "output": {"tool": "check_grammar", "parameters": {"text": "She have a car."}}}
+{"input": "验证下语法：The cat is laying on the sofa.", "output": {"tool": "check_grammar", "parameters": {"text": "The cat is laying on the sofa."}}}
+{"input": "帮我找找这个句子的语法错误：He go to school yesterday.", "output": {"tool": "check_grammar", "parameters": {"text": "He go to school yesterday."}}}
+{"input": "这段话有拼写错误吗？：I recieved your letter.", "output": {"tool": "check_grammar", "parameters": {"text": "I recieved your letter."}}}
+{"input": "检查下语法：If I was you, I would do it.", "output": {"tool": "check_grammar", "parameters": {"text": "If I was you, I would do it."}}}
+{"input": "诶帮我看看这个中文句子通顺吗：因为所以，但是而且。", "output": {"tool": "check_grammar", "parameters": {"text": "因为所以，但是而且。"}}}
+{"input": "帮我检查一下这篇作文的语法：My frineds and me goes to park. ", "output": {"tool": "check_grammar", "parameters": {"text": "My frineds and me goes to park."}}}
+{"input": "有个英文句子帮我纠错：He did not went to work.", "output": {"tool": "check_grammar", "parameters": {"text": "He did not went to work."}}}
+{"input": "语法纠错：The data is very important for us.", "output": {"tool": "check_grammar", "parameters": {"text": "The data is very important for us."}}}
+{"input": "看看这段话有没有语法问题：This is the man who I saw yesterday.", "output": {"tool": "check_grammar", "parameters": {"text": "This is the man who I saw yesterday."}}}
+{"input": "帮我检查拼写：accommodation, seperate, occured", "output": {"tool": "check_grammar", "parameters": {"text": "accommodation, seperate, occured"}}}
+{"input": "语法检查：Each of the students have a book.", "output": {"tool": "check_grammar", "parameters": {"text": "Each of the students have a book."}}}
+{"input": "这句话语法正确吗：The book that I read it is interesting.", "output": {"tool": "check_grammar", "parameters": {"text": "The book that I read it is interesting."}}}
+{"input": "检查下这个句子：I look forward to hear from you.", "output": {"tool": "check_grammar", "parameters": {"text": "I look forward to hear from you."}}}
+{"input": "帮我看看这段英文的语法：She sings good.", "output": {"tool": "check_grammar", "parameters": {"text": "She sings good."}}}
+{"input": "语法纠错：The team are playing well.", "output": {"tool": "check_grammar", "parameters": {"text": "The team are playing well."}}}
+{"input": "这段文字有错误吗：I have less apples than you.", "output": {"tool": "check_grammar", "parameters": {"text": "I have less apples than you."}}}
+{"input": "检查语法：He is one of the best student.", "output": {"tool": "check_grammar", "parameters": {"text": "He is one of the best student."}}}
+{"input": "帮我检查这个中文句子：他昨天去了公园和我。", "output": {"tool": "check_grammar", "parameters": {"text": "他昨天去了公园和我。"}}}
+{"input": "这句话对吗：Neither John nor Mary are coming.", "output": {"tool": "check_grammar", "parameters": {"text": "Neither John nor Mary are coming."}}}
+{"input": "语法检查：I have been working here since two years.", "output": {"tool": "check_grammar", "parameters": {"text": "I have been working here since two years."}}}
+{"input": "帮我纠错：She told me that she will come.", "output": {"tool": "check_grammar", "parameters": {"text": "She told me that she will come."}}}
+{"input": "看看这个句子：The reason why he left was because he was angry.", "output": {"tool": "check_grammar", "parameters": {"text": "The reason why he left was because he was angry."}}}
+{"input": "帮我检查语法：I can't hardly believe it.", "output": {"tool": "check_grammar", "parameters": {"text": "I can't hardly believe it."}}}
+{"input": "这段话有拼写错误吗：Definately, I will attend the meeting.", "output": {"tool": "check_grammar", "parameters": {"text": "Definately, I will attend the meeting."}}}
+{"input": "语法检查：The committee have made their decision.", "output": {"tool": "check_grammar", "parameters": {"text": "The committee have made their decision."}}}
+{"input": "诶帮我看看这段英文哪里不对：I am used to get up early.", "output": {"tool": "check_grammar", "parameters": {"text": "I am used to get up early."}}}
+{"input": "检查下这个中文的语病：我非去不可的想去。", "output": {"tool": "check_grammar", "parameters": {"text": "我非去不可的想去。"}}}
+{"input": "语法纠错：He asked me where was I going.", "output": {"tool": "check_grammar", "parameters": {"text": "He asked me where was I going."}}}
+{"input": "帮我检查这段话的语法：This is the dress which I bought it yesterday.", "output": {"tool": "check_grammar", "parameters": {"text": "This is the dress which I bought it yesterday."}}}
+{"input": "看看有没有语法错误：It is me who is responsible.", "output": {"tool": "check_grammar", "parameters": {"text": "It is me who is responsible."}}}
+{"input": "帮我查一下这个句子的语法：I wish I was taller.", "output": {"tool": "check_grammar", "parameters": {"text": "I wish I was taller."}}}
+{"input": "这段话语法对吗：Despite he is rich, he is unhappy.", "output": {"tool": "check_grammar", "parameters": {"text": "Despite he is rich, he is unhappy."}}}
+{"input": "拼写检查：neccessary, occassion, embarass", "output": {"tool": "check_grammar", "parameters": {"text": "neccessary, occassion, embarass"}}}
+{"input": "帮我检查下语法：She prefer coffee than tea.", "output": {"tool": "check_grammar", "parameters": {"text": "She prefer coffee than tea."}}}
+{"input": "检查这个句子：The number of students are increasing.", "output": {"tool": "check_grammar", "parameters": {"text": "The number of students are increasing."}}}
+{"input": "语法纠错：I have a lot of works to do.", "output": {"tool": "check_grammar", "parameters": {"text": "I have a lot of works to do."}}}
+{"input": "帮我看看这段话：He not only plays guitar but also the piano.", "output": {"tool": "check_grammar", "parameters": {"text": "He not only plays guitar but also the piano."}}}
+{"input": "这句话有语法错误吗：Who did you give it to?", "output": {"tool": "check_grammar", "parameters": {"text": "Who did you give it to?"}}}
+{"input": "检查拼写：beleive, recieve, wierd", "output": {"tool": "check_grammar", "parameters": {"text": "beleive, recieve, wierd"}}}
+{"input": "帮我检查语法：She was suppose to come.", "output": {"tool": "check_grammar", "parameters": {"text": "She was suppose to come."}}}
+{"input": "语法检查：The news are good.", "output": {"tool": "check_grammar", "parameters": {"text": "The news are good."}}}
+{"input": "这段话有错误吗：I couldn't of done it without you.", "output": {"tool": "check_grammar", "parameters": {"text": "I couldn't of done it without you."}}}
+{"input": "帮我看看这个句子的语法：You should of told me earlier.", "output": {"tool": "check_grammar", "parameters": {"text": "You should of told me earlier."}}}
+{"input": "帮我检查这段中文：我不仅会唱歌而且也会跳舞。", "output": {"tool": "check_grammar", "parameters": {"text": "我不仅会唱歌而且也会跳舞。"}}}
+{"input": "语法纠错：He is taller than me.", "output": {"tool": "check_grammar", "parameters": {"text": "He is taller than me."}}}
+{"input": "检查一下这句话的语法：我今天去学校。", "output": {"tool": "check_grammar", "parameters": {"text": "我今天去学校。"}}}
+{"input": "帮我看看这段话有没有错：他昨天去了北京然后今天回来了。", "output": {"tool": "check_grammar", "parameters": {"text": "他昨天去了北京然后今天回来了。"}}}
+{"input": "这句话语法对吗？我们一起去公园吧。", "output": {"tool": "check_grammar", "parameters": {"text": "我们一起去公园吧。"}}}
+{"input": "语法检查：这个方案是不可行的。", "output": {"tool": "check_grammar", "parameters": {"text": "这个方案是不可行的。"}}}
+{"input": "帮我纠正一下这句话：他做事很认真。", "output": {"tool": "check_grammar", "parameters": {"text": "他做事很认真。"}}}
+{"input": "看看我写的有没有语法错误：虽然天气不好，但是我还是去了。", "output": {"tool": "check_grammar", "parameters": {"text": "虽然天气不好，但是我还是去了。"}}}
+{"input": "我的作文里有一句：我每天都吃早餐。帮我检查语法。", "output": {"tool": "check_grammar", "parameters": {"text": "我每天都吃早餐。"}}}
+{"input": "请帮我检查这个句子的拼写：recieve 和 believe。", "output": {"tool": "check_grammar", "parameters": {"text": "recieve 和 believe"}}}
+{"input": "这个英文句子对吗？He go to school every day.", "output": {"tool": "check_grammar", "parameters": {"text": "He go to school every day."}}}
+{"input": "检查一下这篇文章的语法错误：昨天我去了超市，买了一些水果。然后我回家了。", "output": {"tool": "check_grammar", "parameters": {"text": "昨天我去了超市，买了一些水果。然后我回家了。"}}}
+{"input": "帮我看看这段话有什么语法问题：他不但学习好，而且体育也好。", "output": {"tool": "check_grammar", "parameters": {"text": "他不但学习好，而且体育也好。"}}}
+{"input": "这句话写得对吗？我明天要去北京出差。", "output": {"tool": "check_grammar", "parameters": {"text": "我明天要去北京出差。"}}}
+{"input": "帮我检查一下这段英文：I have been working here since two years.", "output": {"tool": "check_grammar", "parameters": {"text": "I have been working here since two years."}}}
+{"input": "有没有语法错误？他说的很有道理。", "output": {"tool": "check_grammar", "parameters": {"text": "他说的很有道理。"}}}
+{"input": "请检查：今天天气很好，我们出去散步吧。", "output": {"tool": "check_grammar", "parameters": {"text": "今天天气很好，我们出去散步吧。"}}}
+{"input": "这句话有拼写错误吗？separate 和 seperate。", "output": {"tool": "check_grammar", "parameters": {"text": "separate 和 seperate"}}}
+{"input": "语法检测：因为他没来，所以会议取消了。", "output": {"tool": "check_grammar", "parameters": {"text": "因为他没来，所以会议取消了。"}}}
+{"input": "帮我看看这个句子：虽然下雨了，但是运动会照常进行。", "output": {"tool": "check_grammar", "parameters": {"text": "虽然下雨了，但是运动会照常进行。"}}}
+{"input": "检查语法：I don't know what is you name.", "output": {"tool": "check_grammar", "parameters": {"text": "I don't know what is you name."}}}
+{"input": "帮我检查一下这段话里的错误：我们一起去吃饭吧，然后看电影。", "output": {"tool": "check_grammar", "parameters": {"text": "我们一起去吃饭吧，然后看电影。"}}}
+{"input": "看看这句子语法对不对：他不仅聪明，而且勤奋。", "output": {"tool": "check_grammar", "parameters": {"text": "他不仅聪明，而且勤奋。"}}}
+{"input": "检查一下这个英文拼写：accommodation 还是 accomodation？", "output": {"tool": "check_grammar", "parameters": {"text": "accommodation 还是 accomodation"}}}
+{"input": "语法检查：这件衣服很漂亮，我很喜欢。", "output": {"tool": "check_grammar", "parameters": {"text": "这件衣服很漂亮，我很喜欢。"}}}
+{"input": "请帮我检查一下这句话：我昨天买了一个本书。", "output": {"tool": "check_grammar", "parameters": {"text": "我昨天买了一个本书。"}}}
+{"input": "这个句子有语法问题吗？He don't like coffee.", "output": {"tool": "check_grammar", "parameters": {"text": "He don't like coffee."}}}
+{"input": "帮我检查：你昨天去哪里了？我昨天去图书馆了。", "output": {"tool": "check_grammar", "parameters": {"text": "你昨天去哪里了？我昨天去图书馆了。"}}}
+{"input": "检查这句话的语法：这本书是我的，那本书是你的。", "output": {"tool": "check_grammar", "parameters": {"text": "这本书是我的，那本书是你的。"}}}
+{"input": "看看这个英文句子对不对：She speak English very well.", "output": {"tool": "check_grammar", "parameters": {"text": "She speak English very well."}}}
+{"input": "帮我检查一下这篇文章的语法：今天是个好天气，我们决定去公园野餐。我们带了很多食物和饮料。", "output": {"tool": "check_grammar", "parameters": {"text": "今天是个好天气，我们决定去公园野餐。我们带了很多食物和饮料。"}}}
+{"input": "语法错误检测：他跑得非常快。", "output": {"tool": "check_grammar", "parameters": {"text": "他跑得非常快。"}}}
+{"input": "请帮我检查这句中文：我还没有吃晚饭呢。", "output": {"tool": "check_grammar", "parameters": {"text": "我还没有吃晚饭呢。"}}}
+{"input": "检查这个英文句子：There is many people in the park.", "output": {"tool": "check_grammar", "parameters": {"text": "There is many people in the park."}}}
+{"input": "帮我看看这句话：明天如果不下雨，我们就去爬山。", "output": {"tool": "check_grammar", "parameters": {"text": "明天如果不下雨，我们就去爬山。"}}}
+{"input": "这句话有语法错误吗？不管怎样，我都会支持你。", "output": {"tool": "check_grammar", "parameters": {"text": "不管怎样，我都会支持你。"}}}
+{"input": "检查拼写：definitely 还是 definately？", "output": {"tool": "check_grammar", "parameters": {"text": "definitely 还是 definately"}}}
+{"input": "语法检查：他一边唱歌一边跳舞。", "output": {"tool": "check_grammar", "parameters": {"text": "他一边唱歌一边跳舞。"}}}
+{"input": "帮我检查这个句子：The book that I read it is interesting.", "output": {"tool": "check_grammar", "parameters": {"text": "The book that I read it is interesting."}}}
+{"input": "请检查这段话：因为下雨，所以比赛推迟了。但是大家都很理解。", "output": {"tool": "check_grammar", "parameters": {"text": "因为下雨，所以比赛推迟了。但是大家都很理解。"}}}
+{"input": "看看这个句子对不对：我越来越喜欢这个城市了。", "output": {"tool": "check_grammar", "parameters": {"text": "我越来越喜欢这个城市了。"}}}
+{"input": "帮我检查语法：虽然他很努力，但是成绩还是不好。", "output": {"tool": "check_grammar", "parameters": {"text": "虽然他很努力，但是成绩还是不好。"}}}
+{"input": "这个英文句子有误吗？I wish I was taller.", "output": {"tool": "check_grammar", "parameters": {"text": "I wish I was taller."}}}
+{"input": "检查一下这句话的语法和拼写：他昨天去商店买了苹果、香蕉、还有橘子。", "output": {"tool": "check_grammar", "parameters": {"text": "他昨天去商店买了苹果、香蕉、还有橘子。"}}}
+{"input": "帮我看看这段话有没有错误：今天早上我起床后，先刷牙洗脸，然后吃早餐。", "output": {"tool": "check_grammar", "parameters": {"text": "今天早上我起床后，先刷牙洗脸，然后吃早餐。"}}}
+{"input": "语法检查：除非你告诉我原因，否则我不会原谅你。", "output": {"tool": "check_grammar", "parameters": {"text": "除非你告诉我原因，否则我不会原谅你。"}}}
+{"input": "请检查这个英文句子：Each of the students have a book.", "output": {"tool": "check_grammar", "parameters": {"text": "Each of the students have a book."}}}
+{"input": "帮我看看这句话有没有语法问题：与其等着，不如主动去做。", "output": {"tool": "check_grammar", "parameters": {"text": "与其等着，不如主动去做。"}}}
+{"input": "检查拼写：receive 还是 recieve？", "output": {"tool": "check_grammar", "parameters": {"text": "receive 还是 recieve"}}}
+{"input": "这句话对吗？他不仅会唱歌，还会跳舞。", "output": {"tool": "check_grammar", "parameters": {"text": "他不仅会唱歌，还会跳舞。"}}}

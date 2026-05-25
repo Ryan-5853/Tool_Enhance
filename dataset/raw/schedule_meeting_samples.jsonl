@@ -1,0 +1,200 @@
+{"input": "帮我安排一个会议，标题是项目评审，时间明天下午3点", "output": {"tool": "schedule_meeting", "parameters": {"title": "项目评审", "time": "明天下午3点"}}}
+{"input": "安排个会，叫周例会，今天下午2点，参加人张三李四", "output": {"tool": "schedule_meeting", "parameters": {"title": "周例会", "time": "今天下午2点", "attendees": ["张三", "李四"]}}}
+{"input": "设一个会议，主题产品需求讨论，下周一上午10点，参会人员有王五、赵六", "output": {"tool": "schedule_meeting", "parameters": {"title": "产品需求讨论", "time": "下周一上午10点", "attendees": ["王五", "赵六"]}}}
+{"input": "帮我预约会议室，会议名称战略规划，时间周四下午4点半", "output": {"tool": "schedule_meeting", "parameters": {"title": "战略规划", "time": "周四下午4点半"}}}
+{"input": "安排一个会议，标题代码评审，时间2025年3月15日10:00", "output": {"tool": "schedule_meeting", "parameters": {"title": "代码评审", "time": "2025年3月15日10:00"}}}
+{"input": "我想安排一个和客户的会议，标题合同签约，时间明天上午11点，参会人包括销售部小刘", "output": {"tool": "schedule_meeting", "parameters": {"title": "合同签约", "time": "明天上午11点", "attendees": ["小刘"]}}}
+{"input": "帮我定个会议，叫季度总结，这周五下午1点，带上全体成员", "output": {"tool": "schedule_meeting", "parameters": {"title": "季度总结", "time": "这周五下午1点", "attendees": ["全体成员"]}}}
+{"input": "安排会议，标题设计评审，时间后天下午3点30分", "output": {"tool": "schedule_meeting", "parameters": {"title": "设计评审", "time": "后天下午3点30分"}}}
+{"input": "给我排个会，叫同步会议，今晚8点，加老王和小陈", "output": {"tool": "schedule_meeting", "parameters": {"title": "同步会议", "time": "今晚8点", "attendees": ["老王", "小陈"]}}}
+{"input": "预约一个会议，标题预算审批，时间下周三上午9点", "output": {"tool": "schedule_meeting", "parameters": {"title": "预算审批", "time": "下周三上午9点"}}}
+{"input": "帮我安排个团队会议，叫冲刺计划，时间明天下午5点，参与人开发组", "output": {"tool": "schedule_meeting", "parameters": {"title": "冲刺计划", "time": "明天下午5点", "attendees": ["开发组"]}}}
+{"input": "安排会议：需求澄清，时间2025-07-20 14:00", "output": {"tool": "schedule_meeting", "parameters": {"title": "需求澄清", "time": "2025-07-20 14:00"}}}
+{"input": "帮我搞个会，标题项目复盘，时间本周四下午4点，参加人员有张经理和李主管", "output": {"tool": "schedule_meeting", "parameters": {"title": "项目复盘", "time": "本周四下午4点", "attendees": ["张经理", "李主管"]}}}
+{"input": "设个会，叫跨部门沟通会，下周二上午10点半，邀请市场部和产品部", "output": {"tool": "schedule_meeting", "parameters": {"title": "跨部门沟通会", "time": "下周二上午10点半", "attendees": ["市场部", "产品部"]}}}
+{"input": "安排一个面试会议，标题前端面试，时间明天上午9点，面试官小刘", "output": {"tool": "schedule_meeting", "parameters": {"title": "前端面试", "time": "明天上午9点", "attendees": ["小刘"]}}}
+{"input": "帮我创建一个会议，标题技术分享会，时间周五下午2点，参加人有全体技术人员", "output": {"tool": "schedule_meeting", "parameters": {"title": "技术分享会", "time": "周五下午2点", "attendees": ["全体技术人员"]}}}
+{"input": "安排会议：产品培训，时间下周一14:00-15:00", "output": {"tool": "schedule_meeting", "parameters": {"title": "产品培训", "time": "下周一14:00-15:00"}}}
+{"input": "我想约个会，标题客户演示，时间后天上午11点，带上小明和小红", "output": {"tool": "schedule_meeting", "parameters": {"title": "客户演示", "time": "后天上午11点", "attendees": ["小明", "小红"]}}}
+{"input": "帮我排个会议，叫安全审计，时间下周五下午3点", "output": {"tool": "schedule_meeting", "parameters": {"title": "安全审计", "time": "下周五下午3点"}}}
+{"input": "安排一个会，标题OKR对齐，时间明天下午4点", "output": {"tool": "schedule_meeting", "parameters": {"title": "OKR对齐", "time": "明天下午4点"}}}
+{"input": "帮我安排个会议，主题是新人欢迎会，时间这周三中午12点，参加人有全组", "output": {"tool": "schedule_meeting", "parameters": {"title": "新人欢迎会", "time": "这周三中午12点", "attendees": ["全组"]}}}
+{"input": "设一个会议，叫版本发布复盘，时间下周三上午10点", "output": {"tool": "schedule_meeting", "parameters": {"title": "版本发布复盘", "time": "下周三上午10点"}}}
+{"input": "预约会议，标题绩效考核面谈，时间明天下午5点半，参会人赵明", "output": {"tool": "schedule_meeting", "parameters": {"title": "绩效考核面谈", "time": "明天下午5点半", "attendees": ["赵明"]}}}
+{"input": "帮我安排个会，叫站会，时间每天上午9:15，参加人全体", "output": {"tool": "schedule_meeting", "parameters": {"title": "站会", "time": "每天上午9:15", "attendees": ["全体"]}}}
+{"input": "创建一个会议，标题头脑风暴，时间今晚7点", "output": {"tool": "schedule_meeting", "parameters": {"title": "头脑风暴", "time": "今晚7点"}}}
+{"input": "安排会议：用户调研反馈会，时间2025-05-10 15:30", "output": {"tool": "schedule_meeting", "parameters": {"title": "用户调研反馈会", "time": "2025-05-10 15:30"}}}
+{"input": "帮我约个会，叫代码走查，时间明天下午2点半，参加人老王、小李", "output": {"tool": "schedule_meeting", "parameters": {"title": "代码走查", "time": "明天下午2点半", "attendees": ["老王", "小李"]}}}
+{"input": "我想安排一个远程会议，标题合作伙伴洽谈，时间本周五上午11点，邀请王总和李总", "output": {"tool": "schedule_meeting", "parameters": {"title": "合作伙伴洽谈", "time": "本周五上午11点", "attendees": ["王总", "李总"]}}}
+{"input": "排个会，叫工作协调会，今天下午4:45", "output": {"tool": "schedule_meeting", "parameters": {"title": "工作协调会", "time": "今天下午4:45"}}}
+{"input": "安排一个会议，标题项目启动会，时间下周一9点，参加人项目组全体成员", "output": {"tool": "schedule_meeting", "parameters": {"title": "项目启动会", "time": "下周一9点", "attendees": ["项目组全体成员"]}}}
+{"input": "帮我设个会，叫复盘总结会，时间这周四下午3点", "output": {"tool": "schedule_meeting", "parameters": {"title": "复盘总结会", "time": "这周四下午3点"}}}
+{"input": "预约会议，标题培训计划讨论，时间后天上午10点", "output": {"tool": "schedule_meeting", "parameters": {"title": "培训计划讨论", "time": "后天上午10点"}}}
+{"input": "安排个会，标题资源分配，时间明天上午8点半，参与人各部门负责人", "output": {"tool": "schedule_meeting", "parameters": {"title": "资源分配", "time": "明天上午8点半", "attendees": ["各部门负责人"]}}}
+{"input": "我想弄个会议，叫实验方案评审，时间下周四下午2点", "output": {"tool": "schedule_meeting", "parameters": {"title": "实验方案评审", "time": "下周四下午2点"}}}
+{"input": "帮我定个会，标题销售策略会，时间这周六上午10点，带上销售团队", "output": {"tool": "schedule_meeting", "parameters": {"title": "销售策略会", "time": "这周六上午10点", "attendees": ["销售团队"]}}}
+{"input": "安排会议：架构评审，时间2025-08-01 13:00", "output": {"tool": "schedule_meeting", "parameters": {"title": "架构评审", "time": "2025-08-01 13:00"}}}
+{"input": "帮我安排一个内部培训会，标题新员工入职培训，时间下周一下午2点", "output": {"tool": "schedule_meeting", "parameters": {"title": "新员工入职培训", "time": "下周一下午2点"}}}
+{"input": "搞个会，叫产品发布会筹备会，时间本周五下午4点，参与人市场部和设计部", "output": {"tool": "schedule_meeting", "parameters": {"title": "产品发布会筹备会", "time": "本周五下午4点", "attendees": ["市场部", "设计部"]}}}
+{"input": "我想预约一个会议，标题风险讨论，时间明天下午3点半", "output": {"tool": "schedule_meeting", "parameters": {"title": "风险讨论", "time": "明天下午3点半"}}}
+{"input": "安排个会议，叫技术选型讨论，时间下周三上午11点，参加人后端组", "output": {"tool": "schedule_meeting", "parameters": {"title": "技术选型讨论", "time": "下周三上午11点", "attendees": ["后端组"]}}}
+{"input": "帮我创建一个会议，标题质量回顾，时间这周二下午5点", "output": {"tool": "schedule_meeting", "parameters": {"title": "质量回顾", "time": "这周二下午5点"}}}
+{"input": "设一个会，叫项目阶段评审，时间明天下午2点，参加人有客户代表", "output": {"tool": "schedule_meeting", "parameters": {"title": "项目阶段评审", "time": "明天下午2点", "attendees": ["客户代表"]}}}
+{"input": "安排会议：专题讨论，时间今天下午4点，邀请李工和王工", "output": {"tool": "schedule_meeting", "parameters": {"title": "专题讨论", "time": "今天下午4点", "attendees": ["李工", "王工"]}}}
+{"input": "我想约个会，叫午餐会，时间明天中午12点", "output": {"tool": "schedule_meeting", "parameters": {"title": "午餐会", "time": "明天中午12点"}}}
+{"input": "帮我排个会，标题运维故障复盘，时间后天下午3点半，参与人运维组", "output": {"tool": "schedule_meeting", "parameters": {"title": "运维故障复盘", "time": "后天下午3点半", "attendees": ["运维组"]}}}
+{"input": "安排一个会议，标题需求优先级排序，时间这周四上午9点", "output": {"tool": "schedule_meeting", "parameters": {"title": "需求优先级排序", "time": "这周四上午9点"}}}
+{"input": "我想安排个会，叫团队建设活动筹划，时间下周五下午4点", "output": {"tool": "schedule_meeting", "parameters": {"title": "团队建设活动筹划", "time": "下周五下午4点"}}}
+{"input": "帮我搞个会，标题数据结构讨论，时间明天上午10点半", "output": {"tool": "schedule_meeting", "parameters": {"title": "数据结构讨论", "time": "明天上午10点半"}}}
+{"input": "安排一个会议，标题年终总结筹备，时间下周二下午3点，参加人各部门主管", "output": {"tool": "schedule_meeting", "parameters": {"title": "年终总结筹备", "time": "下周二下午3点", "attendees": ["各部门主管"]}}}
+{"input": "设个会，叫测试用例评审，时间今天下午5点", "output": {"tool": "schedule_meeting", "parameters": {"title": "测试用例评审", "time": "今天下午5点"}}}
+{"input": "帮我安排一个会议，主题是项目进度，时间明天上午10点", "output": {"tool": "schedule_meeting", "parameters": {"title": "项目进度", "time": "明天上午10点", "attendees": []}}}
+{"input": "安排会议，主题：周会，时间：下周一9:00，参加人：张三、李四", "output": {"tool": "schedule_meeting", "parameters": {"title": "周会", "time": "下周一9:00", "attendees": ["张三", "李四"]}}}
+{"input": "帮我约个会，时间就今天晚上8点，主题是代码评审", "output": {"tool": "schedule_meeting", "parameters": {"title": "代码评审", "time": "今天晚上8点", "attendees": []}}}
+{"input": "安排明天下午2点的团队会议，参加人全部", "output": {"tool": "schedule_meeting", "parameters": {"title": "团队会议", "time": "明天下午2点", "attendees": []}}}
+{"input": "会议安排：产品需求评审，时间后天上午11:30，邀请小刘和小陈", "output": {"tool": "schedule_meeting", "parameters": {"title": "产品需求评审", "time": "后天上午11:30", "attendees": ["小刘", "小陈"]}}}
+{"input": "帮我订个会议室，开个会，主题是客户对接，时间周四下午4点", "output": {"tool": "schedule_meeting", "parameters": {"title": "客户对接", "time": "周四下午4点", "attendees": []}}}
+{"input": "安排一个会议，标题写'Q2总结'，时间下周三10:00，参与人：全体成员", "output": {"tool": "schedule_meeting", "parameters": {"title": "Q2总结", "time": "下周三10:00", "attendees": []}}}
+{"input": "明天上午9点半开会，主题是周报复盘，叫上小组所有人", "output": {"tool": "schedule_meeting", "parameters": {"title": "周报复盘", "time": "明天上午9点半", "attendees": []}}}
+{"input": "安排一个会议，讨论新功能上线，时间今天晚上7点，参加人：产品、开发、测试", "output": {"tool": "schedule_meeting", "parameters": {"title": "新功能上线讨论", "time": "今天晚上7点", "attendees": ["产品", "开发", "测试"]}}}
+{"input": "帮我约一下明天下午的会议，主题是安全培训，时间15:00，参加人不需要指定", "output": {"tool": "schedule_meeting", "parameters": {"title": "安全培训", "time": "明天下午15:00", "attendees": []}}}
+{"input": "开会，后天下午1点，议题：架构方案评审，参会人：架构师和运维", "output": {"tool": "schedule_meeting", "parameters": {"title": "架构方案评审", "time": "后天下午1点", "attendees": ["架构师", "运维"]}}}
+{"input": "安排一个会议，标题：每日站会，时间：每天上午9点（就一次），参加人：全体", "output": {"tool": "schedule_meeting", "parameters": {"title": "每日站会", "time": "每天上午9点", "attendees": []}}}
+{"input": "下周一下午3点开个跨部门协调会，邀请市场部和研发部", "output": {"tool": "schedule_meeting", "parameters": {"title": "跨部门协调会", "time": "下周一下午3点", "attendees": ["市场部", "研发部"]}}}
+{"input": "帮我安排一个会议，名称：项目冲刺计划，时间本周五上午10:30，参加人：全体开发", "output": {"tool": "schedule_meeting", "parameters": {"title": "项目冲刺计划", "time": "本周五上午10:30", "attendees": []}}}
+{"input": "会议预定：主题是用户体验优化，时间下周二下午2点，参加人：设计组和产品组", "output": {"tool": "schedule_meeting", "parameters": {"title": "用户体验优化", "time": "下周二下午2点", "attendees": ["设计组", "产品组"]}}}
+{"input": "下午5点开个短会，讨论明天发布会流程，叫上小张和小王", "output": {"tool": "schedule_meeting", "parameters": {"title": "发布会流程讨论", "time": "下午5点", "attendees": ["小张", "小王"]}}}
+{"input": "安排一个会议，标题：代码审查，时间今天下午4点半，参加人：小明、小红", "output": {"tool": "schedule_meeting", "parameters": {"title": "代码审查", "time": "今天下午4点半", "attendees": ["小明", "小红"]}}}
+{"input": "帮我约个时间开个会，主题是面试候选人，时间明天上午11点，参加人：HR和技术主管", "output": {"tool": "schedule_meeting", "parameters": {"title": "面试候选人", "time": "明天上午11点", "attendees": ["HR", "技术主管"]}}}
+{"input": "下周四下午3:30安排一个项目复盘会，参加人：所有项目成员", "output": {"tool": "schedule_meeting", "parameters": {"title": "项目复盘会", "time": "下周四下午3:30", "attendees": []}}}
+{"input": "开个会，今天下午2点，议题：故障回顾，参加人：全组", "output": {"tool": "schedule_meeting", "parameters": {"title": "故障回顾", "time": "今天下午2点", "attendees": []}}}
+{"input": "安排一个会议，标题：版本发布评审，时间周五下午4点，参加人：QA和运维", "output": {"tool": "schedule_meeting", "parameters": {"title": "版本发布评审", "time": "周五下午4点", "attendees": ["QA", "运维"]}}}
+{"input": "帮我预约一下明天晚上7点半的会议，主题是产品培训，不用指定参加人", "output": {"tool": "schedule_meeting", "parameters": {"title": "产品培训", "time": "明天晚上7点半", "attendees": []}}}
+{"input": "会议：周进度同步，时间下周一上午9:30，参加人：各小组组长", "output": {"tool": "schedule_meeting", "parameters": {"title": "周进度同步", "time": "下周一上午9:30", "attendees": ["各小组组长"]}}}
+{"input": "今天下午4点开会，主题：绩效面谈，参加人：我和主管", "output": {"tool": "schedule_meeting", "parameters": {"title": "绩效面谈", "time": "今天下午4点", "attendees": ["我", "主管"]}}}
+{"input": "帮我安排一个会议，名称：技术分享会，时间本月15号下午3点，参加人：全体技术部", "output": {"tool": "schedule_meeting", "parameters": {"title": "技术分享会", "time": "本月15号下午3点", "attendees": []}}}
+{"input": "约个会，明天下午2:45，讨论下半年计划，叫上运营和销售", "output": {"tool": "schedule_meeting", "parameters": {"title": "下半年计划讨论", "time": "明天下午2:45", "attendees": ["运营", "销售"]}}}
+{"input": "安排一个会议，标题：需求澄清，时间后天上午9点，参加人：产品经理和开发", "output": {"tool": "schedule_meeting", "parameters": {"title": "需求澄清", "time": "后天上午9点", "attendees": ["产品经理", "开发"]}}}
+{"input": "开一个短会，今天中午12:30，主题是午餐分享，参加人随意", "output": {"tool": "schedule_meeting", "parameters": {"title": "午餐分享", "time": "今天中午12:30", "attendees": []}}}
+{"input": "帮我安排一个会议，主题：竞品分析，时间下周三上午10点，参加人：市场部和产品部", "output": {"tool": "schedule_meeting", "parameters": {"title": "竞品分析", "time": "下周三上午10点", "attendees": ["市场部", "产品部"]}}}
+{"input": "会议：年终总结会，时间12月30日下午2点，参加人：全员", "output": {"tool": "schedule_meeting", "parameters": {"title": "年终总结会", "time": "12月30日下午2点", "attendees": []}}}
+{"input": "帮我约个会议，时间明天上午8点，标题：晨会，参加人：开发团队", "output": {"tool": "schedule_meeting", "parameters": {"title": "晨会", "time": "明天上午8点", "attendees": ["开发团队"]}}}
+{"input": "安排一个会议，主题：供应商评审，时间下周五下午3点，参加人：采购和财务", "output": {"tool": "schedule_meeting", "parameters": {"title": "供应商评审", "time": "下周五下午3点", "attendees": ["采购", "财务"]}}}
+{"input": "今天下午5点半开个安全议题会议，参加人名字叫李雷和韩梅梅", "output": {"tool": "schedule_meeting", "parameters": {"title": "安全议题会议", "time": "今天下午5点半", "attendees": ["李雷", "韩梅梅"]}}}
+{"input": "安排一个会议，标题：产品发布确认，时间本周六上午10点，参加人：项目经理和测试", "output": {"tool": "schedule_meeting", "parameters": {"title": "产品发布确认", "time": "本周六上午10点", "attendees": ["项目经理", "测试"]}}}
+{"input": "帮我约一个会议，主题是代码重构讨论，时间下周四下午1点半，参加人：后端团队", "output": {"tool": "schedule_meeting", "parameters": {"title": "代码重构讨论", "time": "下周四下午1点半", "attendees": ["后端团队"]}}}
+{"input": "开会，明天下午4点，议题：客户投诉处理，参加人：客服主管和相关负责人", "output": {"tool": "schedule_meeting", "parameters": {"title": "客户投诉处理", "time": "明天下午4点", "attendees": ["客服主管", "相关负责人"]}}}
+{"input": "安排一个会议，名称：季度战略会，时间下个月1号上午9点，参加人：全体高管", "output": {"tool": "schedule_meeting", "parameters": {"title": "季度战略会", "time": "下个月1号上午9点", "attendees": []}}}
+{"input": "帮我约个时间开个会，主题是测试用例评审，时间这周五下午2:30，参加人：测试组和开发组", "output": {"tool": "schedule_meeting", "parameters": {"title": "测试用例评审", "time": "这周五下午2:30", "attendees": ["测试组", "开发组"]}}}
+{"input": "会议：新员工入职介绍，时间明天上午10点，参加人：HR和新员工", "output": {"tool": "schedule_meeting", "parameters": {"title": "新员工入职介绍", "time": "明天上午10点", "attendees": ["HR", "新员工"]}}}
+{"input": "安排一个会议，标题：广告投放策略，时间下周二下午3:30，参加人：市场部和设计部", "output": {"tool": "schedule_meeting", "parameters": {"title": "广告投放策略", "time": "下周二下午3:30", "attendees": ["市场部", "设计部"]}}}
+{"input": "今天下午3点开个会，讨论服务器迁移方案，叫上运维和开发对接人", "output": {"tool": "schedule_meeting", "parameters": {"title": "服务器迁移方案讨论", "time": "今天下午3点", "attendees": ["运维", "开发对接人"]}}}
+{"input": "帮我约一个会议，主题：年度预算审批，时间12月20日上午10点，参加人：各部门负责人", "output": {"tool": "schedule_meeting", "parameters": {"title": "年度预算审批", "time": "12月20日上午10点", "attendees": ["各部门负责人"]}}}
+{"input": "开会，下周一上午8:30，议题：早间同步，参加人：项目组全员", "output": {"tool": "schedule_meeting", "parameters": {"title": "早间同步", "time": "下周一上午8:30", "attendees": []}}}
+{"input": "安排一个会议，标题：数据迁移方案，时间后天下午4点半，参加人：数据组和DBA", "output": {"tool": "schedule_meeting", "parameters": {"title": "数据迁移方案", "time": "后天下午4点半", "attendees": ["数据组", "DBA"]}}}
+{"input": "帮我约个会议，时间这周日晚上8点，主题是紧急问题处理，参加人：值班人员", "output": {"tool": "schedule_meeting", "parameters": {"title": "紧急问题处理", "time": "这周日晚上8点", "attendees": ["值班人员"]}}}
+{"input": "会议：安全演练总结，时间明天下午3点，参加人：安全组和IT", "output": {"tool": "schedule_meeting", "parameters": {"title": "安全演练总结", "time": "明天下午3点", "attendees": ["安全组", "IT"]}}}
+{"input": "安排一个会议，主题：用户画像分析，时间下周三下午2点，参加人：数据组和产品组", "output": {"tool": "schedule_meeting", "parameters": {"title": "用户画像分析", "time": "下周三下午2点", "attendees": ["数据组", "产品组"]}}}
+{"input": "帮我开个会，下周一下午3:45，标题：绩效考核沟通，参加人：我和领导", "output": {"tool": "schedule_meeting", "parameters": {"title": "绩效考核沟通", "time": "下周一下午3:45", "attendees": ["我", "领导"]}}}
+{"input": "安排一个会议，名称：渠道合作洽谈，时间本周四上午11点，参加人：商务和法务", "output": {"tool": "schedule_meeting", "parameters": {"title": "渠道合作洽谈", "time": "本周四上午11点", "attendees": ["商务", "法务"]}}}
+{"input": "帮我安排一个会议", "output": {"tool": "schedule_meeting", "parameters": {"title": "会议", "time": "2025-03-21 10:00", "attendees": []}}}
+{"input": "下午3点开个项目讨论会", "output": {"tool": "schedule_meeting", "parameters": {"title": "项目讨论会", "time": "今天下午3:00", "attendees": []}}}
+{"input": "安排明天上午10点的周例会，参会人有张三、李四", "output": {"tool": "schedule_meeting", "parameters": {"title": "周例会", "time": "明天上午10:00", "attendees": ["张三", "李四"]}}}
+{"input": "帮我约个时间开会，叫上王五和赵六", "output": {"tool": "schedule_meeting", "parameters": {"title": "会议", "time": "2025-03-21 14:00", "attendees": ["王五", "赵六"]}}}
+{"input": "定个会议，主题是产品评审，时间这周五下午两点", "output": {"tool": "schedule_meeting", "parameters": {"title": "产品评审", "time": "这周五下午2:00", "attendees": []}}}
+{"input": "下午四点半和销售团队开个短会", "output": {"tool": "schedule_meeting", "parameters": {"title": "短会", "time": "今天下午4:30", "attendees": []}}}
+{"input": "创建新会议：名称‘季度总结’，明天上午9点，邀请全体成员", "output": {"tool": "schedule_meeting", "parameters": {"title": "季度总结", "time": "明天上午9:00", "attendees": ["全体成员"]}}}
+{"input": "日程上添加一个meeting，下周一早上8点半，叫上研发部", "output": {"tool": "schedule_meeting", "parameters": {"title": "meeting", "time": "下周一早上8:30", "attendees": ["研发部"]}}}
+{"input": "帮我约个会，名字叫‘技术方案评审’，后天下午3点，参会人：陈工、刘工", "output": {"tool": "schedule_meeting", "parameters": {"title": "技术方案评审", "time": "后天下午3:00", "attendees": ["陈工", "刘工"]}}}
+{"input": "安排一个和客户的会议，下周三上午11点，主题是合作洽谈", "output": {"tool": "schedule_meeting", "parameters": {"title": "合作洽谈", "time": "下周三上午11:00", "attendees": []}}}
+{"input": "快点帮我搞个会议，现在立刻，就叫紧急会议", "output": {"tool": "schedule_meeting", "parameters": {"title": "紧急会议", "time": "现在", "attendees": []}}}
+{"input": "我需要预定一个会议室，但先帮我安排个线上的会议吧，标题‘复盘会’，时间今晚8点", "output": {"tool": "schedule_meeting", "parameters": {"title": "复盘会", "time": "今晚8:00", "attendees": []}}}
+{"input": "明天下午两点半，开个跨部门协调会，参会人：市场部、技术部、产品部", "output": {"tool": "schedule_meeting", "parameters": {"title": "跨部门协调会", "time": "明天下午2:30", "attendees": ["市场部", "技术部", "产品部"]}}}
+{"input": "安排一个一小时后的会议，主题是‘代码审查’，邀请所有开发人员", "output": {"tool": "schedule_meeting", "parameters": {"title": "代码审查", "time": "一小时后", "attendees": ["所有开发人员"]}}}
+{"input": "我在下个月1号有个重要会议，帮我记下，名称‘董事会’，时间上午10点", "output": {"tool": "schedule_meeting", "parameters": {"title": "董事会", "time": "下个月1号上午10:00", "attendees": []}}}
+{"input": "创建会议：标题‘需求澄清会’，时间2025-04-15 14:00，参加者：Alice,Bob,Charlie", "output": {"tool": "schedule_meeting", "parameters": {"title": "需求澄清会", "time": "2025-04-15 14:00", "attendees": ["Alice", "Bob", "Charlie"]}}}
+{"input": "约个时间讨论新项目，周五下午一点，带上设计师和前端", "output": {"tool": "schedule_meeting", "parameters": {"title": "讨论新项目", "time": "周五下午1:00", "attendees": ["设计师", "前端"]}}}
+{"input": "帮我排个会议，明天早上9点半到10点半，主题是‘每日站会’", "output": {"tool": "schedule_meeting", "parameters": {"title": "每日站会", "time": "明天上午9:30", "attendees": []}}}
+{"input": "我明天要出差，先帮我安排一个和客户的视频会议，后天上午10点，主题‘合同细节’", "output": {"tool": "schedule_meeting", "parameters": {"title": "合同细节", "time": "后天上午10:00", "attendees": []}}}
+{"input": "安排一个团队建设会议，下周六下午3点，邀请全体成员", "output": {"tool": "schedule_meeting", "parameters": {"title": "团队建设会议", "time": "下周六下午3:00", "attendees": ["全体成员"]}}}
+{"input": "帮我创建个会议叫做‘项目启动会’，时间定在4月20号上午10点，参会人：项目经理、开发、测试", "output": {"tool": "schedule_meeting", "parameters": {"title": "项目启动会", "time": "4月20号上午10:00", "attendees": ["项目经理", "开发", "测试"]}}}
+{"input": "明天下午开个会，谈一下预算问题，叫上财务", "output": {"tool": "schedule_meeting", "parameters": {"title": "预算会议", "time": "明天下午", "attendees": ["财务"]}}}
+{"input": "预定一个会议，时间今天下午5点，标题‘总结会’", "output": {"tool": "schedule_meeting", "parameters": {"title": "总结会", "time": "今天下午5:00", "attendees": []}}}
+{"input": "帮我约一场视频会议，主题‘客户演示’，本周四晚上8点，参与人：销售团队", "output": {"tool": "schedule_meeting", "parameters": {"title": "客户演示", "time": "本周四晚上8:00", "attendees": ["销售团队"]}}}
+{"input": "日程里添加个会议，名称‘OKR对齐会’，5月10号下午2点", "output": {"tool": "schedule_meeting", "parameters": {"title": "OKR对齐会", "time": "5月10号下午2:00", "attendees": []}}}
+{"input": "安排一个内部培训会，下周三下午4点，参加者：所有新员工", "output": {"tool": "schedule_meeting", "parameters": {"title": "内部培训会", "time": "下周三下午4:00", "attendees": ["所有新员工"]}}}
+{"input": "创建一个会议：标题‘版本发布评审’，时间明天上午11：30", "output": {"tool": "schedule_meeting", "parameters": {"title": "版本发布评审", "time": "明天上午11:30", "attendees": []}}}
+{"input": "帮我个忙，安排个会议，就是之前说的那个方案讨论，下周二下午3点，叫上相关人", "output": {"tool": "schedule_meeting", "parameters": {"title": "方案讨论", "time": "下周二下午3:00", "attendees": ["相关人"]}}}
+{"input": "约个时间开会，星期五下午两点半，题目‘安全培训’", "output": {"tool": "schedule_meeting", "parameters": {"title": "安全培训", "time": "星期五下午2:30", "attendees": []}}}
+{"input": "新建会议：标题‘需求变更评审’，时间2025-05-01 09:00，参与者：产品、开发、测试", "output": {"tool": "schedule_meeting", "parameters": {"title": "需求变更评审", "time": "2025-05-01 09:00", "attendees": ["产品", "开发", "测试"]}}}
+{"input": "帮我安排一个电话会议，主题‘供应商谈判’，明天下午一点半", "output": {"tool": "schedule_meeting", "parameters": {"title": "供应商谈判", "time": "明天下午1:30", "attendees": []}}}
+{"input": "安排会议：标题‘周报汇报’，本周五下午4点，参加人：张三、李四、王五", "output": {"tool": "schedule_meeting", "parameters": {"title": "周报汇报", "time": "本周五下午4:00", "attendees": ["张三", "李四", "王五"]}}}
+{"input": "定个会议，今晚7点半，叫上所有组长，议题是‘绩效评估’", "output": {"tool": "schedule_meeting", "parameters": {"title": "绩效评估", "time": "今晚7:30", "attendees": ["所有组长"]}}}
+{"input": "帮我创建一个会议，名称‘用户体验优化讨论’，下周一上午10:30", "output": {"tool": "schedule_meeting", "parameters": {"title": "用户体验优化讨论", "time": "下周一上午10:30", "attendees": []}}}
+{"input": "安排个和客户的对标会，时间本周五上午9点", "output": {"tool": "schedule_meeting", "parameters": {"title": "客户对标会", "time": "本周五上午9:00", "attendees": []}}}
+{"input": "帮我约一下张总和李总，下周三下午2点开个战略会议", "output": {"tool": "schedule_meeting", "parameters": {"title": "战略会议", "time": "下周三下午2:00", "attendees": ["张总", "李总"]}}}
+{"input": "创建会议：标题‘代码重构计划’，明天晚上7点，参加者：后端组", "output": {"tool": "schedule_meeting", "parameters": {"title": "代码重构计划", "time": "明天晚上7:00", "attendees": ["后端组"]}}}
+{"input": "帮我安排一个一小时后的会议，叫上测试和运维，主题是‘发布复盘’", "output": {"tool": "schedule_meeting", "parameters": {"title": "发布复盘", "time": "一小时后", "attendees": ["测试", "运维"]}}}
+{"input": "定个会议，明天上午10点，题目‘项目进度同步’", "output": {"tool": "schedule_meeting", "parameters": {"title": "项目进度同步", "time": "明天上午10:00", "attendees": []}}}
+{"input": "安排一个线上会议，名称‘技术分享会’，日期4月25号，时间下午3点半", "output": {"tool": "schedule_meeting", "parameters": {"title": "技术分享会", "time": "4月25号下午3:30", "attendees": []}}}
+{"input": "帮我记一下，下个月5号下午2点有个会议，标题‘年度预算审批’，参会人：财务总监、CEO", "output": {"tool": "schedule_meeting", "parameters": {"title": "年度预算审批", "time": "下个月5号下午2:00", "attendees": ["财务总监", "CEO"]}}}
+{"input": "安排一个会议，主题‘市场策略讨论’，这周四下午4点，叫上市场部全员", "output": {"tool": "schedule_meeting", "parameters": {"title": "市场策略讨论", "time": "这周四下午4:00", "attendees": ["市场部全员"]}}}
+{"input": "创建一个会议：‘敏捷站会’，每天早上9:15，持续15分钟", "output": {"tool": "schedule_meeting", "parameters": {"title": "敏捷站会", "time": "每天早上9:15", "attendees": []}}}
+{"input": "帮我安排一个和供应商的会议，下周一下午3点，题目‘合同续签’", "output": {"tool": "schedule_meeting", "parameters": {"title": "合同续签", "time": "下周一下午3:00", "attendees": []}}}
+{"input": "定个会议，今天晚上8点，和产品经理讨论需求优先级", "output": {"tool": "schedule_meeting", "parameters": {"title": "需求优先级讨论", "time": "今天晚上8:00", "attendees": ["产品经理"]}}}
+{"input": "安排一个会议：‘知识分享会’，本周五中午12点，参加者：全公司", "output": {"tool": "schedule_meeting", "parameters": {"title": "知识分享会", "time": "本周五中午12:00", "attendees": ["全公司"]}}}
+{"input": "帮我创建一个会议，标题‘安全审计复盘’，时间明天下午5点", "output": {"tool": "schedule_meeting", "parameters": {"title": "安全审计复盘", "time": "明天下午5:00", "attendees": []}}}
+{"input": "预约一个会议，明天早上8点，名称‘晨会’，参加人：所有开发", "output": {"tool": "schedule_meeting", "parameters": {"title": "晨会", "time": "明天早上8:00", "attendees": ["所有开发"]}}}
+{"input": "安排个会议，主题‘品牌推广方案’，下周二上午10点半", "output": {"tool": "schedule_meeting", "parameters": {"title": "品牌推广方案", "time": "下周二上午10:30", "attendees": []}}}
+{"input": "帮我定个会议室，但先安排线上会议，标题‘客户反馈讨论’，明天下午4点", "output": {"tool": "schedule_meeting", "parameters": {"title": "客户反馈讨论", "time": "明天下午4:00", "attendees": []}}}
+{"input": "快速创建会议：明天晚上9点，和海外团队同步进度，主题‘项目周报’", "output": {"tool": "schedule_meeting", "parameters": {"title": "项目周报", "time": "明天晚上9:00", "attendees": ["海外团队"]}}}
+{"input": "安排一个明天下午3点的会议", "output": {"tool": "schedule_meeting", "parameters": {"title": "会议", "time": "2025-03-28 15:00"}}}
+{"input": "帮我定个会，主题是项目评审，时间定在后天上午10点", "output": {"tool": "schedule_meeting", "parameters": {"title": "项目评审", "time": "2025-03-29 10:00"}}}
+{"input": "约张三和李四周五下午2点开个会", "output": {"tool": "schedule_meeting", "parameters": {"title": "会议", "time": "2025-03-28 14:00", "attendees": ["张三", "李四"]}}}
+{"input": "创建一个会议，标题：周会，参会人：全体成员，时间：下周一早上9点", "output": {"tool": "schedule_meeting", "parameters": {"title": "周会", "time": "2025-03-31 09:00", "attendees": ["全体成员"]}}}
+{"input": "帮我预约一个明天下午4点的会议，叫产品讨论", "output": {"tool": "schedule_meeting", "parameters": {"title": "产品讨论", "time": "2025-03-28 16:00"}}}
+{"input": "安排个会议，主题：预算审批，时间：今晚8点，参会人：财务部", "output": {"tool": "schedule_meeting", "parameters": {"title": "预算审批", "time": "2025-03-27 20:00", "attendees": ["财务部"]}}}
+{"input": "定一个明天上午的会，10点半开始，叫进度同步", "output": {"tool": "schedule_meeting", "parameters": {"title": "进度同步", "time": "2025-03-28 10:30"}}}
+{"input": "我要安排一个会议，题目：团队建设，时间：下周五下午两点，叫上小王和小刘", "output": {"tool": "schedule_meeting", "parameters": {"title": "团队建设", "time": "2025-04-04 14:00", "attendees": ["小王", "小刘"]}}}
+{"input": "帮我新建一个会议，名字叫需求评审，时间是明天下午5点", "output": {"tool": "schedule_meeting", "parameters": {"title": "需求评审", "time": "2025-03-28 17:00"}}}
+{"input": "约个会，主题：项目复盘，时间：下周三上午11点", "output": {"tool": "schedule_meeting", "parameters": {"title": "项目复盘", "time": "2025-04-02 11:00"}}}
+{"input": "会议安排在周五下午3点，叫战略规划，邀请CEO和CTO", "output": {"tool": "schedule_meeting", "parameters": {"title": "战略规划", "time": "2025-03-28 15:00", "attendees": ["CEO", "CTO"]}}}
+{"input": "帮我定个会议室，时间明天早上8点，议题是每日站会", "output": {"tool": "schedule_meeting", "parameters": {"title": "每日站会", "time": "2025-03-28 08:00"}}}
+{"input": "开个会，题目：代码审查，今天下午4点，叫上开发组", "output": {"tool": "schedule_meeting", "parameters": {"title": "代码审查", "time": "2025-03-27 16:00", "attendees": ["开发组"]}}}
+{"input": "安排一个会议，下周一下午3点半，主题：销售策略", "output": {"tool": "schedule_meeting", "parameters": {"title": "销售策略", "time": "2025-03-31 15:30"}}}
+{"input": "我要约一个会议，时间：明天中午12点，题目：午餐会，参会人：市场部全体", "output": {"tool": "schedule_meeting", "parameters": {"title": "午餐会", "time": "2025-03-28 12:00", "attendees": ["市场部全体"]}}}
+{"input": "建个会议，叫产品发布会，时间：下周四上午9点到11点", "output": {"tool": "schedule_meeting", "parameters": {"title": "产品发布会", "time": "2025-04-03 09:00"}}}
+{"input": "帮我安排一个与客户的会议，主题：合同签订，时间：本周五下午2点，客户代表小李", "output": {"tool": "schedule_meeting", "parameters": {"title": "合同签订", "time": "2025-03-28 14:00", "attendees": ["小李"]}}}
+{"input": "定个会，明天上午10点，叫流程优化讨论会，带上王经理", "output": {"tool": "schedule_meeting", "parameters": {"title": "流程优化讨论会", "time": "2025-03-28 10:00", "attendees": ["王经理"]}}}
+{"input": "预约一个会议，标题：安全培训，时间：下周二下午3点", "output": {"tool": "schedule_meeting", "parameters": {"title": "安全培训", "time": "2025-04-01 15:00"}}}
+{"input": "帮我创建一个会议，名字是绩效考核，时间定在30号上午9点半，参会人员：人事部", "output": {"tool": "schedule_meeting", "parameters": {"title": "绩效考核", "time": "2025-03-30 09:30", "attendees": ["人事部"]}}}
+{"input": "安排一个议程为产品路线图的会议，明天下午5点，叫上产品经理和设计师", "output": {"tool": "schedule_meeting", "parameters": {"title": "产品路线图", "time": "2025-03-28 17:00", "attendees": ["产品经理", "设计师"]}}}
+{"input": "定一个会，主题：年终总结，时间：下周五下午4点", "output": {"tool": "schedule_meeting", "parameters": {"title": "年终总结", "time": "2025-04-04 16:00"}}}
+{"input": "我要安排一个内部会议，题目：技术分享，时间：明天晚上7点，参会人：技术部全员", "output": {"tool": "schedule_meeting", "parameters": {"title": "技术分享", "time": "2025-03-28 19:00", "attendees": ["技术部全员"]}}}
+{"input": "帮我约个会，时间：这周日晚上8点，主题：项目紧急会议", "output": {"tool": "schedule_meeting", "parameters": {"title": "项目紧急会议", "time": "2025-03-30 20:00"}}}
+{"input": "创建一个会议，名称：季度业务回顾，时间：4月1日下午2点，邀请各部门负责人", "output": {"tool": "schedule_meeting", "parameters": {"title": "季度业务回顾", "time": "2025-04-01 14:00", "attendees": ["各部门负责人"]}}}
+{"input": "安排一个会议，主题：客户满意度分析，时间：下周三下午3点半", "output": {"tool": "schedule_meeting", "parameters": {"title": "客户满意度分析", "time": "2025-04-02 15:30"}}}
+{"input": "定个会议，叫预算会议，时间是明天下午4点半，参会人：财务部所有成员", "output": {"tool": "schedule_meeting", "parameters": {"title": "预算会议", "time": "2025-03-28 16:30", "attendees": ["财务部所有成员"]}}}
+{"input": "帮我安排一个线上会议，主题：远程协作，时间：下周一上午9点，参会人：张工，李工", "output": {"tool": "schedule_meeting", "parameters": {"title": "远程协作", "time": "2025-03-31 09:00", "attendees": ["张工", "李工"]}}}
+{"input": "建一个会议，名称：创意头脑风暴，时间：明天下午2点到4点", "output": {"tool": "schedule_meeting", "parameters": {"title": "创意头脑风暴", "time": "2025-03-28 14:00"}}}
+{"input": "我要定个会，主题：新员工入职培训，时间：下周五上午10点", "output": {"tool": "schedule_meeting", "parameters": {"title": "新员工入职培训", "time": "2025-04-04 10:00"}}}
+{"input": "预约会议，标题：供应链优化，时间：后天下午3点，参会人：采购部", "output": {"tool": "schedule_meeting", "parameters": {"title": "供应链优化", "time": "2025-03-29 15:00", "attendees": ["采购部"]}}}
+{"input": "帮我创建一个会议，名字叫周报评审，时间：明天上午11点", "output": {"tool": "schedule_meeting", "parameters": {"title": "周报评审", "time": "2025-03-28 11:00"}}}
+{"input": "定个会，主题：质量管理，时间：下周二上午9点，邀请质检团队", "output": {"tool": "schedule_meeting", "parameters": {"title": "质量管理", "time": "2025-04-01 09:00", "attendees": ["质检团队"]}}}
+{"input": "安排一个会议，题目：年度规划，时间：4月5日下午2点，参会人：管理层", "output": {"tool": "schedule_meeting", "parameters": {"title": "年度规划", "time": "2025-04-05 14:00", "attendees": ["管理层"]}}}
+{"input": "帮我约个会，主题：竞品分析，时间：明天下午6点", "output": {"tool": "schedule_meeting", "parameters": {"title": "竞品分析", "time": "2025-03-28 18:00"}}}
+{"input": "建一个会议，名称：项目启动会，时间：下周三下午2点，参会人：所有项目成员", "output": {"tool": "schedule_meeting", "parameters": {"title": "项目启动会", "time": "2025-04-02 14:00", "attendees": ["所有项目成员"]}}}
+{"input": "定个会，主题：销售目标分解，时间：周五下午3点，叫上销售团队", "output": {"tool": "schedule_meeting", "parameters": {"title": "销售目标分解", "time": "2025-03-28 15:00", "attendees": ["销售团队"]}}}
+{"input": "安排一个会议，题目：风险排查，时间：明天下午1点，参会人：风控部门", "output": {"tool": "schedule_meeting", "parameters": {"title": "风险排查", "time": "2025-03-28 13:00", "attendees": ["风控部门"]}}}
+{"input": "帮我创建一个会议，名字叫做用户调研反馈，时间：下周一上午10点半", "output": {"tool": "schedule_meeting", "parameters": {"title": "用户调研反馈", "time": "2025-03-31 10:30"}}}
+{"input": "定个会议，主题：技术方案评审，时间：本周四下午4点，邀请架构师", "output": {"tool": "schedule_meeting", "parameters": {"title": "技术方案评审", "time": "2025-03-27 16:00", "attendees": ["架构师"]}}}
+{"input": "预约一个会议，标题：员工满意度调查总结，时间：下周四上午11点", "output": {"tool": "schedule_meeting", "parameters": {"title": "员工满意度调查总结", "time": "2025-04-03 11:00"}}}
+{"input": "帮我安排一个跨部门会议，主题：资源协调，时间：明天下午5点，参会人：研发部、市场部", "output": {"tool": "schedule_meeting", "parameters": {"title": "资源协调", "time": "2025-03-28 17:00", "attendees": ["研发部", "市场部"]}}}
+{"input": "建个会，主题：创新提案评审，时间：下周五下午3点半", "output": {"tool": "schedule_meeting", "parameters": {"title": "创新提案评审", "time": "2025-04-04 15:30"}}}
+{"input": "定一个会，题目：项目结项讨论，时间：本周五晚上7点", "output": {"tool": "schedule_meeting", "parameters": {"title": "项目结项讨论", "time": "2025-03-28 19:00"}}}
+{"input": "帮我创建一个会议，名称：市场活动策划，时间：下周二下午2点半，参会人：市场部全员", "output": {"tool": "schedule_meeting", "parameters": {"title": "市场活动策划", "time": "2025-04-01 14:30", "attendees": ["市场部全员"]}}}
+{"input": "安排一个会议，主题：数据治理，时间：明天上午9点，叫上数据组", "output": {"tool": "schedule_meeting", "parameters": {"title": "数据治理", "time": "2025-03-28 09:00", "attendees": ["数据组"]}}}
+{"input": "约个会，题目：供应商评估，时间：下周三下午4点，参会人：采购经理", "output": {"tool": "schedule_meeting", "parameters": {"title": "供应商评估", "time": "2025-04-02 16:00", "attendees": ["采购经理"]}}}
+{"input": "定个会，主题：安全合规检查，时间：本周四上午10点，邀请法务部", "output": {"tool": "schedule_meeting", "parameters": {"title": "安全合规检查", "time": "2025-03-27 10:00", "attendees": ["法务部"]}}}
+{"input": "帮我安排一个会议，名字叫版本发布评审，时间：明天下午4点半，参会人：测试组、运维组", "output": {"tool": "schedule_meeting", "parameters": {"title": "版本发布评审", "time": "2025-03-28 16:30", "attendees": ["测试组", "运维组"]}}}
+{"input": "建一个会议，主题：客户投诉分析，时间：下周一上午11点，邀请客服负责人", "output": {"tool": "schedule_meeting", "parameters": {"title": "客户投诉分析", "time": "2025-03-31 11:00", "attendees": ["客服负责人"]}}}

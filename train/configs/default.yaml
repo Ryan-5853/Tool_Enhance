@@ -1,0 +1,118 @@
+# 训练超参配置 — 四种方法对比预设
+
+# 基座模型路径
+model:
+  name_or_path: /home/ryan/Tool_Enhance/Qwen2.5-0.5B-Instruct
+  # 如果 HF 不可达自动用本地镜像，也支持手动指定
+  mirror: https://hf-mirror.com
+  # tokenizer 填充方向（Qwen 系列用 right）
+  padding_side: right
+  trust_remote_code: true
+
+# 数据配置
+data:
+  train_file: dataset/raw/all_training_data.jsonl
+  val_split: 0.1        # 10% 验证
+  test_split: 0.1       # 10% 测试
+  max_length: 4096      # 最大 token 长度（system+user+assistant），多调用需要更长的输出
+
+# ============================================================
+# 方法1: full — 全参数微调
+# ============================================================
+full:
+  per_device_train_batch_size: 4
+  per_device_eval_batch_size: 8
+  gradient_accumulation_steps: 4
+  learning_rate: 2.0e-5
+  warmup_ratio: 0.1
+  num_train_epochs: 3
+  lr_scheduler_type: cosine
+  optim: adamw_torch
+  weight_decay: 0.01
+  max_grad_norm: 1.0
+  bf16: false              # V100 不支持 bf16
+  fp16: true
+  eval_strategy: steps
+  save_strategy: steps
+  logging_steps: 10
+  eval_steps: 50
+  save_steps: 100
+  save_total_limit: 2
+  load_best_model_at_end: true
+  metric_for_best_model: eval_loss
+  greater_is_better: false
+  report_to: none
+  remove_unused_columns: false
+
+# ============================================================
+# 方法2: lora — Low-Rank Adaptation
+# ============================================================
+lora:
+  # PEFT 配置
+  peft:
+    r: 16
+    lora_alpha: 32
+    lora_dropout: 0.05
+    bias: none
+    task_type: CAUSAL_LM
+    target_modules: ["q_proj", "k_proj", "v_proj", "o_proj", "gate_proj", "up_proj", "down_proj"]
+    use_dora: false        # 关键区别
+  # 训练参数（LoRA 学习率可给更大）
+  per_device_train_batch_size: 4
+  per_device_eval_batch_size: 8
+  gradient_accumulation_steps: 4
+  learning_rate: 5.0e-4
+  warmup_ratio: 0.1
+  num_train_epochs: 5
+  lr_scheduler_type: cosine
+  optim: adamw_torch
+  weight_decay: 0.01
+  max_grad_norm: 1.0
+  bf16: false
+  fp16: true
+  logging_steps: 10
+  eval_strategy: steps
+  save_strategy: steps
+  eval_steps: 50
+  save_steps: 100
+  save_total_limit: 2
+  load_best_model_at_end: true
+  metric_for_best_model: eval_loss
+  report_to: none
+  remove_unused_columns: false
+
+# ============================================================
+# 方法3: dora — Weight-Decomposed Low-Rank Adaptation
+# ============================================================
+dora:
+  peft:
+    r: 16
+    lora_alpha: 32
+    lora_dropout: 0.05
+    bias: none
+    task_type: CAUSAL_LM
+    target_modules: ["q_proj", "k_proj", "v_proj", "o_proj", "gate_proj", "up_proj", "down_proj"]
+    use_dora: true         # ← 唯一与 LoRA 不同的地方
+  # 其余超参与 LoRA 一致
+  per_device_train_batch_size: 4
+  per_device_eval_batch_size: 8
+  gradient_accumulation_steps: 4
+  learning_rate: 5.0e-4
+  warmup_ratio: 0.1
+  num_train_epochs: 5
+  lr_scheduler_type: cosine
+  optim: adamw_torch
+  weight_decay: 0.01
+  max_grad_norm: 1.0
+  bf16: false
+  fp16: true
+  eval_strategy: steps
+  save_strategy: steps
+  logging_steps: 10
+  eval_steps: 50
+  save_steps: 100
+  save_total_limit: 2
+  load_best_model_at_end: true
+  metric_for_best_model: eval_loss
+  report_to: none
+  remove_unused_columns: false

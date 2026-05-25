@@ -1,0 +1,200 @@
+{"input": "把这段英文翻译成中文：Hello, how are you?", "output": {"tool": "translate_text", "parameters": {"text": "Hello, how are you?", "target_lang": "zh"}}}
+{"input": "帮我翻译一下'Good morning'到法语", "output": {"tool": "translate_text", "parameters": {"text": "Good morning", "target_lang": "fr"}}}
+{"input": "翻译：I love programming 成日语", "output": {"tool": "translate_text", "parameters": {"text": "I love programming", "target_lang": "ja"}}}
+{"input": "把'今天天气真好'翻成英文", "output": {"tool": "translate_text", "parameters": {"text": "今天天气真好", "target_lang": "en"}}}
+{"input": "请问'apple'用德语怎么说？", "output": {"tool": "translate_text", "parameters": {"text": "apple", "target_lang": "de"}}}
+{"input": "帮我翻译这段文字：The quick brown fox jumps over the lazy dog. 目标语言是中文", "output": {"tool": "translate_text", "parameters": {"text": "The quick brown fox jumps over the lazy dog.", "target_lang": "zh"}}}
+{"input": "把'Bonjour'翻译成英语", "output": {"tool": "translate_text", "parameters": {"text": "Bonjour", "target_lang": "en"}}}
+{"input": "翻译'谢谢你'到日语", "output": {"tool": "translate_text", "parameters": {"text": "谢谢你", "target_lang": "ja"}}}
+{"input": "能将'Buenos días'翻成中文吗？", "output": {"tool": "translate_text", "parameters": {"text": "Buenos días", "target_lang": "zh"}}}
+{"input": "帮我看看这句话西班牙语什么意思：¿Cómo estás? 翻成中文", "output": {"tool": "translate_text", "parameters": {"text": "¿Cómo estás?", "target_lang": "zh"}}}
+{"input": "把下面英文新闻标题翻成中文：'NASA discovers new planet in habitable zone'", "output": {"tool": "translate_text", "parameters": {"text": "NASA discovers new planet in habitable zone", "target_lang": "zh"}}}
+{"input": "翻译：'科技改变生活' to English", "output": {"tool": "translate_text", "parameters": {"text": "科技改变生活", "target_lang": "en"}}}
+{"input": "帮我把'Guten Morgen'翻成英文，谢谢", "output": {"tool": "translate_text", "parameters": {"text": "Guten Morgen", "target_lang": "en"}}}
+{"input": "翻译一下'你好'到韩语", "output": {"tool": "translate_text", "parameters": {"text": "你好", "target_lang": "ko"}}}
+{"input": "请问'Where is the nearest hospital?'用法语怎么说？", "output": {"tool": "translate_text", "parameters": {"text": "Where is the nearest hospital?", "target_lang": "fr"}}}
+{"input": "把'Ça va bien'翻译成中文", "output": {"tool": "translate_text", "parameters": {"text": "Ça va bien", "target_lang": "zh"}}}
+{"input": "翻译这段德语：'Ich liebe dich' 成英语", "output": {"tool": "translate_text", "parameters": {"text": "Ich liebe dich", "target_lang": "en"}}}
+{"input": "帮我翻一下'Happy New Year'成西班牙语", "output": {"tool": "translate_text", "parameters": {"text": "Happy New Year", "target_lang": "es"}}}
+{"input": "将'今日は'翻译成英文", "output": {"tool": "translate_text", "parameters": {"text": "今日は", "target_lang": "en"}}}
+{"input": "翻译'Good afternoon'到意大利语", "output": {"tool": "translate_text", "parameters": {"text": "Good afternoon", "target_lang": "it"}}}
+{"input": "帮我翻译'Merci beaucoup'的中文意思", "output": {"tool": "translate_text", "parameters": {"text": "Merci beaucoup", "target_lang": "zh"}}}
+{"input": "把'我爱机器学习'翻成英文", "output": {"tool": "translate_text", "parameters": {"text": "我爱机器学习", "target_lang": "en"}}}
+{"input": "请把'Ciao, come stai?'翻译成中文", "output": {"tool": "translate_text", "parameters": {"text": "Ciao, come stai?", "target_lang": "zh"}}}
+{"input": "翻译'goodbye'成日语平假名", "output": {"tool": "translate_text", "parameters": {"text": "goodbye", "target_lang": "ja"}}}
+{"input": "把'Это очень интересно'翻译成英语", "output": {"tool": "translate_text", "parameters": {"text": "Это очень интересно", "target_lang": "en"}}}
+{"input": "翻译：'The meeting is at 3pm' 到中文", "output": {"tool": "translate_text", "parameters": {"text": "The meeting is at 3pm", "target_lang": "zh"}}}
+{"input": "帮我翻译'Danke schön'成中文", "output": {"tool": "translate_text", "parameters": {"text": "Danke schön", "target_lang": "zh"}}}
+{"input": "将'Hello world'翻译成俄语", "output": {"tool": "translate_text", "parameters": {"text": "Hello world", "target_lang": "ru"}}}
+{"input": "翻译下面的话到法语：'I need to buy groceries'", "output": {"tool": "translate_text", "parameters": {"text": "I need to buy groceries", "target_lang": "fr"}}}
+{"input": "帮我翻一下‘お元気ですか’的中文意思", "output": {"tool": "translate_text", "parameters": {"text": "お元気ですか", "target_lang": "zh"}}}
+{"input": "把'人工智能'翻译成德语", "output": {"tool": "translate_text", "parameters": {"text": "人工智能", "target_lang": "de"}}}
+{"input": "翻译'Buenas tardes'到英语", "output": {"tool": "translate_text", "parameters": {"text": "Buenas tardes", "target_lang": "en"}}}
+{"input": "请把这句意大利语翻成中文：'Ti amo'", "output": {"tool": "translate_text", "parameters": {"text": "Ti amo", "target_lang": "zh"}}}
+{"input": "翻译'Good evening'成葡萄牙语", "output": {"tool": "translate_text", "parameters": {"text": "Good evening", "target_lang": "pt"}}}
+{"input": "把'How much does this cost?'翻译成中文", "output": {"tool": "translate_text", "parameters": {"text": "How much does this cost?", "target_lang": "zh"}}}
+{"input": "帮我翻译'привет'成英文", "output": {"tool": "translate_text", "parameters": {"text": "привет", "target_lang": "en"}}}
+{"input": "翻译'天气真好'到英文", "output": {"tool": "translate_text", "parameters": {"text": "天气真好", "target_lang": "en"}}}
+{"input": "将'What time is it?'翻译成法语", "output": {"tool": "translate_text", "parameters": {"text": "What time is it?", "target_lang": "fr"}}}
+{"input": "帮我翻译一下'Grazie mille'的中文", "output": {"tool": "translate_text", "parameters": {"text": "Grazie mille", "target_lang": "zh"}}}
+{"input": "把'生日快乐'翻成韩语", "output": {"tool": "translate_text", "parameters": {"text": "生日快乐", "target_lang": "ko"}}}
+{"input": "翻译：'I am learning to code' 到日语", "output": {"tool": "translate_text", "parameters": {"text": "I am learning to code", "target_lang": "ja"}}}
+{"input": "能把'Спасибо'翻译成中文吗", "output": {"tool": "translate_text", "parameters": {"text": "Спасибо", "target_lang": "zh"}}}
+{"input": "帮我把'Have a nice day'翻译成西班牙语", "output": {"tool": "translate_text", "parameters": {"text": "Have a nice day", "target_lang": "es"}}}
+{"input": "翻译'再见'到法语", "output": {"tool": "translate_text", "parameters": {"text": "再见", "target_lang": "fr"}}}
+{"input": "把'Please help me'翻译成德语", "output": {"tool": "translate_text", "parameters": {"text": "Please help me", "target_lang": "de"}}}
+{"input": "翻译这段文言文到白话文：'学而时习之，不亦说乎'", "output": {"tool": "translate_text", "parameters": {"text": "学而时习之，不亦说乎", "target_lang": "zh"}}}
+{"input": "请将'日月星辰'翻译成英文", "output": {"tool": "translate_text", "parameters": {"text": "日月星辰", "target_lang": "en"}}}
+{"input": "翻译'Je suis fatigué'到英文", "output": {"tool": "translate_text", "parameters": {"text": "Je suis fatigué", "target_lang": "en"}}}
+{"input": "把'感谢你的帮助'翻译成日语", "output": {"tool": "translate_text", "parameters": {"text": "感谢你的帮助", "target_lang": "ja"}}}
+{"input": "帮我翻'Konnichiwa'的中文意思", "output": {"tool": "translate_text", "parameters": {"text": "Konnichiwa", "target_lang": "zh"}}}
+{"input": "翻译'This is a test'到俄语", "output": {"tool": "translate_text", "parameters": {"text": "This is a test", "target_lang": "ru"}}}
+{"input": "帮我把这句话翻译成英文：你好世界", "output": {"tool": "translate_text", "parameters": {"text": "你好世界", "target_lang": "en"}}}
+{"input": "翻译一下'Good morning'到中文", "output": {"tool": "translate_text", "parameters": {"text": "Good morning", "target_lang": "zh"}}}
+{"input": "请将'今天天气真好'翻译成日语", "output": {"tool": "translate_text", "parameters": {"text": "今天天气真好", "target_lang": "ja"}}}
+{"input": "把这段文字译成法语：我们正在学习人工智能", "output": {"tool": "translate_text", "parameters": {"text": "我们正在学习人工智能", "target_lang": "fr"}}}
+{"input": "德国怎么说'我爱你'？帮我翻译", "output": {"tool": "translate_text", "parameters": {"text": "我爱你", "target_lang": "de"}}}
+{"input": "翻译成韩语：谢谢你的帮助", "output": {"tool": "translate_text", "parameters": {"text": "谢谢你的帮助", "target_lang": "ko"}}}
+{"input": "能帮我把'How are you?'翻成中文吗", "output": {"tool": "translate_text", "parameters": {"text": "How are you?", "target_lang": "zh"}}}
+{"input": "我要把'生日快乐'翻译成西班牙语", "output": {"tool": "translate_text", "parameters": {"text": "生日快乐", "target_lang": "es"}}}
+{"input": "翻译一下这段内容到意大利语：这是一个测试", "output": {"tool": "translate_text", "parameters": {"text": "这是一个测试", "target_lang": "it"}}}
+{"input": "把'Hello, world'译成俄语", "output": {"tool": "translate_text", "parameters": {"text": "Hello, world", "target_lang": "ru"}}}
+{"input": "帮我翻成阿拉伯语：我喜欢编程", "output": {"tool": "translate_text", "parameters": {"text": "我喜欢编程", "target_lang": "ar"}}}
+{"input": "请将'机器翻译很强大'翻译成葡萄牙语", "output": {"tool": "translate_text", "parameters": {"text": "机器翻译很强大", "target_lang": "pt"}}}
+{"input": "翻译'Buenos días'到中文", "output": {"tool": "translate_text", "parameters": {"text": "Buenos días", "target_lang": "zh"}}}
+{"input": "英语翻译：请问火车站怎么走？", "output": {"tool": "translate_text", "parameters": {"text": "请问火车站怎么走？", "target_lang": "en"}}}
+{"input": "我想把'这是我最喜欢的书'翻译成法语", "output": {"tool": "translate_text", "parameters": {"text": "这是我最喜欢的书", "target_lang": "fr"}}}
+{"input": "日语翻译：你今天看起来真漂亮", "output": {"tool": "translate_text", "parameters": {"text": "你今天看起来真漂亮", "target_lang": "ja"}}}
+{"input": "帮我把'good luck'翻译成德语", "output": {"tool": "translate_text", "parameters": {"text": "good luck", "target_lang": "de"}}}
+{"input": "将'明天见'翻译成韩语", "output": {"tool": "translate_text", "parameters": {"text": "明天见", "target_lang": "ko"}}}
+{"input": "翻译成西班牙语：我饿了", "output": {"tool": "translate_text", "parameters": {"text": "我饿了", "target_lang": "es"}}}
+{"input": "把'这个多少钱'翻成泰语", "output": {"tool": "translate_text", "parameters": {"text": "这个多少钱", "target_lang": "th"}}}
+{"input": "翻译'Bonjour'到中文", "output": {"tool": "translate_text", "parameters": {"text": "Bonjour", "target_lang": "zh"}}}
+{"input": "帮我翻成英文：请给我一杯水", "output": {"tool": "translate_text", "parameters": {"text": "请给我一杯水", "target_lang": "en"}}}
+{"input": "把'天气怎么样'翻译成日语", "output": {"tool": "translate_text", "parameters": {"text": "天气怎么样", "target_lang": "ja"}}}
+{"input": "翻译'Where is the restroom?'到中文", "output": {"tool": "translate_text", "parameters": {"text": "Where is the restroom?", "target_lang": "zh"}}}
+{"input": "请将'开心每一天'翻译成法语", "output": {"tool": "translate_text", "parameters": {"text": "开心每一天", "target_lang": "fr"}}}
+{"input": "我想把'出差计划'翻译成德语", "output": {"tool": "translate_text", "parameters": {"text": "出差计划", "target_lang": "de"}}}
+{"input": "翻译'你好吗'到西班牙语", "output": {"tool": "translate_text", "parameters": {"text": "你好吗", "target_lang": "es"}}}
+{"input": "把'谢谢'翻成俄语", "output": {"tool": "translate_text", "parameters": {"text": "谢谢", "target_lang": "ru"}}}
+{"input": "翻译成葡萄牙语：我很快乐", "output": {"tool": "translate_text", "parameters": {"text": "我很快乐", "target_lang": "pt"}}}
+{"input": "请把这段中文译成阿拉伯语：新年快乐", "output": {"tool": "translate_text", "parameters": {"text": "新年快乐", "target_lang": "ar"}}}
+{"input": "帮我翻翻'Keep going'是啥意思", "output": {"tool": "translate_text", "parameters": {"text": "Keep going", "target_lang": "zh"}}}
+{"input": "用英文怎么说'我很忙'？", "output": {"tool": "translate_text", "parameters": {"text": "我很忙", "target_lang": "en"}}}
+{"input": "翻译'Lorem ipsum'到中文（虽然没意义）", "output": {"tool": "translate_text", "parameters": {"text": "Lorem ipsum", "target_lang": "zh"}}}
+{"input": "把'会议纪要'翻译成英文", "output": {"tool": "translate_text", "parameters": {"text": "会议纪要", "target_lang": "en"}}}
+{"input": "日语翻译：请多关照", "output": {"tool": "translate_text", "parameters": {"text": "请多关照", "target_lang": "ja"}}}
+{"input": "我要翻译'Gracias'到中文", "output": {"tool": "translate_text", "parameters": {"text": "Gracias", "target_lang": "zh"}}}
+{"input": "帮我把'How much is this?'翻成中文，顺便查一下汇率", "output": {"tool": "translate_text", "parameters": {"text": "How much is this?", "target_lang": "zh"}}}
+{"input": "翻译成法语：我正在学习法语", "output": {"tool": "translate_text", "parameters": {"text": "我正在学习法语", "target_lang": "fr"}}}
+{"input": "把'这是你的书吗'翻译成韩语", "output": {"tool": "translate_text", "parameters": {"text": "这是你的书吗", "target_lang": "ko"}}}
+{"input": "德语翻译：今天晚上吃什么", "output": {"tool": "translate_text", "parameters": {"text": "今天晚上吃什么", "target_lang": "de"}}}
+{"input": "翻译'Buenas noches'到中文", "output": {"tool": "translate_text", "parameters": {"text": "Buenas noches", "target_lang": "zh"}}}
+{"input": "请将'我明天要去北京'翻译成英语", "output": {"tool": "translate_text", "parameters": {"text": "我明天要去北京", "target_lang": "en"}}}
+{"input": "把'天气预报'翻译成西班牙语", "output": {"tool": "translate_text", "parameters": {"text": "天气预报", "target_lang": "es"}}}
+{"input": "翻译'How do you say that in English?'到中文", "output": {"tool": "translate_text", "parameters": {"text": "How do you say that in English?", "target_lang": "zh"}}}
+{"input": "帮我把'请稍等'翻译成日语", "output": {"tool": "translate_text", "parameters": {"text": "请稍等", "target_lang": "ja"}}}
+{"input": "英文翻译：你能帮我一个忙吗？", "output": {"tool": "translate_text", "parameters": {"text": "你能帮我一个忙吗？", "target_lang": "en"}}}
+{"input": "把'Merci'翻成中文", "output": {"tool": "translate_text", "parameters": {"text": "Merci", "target_lang": "zh"}}}
+{"input": "翻译成意大利语：我喜欢意大利面", "output": {"tool": "translate_text", "parameters": {"text": "我喜欢意大利面", "target_lang": "it"}}}
+{"input": "把'我有个问题'翻译成法语", "output": {"tool": "translate_text", "parameters": {"text": "我有个问题", "target_lang": "fr"}}}
+{"input": "翻译'Guten Morgen'到中文", "output": {"tool": "translate_text", "parameters": {"text": "Guten Morgen", "target_lang": "zh"}}}
+{"input": "把这句话翻译成英文：你好世界", "output": {"tool": "translate_text", "parameters": {"text": "你好世界", "target_lang": "en"}}}
+{"input": "请将'Good morning'翻译成中文", "output": {"tool": "translate_text", "parameters": {"text": "Good morning", "target_lang": "zh"}}}
+{"input": "帮我翻译一下这段文字到法语：今天天气真好", "output": {"tool": "translate_text", "parameters": {"text": "今天天气真好", "target_lang": "fr"}}}
+{"input": "翻译'Where is the nearest hospital?'成日语", "output": {"tool": "translate_text", "parameters": {"text": "Where is the nearest hospital?", "target_lang": "ja"}}}
+{"input": "用西班牙语说'我爱你'怎么翻译？", "output": {"tool": "translate_text", "parameters": {"text": "我爱你", "target_lang": "es"}}}
+{"input": "把这段中文译成德语：我想订一张机票", "output": {"tool": "translate_text", "parameters": {"text": "我想订一张机票", "target_lang": "de"}}}
+{"input": "翻译'Can you help me?'到韩语", "output": {"tool": "translate_text", "parameters": {"text": "Can you help me?", "target_lang": "ko"}}}
+{"input": "帮我翻一下：明天开会，请准时参加，翻译成英文", "output": {"tool": "translate_text", "parameters": {"text": "明天开会，请准时参加", "target_lang": "en"}}}
+{"input": "把'Thank you'翻译成中文", "output": {"tool": "translate_text", "parameters": {"text": "Thank you", "target_lang": "zh"}}}
+{"input": "翻译成法语：这个多少钱？", "output": {"tool": "translate_text", "parameters": {"text": "这个多少钱？", "target_lang": "fr"}}}
+{"input": "诶帮我把这句话翻成日语：我迷路了", "output": {"tool": "translate_text", "parameters": {"text": "我迷路了", "target_lang": "ja"}}}
+{"input": "翻一下'What time is it?'成中文呗", "output": {"tool": "translate_text", "parameters": {"text": "What time is it?", "target_lang": "zh"}}}
+{"input": "我需要将'Please wait a moment'翻译成西班牙语", "output": {"tool": "translate_text", "parameters": {"text": "Please wait a moment", "target_lang": "es"}}}
+{"input": "翻译成德语：我来自中国", "output": {"tool": "translate_text", "parameters": {"text": "我来自中国", "target_lang": "de"}}}
+{"input": "帮我翻译'How much does it cost?'到韩语", "output": {"tool": "translate_text", "parameters": {"text": "How much does it cost?", "target_lang": "ko"}}}
+{"input": "把'欢迎光临'翻成英文，快点", "output": {"tool": "translate_text", "parameters": {"text": "欢迎光临", "target_lang": "en"}}}
+{"input": "这句中文翻成法语：请把门关上", "output": {"tool": "translate_text", "parameters": {"text": "请把门关上", "target_lang": "fr"}}}
+{"input": "翻译'This is a beautiful day'成日语", "output": {"tool": "translate_text", "parameters": {"text": "This is a beautiful day", "target_lang": "ja"}}}
+{"input": "我想查一下'interesting'的中文意思，顺便翻译一下", "output": {"tool": "translate_text", "parameters": {"text": "interesting", "target_lang": "zh"}}}
+{"input": "把'Can I have the bill?'翻成西班牙语", "output": {"tool": "translate_text", "parameters": {"text": "Can I have the bill?", "target_lang": "es"}}}
+{"input": "翻译：'The weather is nice today'到德语", "output": {"tool": "translate_text", "parameters": {"text": "The weather is nice today", "target_lang": "de"}}}
+{"input": "把'早上好'翻译成韩语", "output": {"tool": "translate_text", "parameters": {"text": "早上好", "target_lang": "ko"}}}
+{"input": "这句话译成英文：我们到了吗？", "output": {"tool": "translate_text", "parameters": {"text": "我们到了吗？", "target_lang": "en"}}}
+{"input": "翻译成法语：你能帮我一下吗？", "output": {"tool": "translate_text", "parameters": {"text": "你能帮我一下吗？", "target_lang": "fr"}}}
+{"input": "把'I don't understand'翻译成中文", "output": {"tool": "translate_text", "parameters": {"text": "I don't understand", "target_lang": "zh"}}}
+{"input": "请将'生日快乐'翻译成西班牙语", "output": {"tool": "translate_text", "parameters": {"text": "生日快乐", "target_lang": "es"}}}
+{"input": "翻译成日语：这很好吃", "output": {"tool": "translate_text", "parameters": {"text": "这很好吃", "target_lang": "ja"}}}
+{"input": "帮我把'See you tomorrow'翻成德语", "output": {"tool": "translate_text", "parameters": {"text": "See you tomorrow", "target_lang": "de"}}}
+{"input": "翻译'Hello, how are you?'到韩语", "output": {"tool": "translate_text", "parameters": {"text": "Hello, how are you?", "target_lang": "ko"}}}
+{"input": "把'请稍等'译成英文，谢谢", "output": {"tool": "translate_text", "parameters": {"text": "请稍等", "target_lang": "en"}}}
+{"input": "翻译这句：'La vie est belle'，应该是法语，翻译成中文", "output": {"tool": "translate_text", "parameters": {"text": "La vie est belle", "target_lang": "zh"}}}
+{"input": "帮我翻译'Guten Morgen'到英文", "output": {"tool": "translate_text", "parameters": {"text": "Guten Morgen", "target_lang": "en"}}}
+{"input": "把'Buenos días'翻译成中文", "output": {"tool": "translate_text", "parameters": {"text": "Buenos días", "target_lang": "zh"}}}
+{"input": "翻译成法语：I love you", "output": {"tool": "translate_text", "parameters": {"text": "I love you", "target_lang": "fr"}}}
+{"input": "我需要一段中文翻译成日语：今天星期几？", "output": {"tool": "translate_text", "parameters": {"text": "今天星期几？", "target_lang": "ja"}}}
+{"input": "翻译'What is your name?'到西班牙语", "output": {"tool": "translate_text", "parameters": {"text": "What is your name?", "target_lang": "es"}}}
+{"input": "把'Good night'译成德语", "output": {"tool": "translate_text", "parameters": {"text": "Good night", "target_lang": "de"}}}
+{"input": "翻成韩语：我饿了", "output": {"tool": "translate_text", "parameters": {"text": "我饿了", "target_lang": "ko"}}}
+{"input": "明天要出差，帮我把这段中文翻译成英文：请帮我预订一间双人房", "output": {"tool": "translate_text", "parameters": {"text": "请帮我预订一间双人房", "target_lang": "en"}}}
+{"input": "我正在看一篇法语文章，帮我翻译成英语：Je suis très heureux", "output": {"tool": "translate_text", "parameters": {"text": "Je suis très heureux", "target_lang": "en"}}}
+{"input": "翻译'谢谢'到日语，我要发给日本客户", "output": {"tool": "translate_text", "parameters": {"text": "谢谢", "target_lang": "ja"}}}
+{"input": "把'How are you?'翻译成中文，但不要用直译", "output": {"tool": "translate_text", "parameters": {"text": "How are you?", "target_lang": "zh"}}}
+{"input": "帮我看看这个西班牙语是什么意思：Hola, ¿cómo estás? 翻译成中文", "output": {"tool": "translate_text", "parameters": {"text": "Hola, ¿cómo estás?", "target_lang": "zh"}}}
+{"input": "翻译'Yes, please'到法语", "output": {"tool": "translate_text", "parameters": {"text": "Yes, please", "target_lang": "fr"}}}
+{"input": "把'No, thanks'翻成西班牙语", "output": {"tool": "translate_text", "parameters": {"text": "No, thanks", "target_lang": "es"}}}
+{"input": "翻译成德语：请问洗手间在哪里？", "output": {"tool": "translate_text", "parameters": {"text": "请问洗手间在哪里？", "target_lang": "de"}}}
+{"input": "日语句子'お元気ですか'翻译成中文", "output": {"tool": "translate_text", "parameters": {"text": "お元気ですか", "target_lang": "zh"}}}
+{"input": "把'Goodbye'翻译成韩语", "output": {"tool": "translate_text", "parameters": {"text": "Goodbye", "target_lang": "ko"}}}
+{"input": "翻译'这是一个测试'到英语", "output": {"tool": "translate_text", "parameters": {"text": "这是一个测试", "target_lang": "en"}}}
+{"input": "帮我翻译成法语：我明天要去巴黎", "output": {"tool": "translate_text", "parameters": {"text": "我明天要去巴黎", "target_lang": "fr"}}}
+{"input": "帮我把这句话翻译成英文：你好世界", "output": {"tool": "translate_text", "parameters": {"text": "你好世界", "target_lang": "en"}}}
+{"input": "把'Good morning'翻成中文", "output": {"tool": "translate_text", "parameters": {"text": "Good morning", "target_lang": "zh"}}}
+{"input": "翻译一下：今天天气不错，我们去公园吧。目标语言是日语。", "output": {"tool": "translate_text", "parameters": {"text": "今天天气不错，我们去公园吧。", "target_lang": "ja"}}}
+{"input": "把这个翻成法语：I love you", "output": {"tool": "translate_text", "parameters": {"text": "I love you", "target_lang": "fr"}}}
+{"input": "你能把这段话翻译成德语吗？'The quick brown fox jumps over the lazy dog'", "output": {"tool": "translate_text", "parameters": {"text": "The quick brown fox jumps over the lazy dog", "target_lang": "de"}}}
+{"input": "翻译成韩语：谢谢你的帮助", "output": {"tool": "translate_text", "parameters": {"text": "谢谢你的帮助", "target_lang": "ko"}}}
+{"input": "帮我译成西班牙语：请把这个文件打印出来", "output": {"tool": "translate_text", "parameters": {"text": "请把这个文件打印出来", "target_lang": "es"}}}
+{"input": "用意大利语怎么说'Where is the bathroom?'", "output": {"tool": "translate_text", "parameters": {"text": "Where is the bathroom?", "target_lang": "it"}}}
+{"input": "翻译'人工智能'到英语", "output": {"tool": "translate_text", "parameters": {"text": "人工智能", "target_lang": "en"}}}
+{"input": "把这段文字译成俄语：祝您度过愉快的一天", "output": {"tool": "translate_text", "parameters": {"text": "祝您度过愉快的一天", "target_lang": "ru"}}}
+{"input": "翻成阿拉伯语：明天会更好", "output": {"tool": "translate_text", "parameters": {"text": "明天会更好", "target_lang": "ar"}}}
+{"input": "翻译：La vie est belle 到中文", "output": {"tool": "translate_text", "parameters": {"text": "La vie est belle", "target_lang": "zh"}}}
+{"input": "帮我翻一下这句话：我是学生，我想学习更多的知识。目标语言是葡萄牙语。", "output": {"tool": "translate_text", "parameters": {"text": "我是学生，我想学习更多的知识。", "target_lang": "pt"}}}
+{"input": "把这个翻成荷兰语：How much does this cost?", "output": {"tool": "translate_text", "parameters": {"text": "How much does this cost?", "target_lang": "nl"}}}
+{"input": "翻译成泰语：我喜欢吃芒果糯米饭", "output": {"tool": "translate_text", "parameters": {"text": "我喜欢吃芒果糯米饭", "target_lang": "th"}}}
+{"input": "把'Bonjour, comment allez-vous?'翻译成中文", "output": {"tool": "translate_text", "parameters": {"text": "Bonjour, comment allez-vous?", "target_lang": "zh"}}}
+{"input": "帮我翻译一下这段文字，翻译成英语：随着科技的发展，人工智能已经深入到生活的方方面面。", "output": {"tool": "translate_text", "parameters": {"text": "随着科技的发展，人工智能已经深入到生活的方方面面。", "target_lang": "en"}}}
+{"input": "翻译'What's your name?'成法语", "output": {"tool": "translate_text", "parameters": {"text": "What's your name?", "target_lang": "fr"}}}
+{"input": "把这段话变成日语：明天我想去东京塔看看", "output": {"tool": "translate_text", "parameters": {"text": "明天我想去东京塔看看", "target_lang": "ja"}}}
+{"input": "用西班牙语翻译：请稍等一下", "output": {"tool": "translate_text", "parameters": {"text": "请稍等一下", "target_lang": "es"}}}
+{"input": "翻译成德语：这本书非常有趣", "output": {"tool": "translate_text", "parameters": {"text": "这本书非常有趣", "target_lang": "de"}}}
+{"input": "把这个翻成韩语：你吃饭了吗？", "output": {"tool": "translate_text", "parameters": {"text": "你吃饭了吗？", "target_lang": "ko"}}}
+{"input": "帮我翻译一下：祝你好运！目标语言是意大利语。", "output": {"tool": "translate_text", "parameters": {"text": "祝你好运！", "target_lang": "it"}}}
+{"input": "翻译'Hello, world'到中文", "output": {"tool": "translate_text", "parameters": {"text": "Hello, world", "target_lang": "zh"}}}
+{"input": "把这句话翻成阿拉伯语：我在学习阿拉伯语", "output": {"tool": "translate_text", "parameters": {"text": "我在学习阿拉伯语", "target_lang": "ar"}}}
+{"input": "翻译成俄语：请问火车站怎么走？", "output": {"tool": "translate_text", "parameters": {"text": "请问火车站怎么走？", "target_lang": "ru"}}}
+{"input": "帮我翻译一下这个句子：This is a beautiful day, isn't it? 翻译成中文。", "output": {"tool": "translate_text", "parameters": {"text": "This is a beautiful day, isn't it?", "target_lang": "zh"}}}
+{"input": "把'非常感谢'翻译成英文", "output": {"tool": "translate_text", "parameters": {"text": "非常感谢", "target_lang": "en"}}}
+{"input": "翻译成法语：我们什么时候见面？", "output": {"tool": "translate_text", "parameters": {"text": "我们什么时候见面？", "target_lang": "fr"}}}
+{"input": "把这个翻成日语：我可以坐在这里吗？", "output": {"tool": "translate_text", "parameters": {"text": "我可以坐在这里吗？", "target_lang": "ja"}}}
+{"input": "帮我翻译成西班牙语：你叫什么名字？", "output": {"tool": "translate_text", "parameters": {"text": "你叫什么名字？", "target_lang": "es"}}}
+{"input": "翻译成德语：我需要帮助", "output": {"tool": "translate_text", "parameters": {"text": "我需要帮助", "target_lang": "de"}}}
+{"input": "把这段话翻成韩语：请给我一杯水", "output": {"tool": "translate_text", "parameters": {"text": "请给我一杯水", "target_lang": "ko"}}}
+{"input": "翻译：Buongiorno, come stai? 到中文", "output": {"tool": "translate_text", "parameters": {"text": "Buongiorno, come stai?", "target_lang": "zh"}}}
+{"input": "帮我翻译一下'C'est la vie'到英语", "output": {"tool": "translate_text", "parameters": {"text": "C'est la vie", "target_lang": "en"}}}
+{"input": "翻译成葡萄牙语：这是我最喜欢的电影", "output": {"tool": "translate_text", "parameters": {"text": "这是我最喜欢的电影", "target_lang": "pt"}}}
+{"input": "把这个翻成泰语：我的名字叫小明", "output": {"tool": "translate_text", "parameters": {"text": "我的名字叫小明", "target_lang": "th"}}}
+{"input": "翻译成阿拉伯语：这个多少钱？", "output": {"tool": "translate_text", "parameters": {"text": "这个多少钱？", "target_lang": "ar"}}}
+{"input": "翻译成俄语：我想预定一个房间", "output": {"tool": "translate_text", "parameters": {"text": "我想预定一个房间", "target_lang": "ru"}}}
+{"input": "把'Where are you from?'翻译成日语", "output": {"tool": "translate_text", "parameters": {"text": "Where are you from?", "target_lang": "ja"}}}
+{"input": "帮我翻译成法语：你今天看起来很棒", "output": {"tool": "translate_text", "parameters": {"text": "你今天看起来很棒", "target_lang": "fr"}}}
+{"input": "翻译成韩语：我不懂韩语，请说英语", "output": {"tool": "translate_text", "parameters": {"text": "我不懂韩语，请说英语", "target_lang": "ko"}}}
+{"input": "把这段话翻成德语：我住在中国北京", "output": {"tool": "translate_text", "parameters": {"text": "我住在中国北京", "target_lang": "de"}}}
+{"input": "翻译成西班牙语：我需要一张地图", "output": {"tool": "translate_text", "parameters": {"text": "我需要一张地图", "target_lang": "es"}}}
+{"input": "帮我翻译一下：Hola, ¿cómo estás? 到中文", "output": {"tool": "translate_text", "parameters": {"text": "Hola, ¿cómo estás?", "target_lang": "zh"}}}
+{"input": "把这个翻译成意大利语：我很高兴认识你", "output": {"tool": "translate_text", "parameters": {"text": "我很高兴认识你", "target_lang": "it"}}}
+{"input": "翻译成荷兰语：再见，明天见", "output": {"tool": "translate_text", "parameters": {"text": "再见，明天见", "target_lang": "nl"}}}
+{"input": "翻译'Good night'到法语", "output": {"tool": "translate_text", "parameters": {"text": "Good night", "target_lang": "fr"}}}
+{"input": "把这句话翻成英语：愿你每天都开心快乐", "output": {"tool": "translate_text", "parameters": {"text": "愿你每天都开心快乐", "target_lang": "en"}}}

@@ -1,0 +1,200 @@
+{"input": "帮我删掉桌面上的 temp.txt 文件", "output": {"tool": "delete_file", "parameters": {"path": "C:/Users/Desktop/temp.txt"}}}
+{"input": "删除 /var/log/nginx/error.log", "output": {"tool": "delete_file", "parameters": {"path": "/var/log/nginx/error.log"}}}
+{"input": "把项目里的 package-lock.json 移除掉", "output": {"tool": "delete_file", "parameters": {"path": "./package-lock.json"}}}
+{"input": "清理一下这个临时文件：/tmp/cache.dat", "output": {"tool": "delete_file", "parameters": {"path": "/tmp/cache.dat"}}}
+{"input": "请删除 D:/Downloads/旧报告.docx", "output": {"tool": "delete_file", "parameters": {"path": "D:/Downloads/旧报告.docx"}}}
+{"input": "删了 /home/user/old_notes.md", "output": {"tool": "delete_file", "parameters": {"path": "/home/user/old_notes.md"}}}
+{"input": "把 C:/Windows/Temp/setup.exe 删掉", "output": {"tool": "delete_file", "parameters": {"path": "C:/Windows/Temp/setup.exe"}}}
+{"input": "帮我删除这个配置文件：/etc/nginx/nginx.conf.bak", "output": {"tool": "delete_file", "parameters": {"path": "/etc/nginx/nginx.conf.bak"}}}
+{"input": "清掉 /data/backup/2023-01-01.sql", "output": {"tool": "delete_file", "parameters": {"path": "/data/backup/2023-01-01.sql"}}}
+{"input": "把项目根目录下的 .env.local 删了", "output": {"tool": "delete_file", "parameters": {"path": "./.env.local"}}}
+{"input": "把昨天生成的 report.pdf 删掉", "output": {"tool": "delete_file", "parameters": {"path": "./report.pdf"}}}
+{"input": "移除 /usr/share/doc/README.txt", "output": {"tool": "delete_file", "parameters": {"path": "/usr/share/doc/README.txt"}}}
+{"input": "桌面上的 photo.jpg 不要了，帮我删掉", "output": {"tool": "delete_file", "parameters": {"path": "~/Desktop/photo.jpg"}}}
+{"input": "删除 /mnt/usb/旧版本.iso", "output": {"tool": "delete_file", "parameters": {"path": "/mnt/usb/旧版本.iso"}}}
+{"input": "帮我把 C:/Temp/testfile.txt 清理掉", "output": {"tool": "delete_file", "parameters": {"path": "C:/Temp/testfile.txt"}}}
+{"input": "删掉日志文件 /app/logs/app.log", "output": {"tool": "delete_file", "parameters": {"path": "/app/logs/app.log"}}}
+{"input": "把 /home/project/node_modules/bigfile.js 移除", "output": {"tool": "delete_file", "parameters": {"path": "/home/project/node_modules/bigfile.js"}}}
+{"input": "删除 ./dist/main.js.map", "output": {"tool": "delete_file", "parameters": {"path": "./dist/main.js.map"}}}
+{"input": "清空 /tmp/ session_abc.dat", "output": {"tool": "delete_file", "parameters": {"path": "/tmp/session_abc.dat"}}}
+{"input": "把 /usr/local/bin/oldtool.exe 删了", "output": {"tool": "delete_file", "parameters": {"path": "/usr/local/bin/oldtool.exe"}}}
+{"input": "帮我删掉桌面上的会议纪要.txt", "output": {"tool": "delete_file", "parameters": {"path": "C:/Users/Administrator/Desktop/会议纪要.txt"}}}
+{"input": "删除 /var/tmp/backup.tar.gz", "output": {"tool": "delete_file", "parameters": {"path": "/var/tmp/backup.tar.gz"}}}
+{"input": "把这个文件删了：/data/test/input.csv", "output": {"tool": "delete_file", "parameters": {"path": "/data/test/input.csv"}}}
+{"input": "把 /home/pi/日志.log 清理掉", "output": {"tool": "delete_file", "parameters": {"path": "/home/pi/日志.log"}}}
+{"input": "删掉 ./temp/output.xlsx", "output": {"tool": "delete_file", "parameters": {"path": "./temp/output.xlsx"}}}
+{"input": "删除 /opt/old_version/installer.msi", "output": {"tool": "delete_file", "parameters": {"path": "/opt/old_version/installer.msi"}}}
+{"input": "把 C:/Users/Public/共享文件.docx 移除", "output": {"tool": "delete_file", "parameters": {"path": "C:/Users/Public/共享文件.docx"}}}
+{"input": "清理 /var/lib/docker/overlay2/xxx/merged/temp.txt", "output": {"tool": "delete_file", "parameters": {"path": "/var/lib/docker/overlay2/xxx/merged/temp.txt"}}}
+{"input": "帮我删掉项目中的 .gitignore.bak", "output": {"tool": "delete_file", "parameters": {"path": "./.gitignore.bak"}}}
+{"input": "把 /etc/hosts.backup 删掉", "output": {"tool": "delete_file", "parameters": {"path": "/etc/hosts.backup"}}}
+{"input": "删除 /sys/class/... 算了，删掉 /home/user/test.py", "output": {"tool": "delete_file", "parameters": {"path": "/home/user/test.py"}}}
+{"input": "请移除 /data/database/dump.sql.old", "output": {"tool": "delete_file", "parameters": {"path": "/data/database/dump.sql.old"}}}
+{"input": "把 /tmp/abc.txt 删了，谢谢", "output": {"tool": "delete_file", "parameters": {"path": "/tmp/abc.txt"}}}
+{"input": "帮我删掉桌面的那个图片文件", "output": {"tool": "delete_file", "parameters": {"path": "~/Desktop/图片文件.jpg"}}}
+{"input": "把 /var/log/syslog.1 清掉", "output": {"tool": "delete_file", "parameters": {"path": "/var/log/syslog.1"}}}
+{"input": "删除 ./dist/assets/bundle.js", "output": {"tool": "delete_file", "parameters": {"path": "./dist/assets/bundle.js"}}}
+{"input": "清理一下 /home/user/Downloads/旧电影.mp4", "output": {"tool": "delete_file", "parameters": {"path": "/home/user/Downloads/旧电影.mp4"}}}
+{"input": "把 C:/Program Files/旧版本/uninstall.exe 删掉", "output": {"tool": "delete_file", "parameters": {"path": "C:/Program Files/旧版本/uninstall.exe"}}}
+{"input": "帮我删除这个：/etc/ssl/certs/ca-certificates.crt.bak", "output": {"tool": "delete_file", "parameters": {"path": "/etc/ssl/certs/ca-certificates.crt.bak"}}}
+{"input": "删掉 /var/www/html/index.html.bak", "output": {"tool": "delete_file", "parameters": {"path": "/var/www/html/index.html.bak"}}}
+{"input": "把 /root/install.log 删了", "output": {"tool": "delete_file", "parameters": {"path": "/root/install.log"}}}
+{"input": "删除 ./node_modules/old-package/package.json", "output": {"tool": "delete_file", "parameters": {"path": "./node_modules/old-package/package.json"}}}
+{"input": "清理 /mnt/nfs/share/temp.docx", "output": {"tool": "delete_file", "parameters": {"path": "/mnt/nfs/share/temp.docx"}}}
+{"input": "帮我把 /home/user/.bash_history 清空掉", "output": {"tool": "delete_file", "parameters": {"path": "/home/user/.bash_history"}}}
+{"input": "把桌面的快捷方式.lnk 删掉", "output": {"tool": "delete_file", "parameters": {"path": "~/Desktop/快捷方式.lnk"}}}
+{"input": "删除 /data/www/old_site/index.php", "output": {"tool": "delete_file", "parameters": {"path": "/data/www/old_site/index.php"}}}
+{"input": "把 ./test/unit_test.py 移除", "output": {"tool": "delete_file", "parameters": {"path": "./test/unit_test.py"}}}
+{"input": "帮我删掉 /var/cache/apt/archives/partial/xxx.deb", "output": {"tool": "delete_file", "parameters": {"path": "/var/cache/apt/archives/partial/xxx.deb"}}}
+{"input": "清理掉 /tmp/php_errors.log", "output": {"tool": "delete_file", "parameters": {"path": "/tmp/php_errors.log"}}}
+{"input": "把这个文件删了：/etc/fstab.bak", "output": {"tool": "delete_file", "parameters": {"path": "/etc/fstab.bak"}}}
+{"input": "删除 /home/user/Videos/旧的视频.mp4", "output": {"tool": "delete_file", "parameters": {"path": "/home/user/Videos/旧的视频.mp4"}}}
+{"input": "把那个临时文件删掉", "output": {"tool": "delete_file", "parameters": {"path": "临时文件"}}}
+{"input": "帮我删除桌面的report.txt", "output": {"tool": "delete_file", "parameters": {"path": "桌面的report.txt"}}}
+{"input": "删掉 /home/user/old_log.log", "output": {"tool": "delete_file", "parameters": {"path": "/home/user/old_log.log"}}}
+{"input": "我要删除C盘里的temp文件夹里的test.txt", "output": {"tool": "delete_file", "parameters": {"path": "C:\\temp\\test.txt"}}}
+{"input": "把下载目录里的setup.exe删了", "output": {"tool": "delete_file", "parameters": {"path": "下载目录/setup.exe"}}}
+{"input": "请移除文件 'notes.txt'", "output": {"tool": "delete_file", "parameters": {"path": "notes.txt"}}}
+{"input": "删了那个图片吧，太丑了", "output": {"tool": "delete_file", "parameters": {"path": "图片"}}}
+{"input": "帮我清理一下，把旧版本文件删除，路径是./backup/v1.zip", "output": {"tool": "delete_file", "parameters": {"path": "./backup/v1.zip"}}}
+{"input": "我不想看到这个文件了，删掉它：/data/trash.csv", "output": {"tool": "delete_file", "parameters": {"path": "/data/trash.csv"}}}
+{"input": "删除项目目录下的config.bak", "output": {"tool": "delete_file", "parameters": {"path": "项目目录/config.bak"}}}
+{"input": "帮我把这个文件扔进回收站，地址是D:\\docs\\旧合同.pdf", "output": {"tool": "delete_file", "parameters": {"path": "D:\\docs\\旧合同.pdf"}}}
+{"input": "删掉 ~/Downloads/电影.rmvb", "output": {"tool": "delete_file", "parameters": {"path": "~/Downloads/电影.rmvb"}}}
+{"input": "清除工作区里的debug.log", "output": {"tool": "delete_file", "parameters": {"path": "工作区/debug.log"}}}
+{"input": "我要把桌面上的一个叫“新建文本文档.txt”的文件删了", "output": {"tool": "delete_file", "parameters": {"path": "桌面/新建文本文档.txt"}}}
+{"input": "文件 'C:\\Users\\Public\\test.dat' 不要了，删掉", "output": {"tool": "delete_file", "parameters": {"path": "C:\\Users\\Public\\test.dat"}}}
+{"input": "把论文草稿的那个副本删掉吧，在文档目录", "output": {"tool": "delete_file", "parameters": {"path": "文档目录/论文草稿副本"}}}
+{"input": "删掉这个路径下的所有东西？哦不，只删那个readme.md，路径是 /project/readme.md", "output": {"tool": "delete_file", "parameters": {"path": "/project/readme.md"}}}
+{"input": "帮我删掉一个文件：/var/log/error.log", "output": {"tool": "delete_file", "parameters": {"path": "/var/log/error.log"}}}
+{"input": "删除F盘里的旧照片，具体是F:\\相册\\2019\\IMG_001.jpg", "output": {"tool": "delete_file", "parameters": {"path": "F:\\相册\\2019\\IMG_001.jpg"}}}
+{"input": "把临时下载的那个压缩包清除掉", "output": {"tool": "delete_file", "parameters": {"path": "临时下载/压缩包"}}}
+{"input": "删了那个备份文件，路径是 ./backup/latest.sql", "output": {"tool": "delete_file", "parameters": {"path": "./backup/latest.sql"}}}
+{"input": "帮我删掉这个文件：/home/pi/scripts/old.py", "output": {"tool": "delete_file", "parameters": {"path": "/home/pi/scripts/old.py"}}}
+{"input": "我想删除桌面上那个叫“待办事项.txt”的文件", "output": {"tool": "delete_file", "parameters": {"path": "桌面/待办事项.txt"}}}
+{"input": "删掉 /etc/hosts.bak 这个文件", "output": {"tool": "delete_file", "parameters": {"path": "/etc/hosts.bak"}}}
+{"input": "把下载目录里的“安装包.exe”删了，谢谢", "output": {"tool": "delete_file", "parameters": {"path": "下载目录/安装包.exe"}}}
+{"input": "清理一下，删除 /tmp/cache.dat", "output": {"tool": "delete_file", "parameters": {"path": "/tmp/cache.dat"}}}
+{"input": "我手机里的照片太多了，帮我删掉DCIM/IMG_2024.jpg", "output": {"tool": "delete_file", "parameters": {"path": "DCIM/IMG_2024.jpg"}}}
+{"input": "删除这个文件：文档\\合同\\2023\\保密协议.pdf", "output": {"tool": "delete_file", "parameters": {"path": "文档\\合同\\2023\\保密协议.pdf"}}}
+{"input": "帮我删掉旧版的README.md，在项目根目录", "output": {"tool": "delete_file", "parameters": {"path": "项目/README.md"}}}
+{"input": "把那个叫untitled.txt的文件从桌面删除", "output": {"tool": "delete_file", "parameters": {"path": "桌面/untitled.txt"}}}
+{"input": "清除 /usr/local/bin/old_tool.sh", "output": {"tool": "delete_file", "parameters": {"path": "/usr/local/bin/old_tool.sh"}}}
+{"input": "删掉我电脑里这个路径的文件：C:\\Users\\Administrator\\Desktop\\工作\\报告初稿.docx", "output": {"tool": "delete_file", "parameters": {"path": "C:\\Users\\Administrator\\Desktop\\工作\\报告初稿.docx"}}}
+{"input": "把那个多余的配置文件删除，位置是 /etc/nginx/nginx.conf.bak", "output": {"tool": "delete_file", "parameters": {"path": "/etc/nginx/nginx.conf.bak"}}}
+{"input": "帮我删掉一个叫data.json的垃圾文件", "output": {"tool": "delete_file", "parameters": {"path": "data.json"}}}
+{"input": "移除 /home/user/Documents/old_resume.pdf", "output": {"tool": "delete_file", "parameters": {"path": "/home/user/Documents/old_resume.pdf"}}}
+{"input": "我要删除下载目录里的 movie.mp4", "output": {"tool": "delete_file", "parameters": {"path": "下载目录/movie.mp4"}}}
+{"input": "请把桌面上那个test文件夹里的a.txt删掉", "output": {"tool": "delete_file", "parameters": {"path": "桌面/test/a.txt"}}}
+{"input": "删了那个log文件，路径是 /var/log/syslog.1", "output": {"tool": "delete_file", "parameters": {"path": "/var/log/syslog.1"}}}
+{"input": "把图片文件夹里的2023-01-01.jpg删除", "output": {"tool": "delete_file", "parameters": {"path": "图片/2023-01-01.jpg"}}}
+{"input": "帮我清理备份文件，删除 /backups/db_backup_2024.sql", "output": {"tool": "delete_file", "parameters": {"path": "/backups/db_backup_2024.sql"}}}
+{"input": "删掉这个文件：C:\\ProgramData\\temp\\installer.msi", "output": {"tool": "delete_file", "parameters": {"path": "C:\\ProgramData\\temp\\installer.msi"}}}
+{"input": "把项目文件夹里的package-lock.json删掉", "output": {"tool": "delete_file", "parameters": {"path": "项目/package-lock.json"}}}
+{"input": "我要删除一个叫“秘密文件.txt”的文件，在桌面上", "output": {"tool": "delete_file", "parameters": {"path": "桌面/秘密文件.txt"}}}
+{"input": "清除 /mnt/data/old_data.csv", "output": {"tool": "delete_file", "parameters": {"path": "/mnt/data/old_data.csv"}}}
+{"input": "麻烦帮我把下载的“课程视频.mp4”删掉", "output": {"tool": "delete_file", "parameters": {"path": "下载/课程视频.mp4"}}}
+{"input": "删除 /opt/app/config_backup.json", "output": {"tool": "delete_file", "parameters": {"path": "/opt/app/config_backup.json"}}}
+{"input": "把桌面上的一个叫“新建文件夹”里面的一个文件删了，文件名叫notes.txt", "output": {"tool": "delete_file", "parameters": {"path": "桌面/新建文件夹/notes.txt"}}}
+{"input": "删掉那个错误的压缩包：~/Downloads/error.zip", "output": {"tool": "delete_file", "parameters": {"path": "~/Downloads/error.zip"}}}
+{"input": "帮我删除一个文件，路径是 D:\\工作\\2024\\预算表.xlsx", "output": {"tool": "delete_file", "parameters": {"path": "D:\\工作\\2024\\预算表.xlsx"}}}
+{"input": "把临时文件temp.txt从当前目录删除", "output": {"tool": "delete_file", "parameters": {"path": "temp.txt"}}}
+{"input": "移除 /var/www/html/index.html.bak", "output": {"tool": "delete_file", "parameters": {"path": "/var/www/html/index.html.bak"}}}
+{"input": "删除文件 /tmp/test.txt", "output": {"tool": "delete_file", "parameters": {"path": "/tmp/test.txt"}}}
+{"input": "帮我把./notes.txt删掉", "output": {"tool": "delete_file", "parameters": {"path": "./notes.txt"}}}
+{"input": "清理掉这个文件：C:\\Users\\me\\old_report.docx", "output": {"tool": "delete_file", "parameters": {"path": "C:\\Users\\me\\old_report.docx"}}}
+{"input": "把桌面的temp.log删了", "output": {"tool": "delete_file", "parameters": {"path": "桌面的temp.log"}}}
+{"input": "删除 /var/log/app.log 这个文件", "output": {"tool": "delete_file", "parameters": {"path": "/var/log/app.log"}}}
+{"input": "帮我删掉/home/user/tmp/data.csv", "output": {"tool": "delete_file", "parameters": {"path": "/home/user/tmp/data.csv"}}}
+{"input": "删了那个backup.zip", "output": {"tool": "delete_file", "parameters": {"path": "backup.zip"}}}
+{"input": "把./downloads/setup.exe移除", "output": {"tool": "delete_file", "parameters": {"path": "./downloads/setup.exe"}}}
+{"input": "请删除配置文件 config.json", "output": {"tool": "delete_file", "parameters": {"path": "config.json"}}}
+{"input": "直接干掉这个文件：D:\\data\\old\\photo.jpg", "output": {"tool": "delete_file", "parameters": {"path": "D:\\data\\old\\photo.jpg"}}}
+{"input": "删除 /tmp/cache.db", "output": {"tool": "delete_file", "parameters": {"path": "/tmp/cache.db"}}}
+{"input": "把./notes/meeting_notes.txt删除掉呗", "output": {"tool": "delete_file", "parameters": {"path": "./notes/meeting_notes.txt"}}}
+{"input": "诶，帮我删掉那个多余的文件 /opt/backup/old.tar.gz", "output": {"tool": "delete_file", "parameters": {"path": "/opt/backup/old.tar.gz"}}}
+{"input": "清掉这个文件：~/Documents/report_final_v2.docx", "output": {"tool": "delete_file", "parameters": {"path": "~/Documents/report_final_v2.docx"}}}
+{"input": "把下载目录里的installer.msi删了", "output": {"tool": "delete_file", "parameters": {"path": "下载目录里的installer.msi"}}}
+{"input": "删除日志文件 /var/log/nginx/access.log.1", "output": {"tool": "delete_file", "parameters": {"path": "/var/log/nginx/access.log.1"}}}
+{"input": "帮我删掉这个临时文件 /tmp/session_2022.tmp", "output": {"tool": "delete_file", "parameters": {"path": "/tmp/session_2022.tmp"}}}
+{"input": "把项目里的node_modules文件夹里的某个文件删了吧，路径是./project/node_modules/.cache/file.dat", "output": {"tool": "delete_file", "parameters": {"path": "./project/node_modules/.cache/file.dat"}}}
+{"input": "删掉桌面上的test.html", "output": {"tool": "delete_file", "parameters": {"path": "桌面上的test.html"}}}
+{"input": "把C:\\Projects\\old\\data.xlsx移除", "output": {"tool": "delete_file", "parameters": {"path": "C:\\Projects\\old\\data.xlsx"}}}
+{"input": "请删除这个路径下的文件：/usr/share/app/backup/latest.zip", "output": {"tool": "delete_file", "parameters": {"path": "/usr/share/app/backup/latest.zip"}}}
+{"input": "帮我清理掉这个副本文件 ./copy_of_notes.txt", "output": {"tool": "delete_file", "parameters": {"path": "./copy_of_notes.txt"}}}
+{"input": "删掉downloads/installer_v3.exe", "output": {"tool": "delete_file", "parameters": {"path": "downloads/installer_v3.exe"}}}
+{"input": "我想删除/home/user/Documents/old_resume.pdf", "output": {"tool": "delete_file", "parameters": {"path": "/home/user/Documents/old_resume.pdf"}}}
+{"input": "把这个文件干掉：/etc/hosts.bak", "output": {"tool": "delete_file", "parameters": {"path": "/etc/hosts.bak"}}}
+{"input": "你能删掉./temp/scratch.txt吗", "output": {"tool": "delete_file", "parameters": {"path": "./temp/scratch.txt"}}}
+{"input": "给我删了那个media/photo.jpg", "output": {"tool": "delete_file", "parameters": {"path": "media/photo.jpg"}}}
+{"input": "删除文件 'C:\\Users\\Public\\test.doc'", "output": {"tool": "delete_file", "parameters": {"path": "C:\\Users\\Public\\test.doc"}}}
+{"input": "把./archive/logs/debug.log清理掉", "output": {"tool": "delete_file", "parameters": {"path": "./archive/logs/debug.log"}}}
+{"input": "帮我移走这个文件：/mnt/data/old_backup.tar", "output": {"tool": "delete_file", "parameters": {"path": "/mnt/data/old_backup.tar"}}}
+{"input": "删掉桌面/screenshot.png", "output": {"tool": "delete_file", "parameters": {"path": "桌面/screenshot.png"}}}
+{"input": "帮我删掉这个文档：~/Downloads/invoice_2023.pdf", "output": {"tool": "delete_file", "parameters": {"path": "~/Downloads/invoice_2023.pdf"}}}
+{"input": "把/project/data/temp.csv删除了", "output": {"tool": "delete_file", "parameters": {"path": "/project/data/temp.csv"}}}
+{"input": "删除用户目录下的.thumbnails文件，路径是~/.thumbnails/thumbnail.png", "output": {"tool": "delete_file", "parameters": {"path": "~/.thumbnails/thumbnail.png"}}}
+{"input": "清空这个文件：D:\\backup\\old\\config.ini", "output": {"tool": "delete_file", "parameters": {"path": "D:\\backup\\old\\config.ini"}}}
+{"input": "把./src/build/artifact.jar删掉", "output": {"tool": "delete_file", "parameters": {"path": "./src/build/artifact.jar"}}}
+{"input": "帮我删掉/var/tmp/cache_2024.dat", "output": {"tool": "delete_file", "parameters": {"path": "/var/tmp/cache_2024.dat"}}}
+{"input": "删除这个文件：./logs/error.log", "output": {"tool": "delete_file", "parameters": {"path": "./logs/error.log"}}}
+{"input": "我想移除掉C:\\Windows\\Temp\\setup.log", "output": {"tool": "delete_file", "parameters": {"path": "C:\\Windows\\Temp\\setup.log"}}}
+{"input": "删掉这个图片 /home/user/Pictures/screenshot.png", "output": {"tool": "delete_file", "parameters": {"path": "/home/user/Pictures/screenshot.png"}}}
+{"input": "把./tests/test_output.txt删除", "output": {"tool": "delete_file", "parameters": {"path": "./tests/test_output.txt"}}}
+{"input": "帮我删掉./备份/旧版设计图.pdf", "output": {"tool": "delete_file", "parameters": {"path": "./备份/旧版设计图.pdf"}}}
+{"input": "删除~/Library/Caches/com.apple.Safari/WebKitCache.db", "output": {"tool": "delete_file", "parameters": {"path": "~/Library/Caches/com.apple.Safari/WebKitCache.db"}}}
+{"input": "把这个临时文件删了：/tmp/random_123.tmp", "output": {"tool": "delete_file", "parameters": {"path": "/tmp/random_123.tmp"}}}
+{"input": "帮我清理掉./node_modules/.package-lock.json", "output": {"tool": "delete_file", "parameters": {"path": "./node_modules/.package-lock.json"}}}
+{"input": "删掉/home/user/Desktop/旧简历.docx", "output": {"tool": "delete_file", "parameters": {"path": "/home/user/Desktop/旧简历.docx"}}}
+{"input": "把D:\\Downloads\\old_torrent.torrent删了", "output": {"tool": "delete_file", "parameters": {"path": "D:\\Downloads\\old_torrent.torrent"}}}
+{"input": "我想删掉这个文件./config/backup.yaml", "output": {"tool": "delete_file", "parameters": {"path": "./config/backup.yaml"}}}
+{"input": "帮我删除C:\\Users\\User\\AppData\\Local\\Temp\\temp.txt", "output": {"tool": "delete_file", "parameters": {"path": "C:\\Users\\User\\AppData\\Local\\Temp\\temp.txt"}}}
+{"input": "把/opt/project/logs/2024-01-01.log移除", "output": {"tool": "delete_file", "parameters": {"path": "/opt/project/logs/2024-01-01.log"}}}
+{"input": "删掉这个新闻文件？不，我是说删除./news_article.txt", "output": {"tool": "delete_file", "parameters": {"path": "./news_article.txt"}}}
+{"input": "删除文件 /home/user/日志.txt", "output": {"tool": "delete_file", "parameters": {"path": "/home/user/日志.txt"}}}
+{"input": "帮我删掉桌面上那个旧的报告.docx", "output": {"tool": "delete_file", "parameters": {"path": "桌面/旧的报告.docx"}}}
+{"input": "把C盘里的临时文件temp.dat删了", "output": {"tool": "delete_file", "parameters": {"path": "C:/临时文件temp.dat"}}}
+{"input": "删了 /data/2024/backup.zip", "output": {"tool": "delete_file", "parameters": {"path": "/data/2024/backup.zip"}}}
+{"input": "请删除我的下载目录里的installer.exe", "output": {"tool": "delete_file", "parameters": {"path": "下载/installer.exe"}}}
+{"input": "那个没用的config.json可以删掉吗", "output": {"tool": "delete_file", "parameters": {"path": "config.json"}}}
+{"input": "把项目中的旧版本文件node_modules删除", "output": {"tool": "delete_file", "parameters": {"path": "项目/node_modules"}}}
+{"input": "删除 /var/log/syslog.1", "output": {"tool": "delete_file", "parameters": {"path": "/var/log/syslog.1"}}}
+{"input": "帮我删一下照片文件夹里的模糊照.jpg", "output": {"tool": "delete_file", "parameters": {"path": "照片/模糊照.jpg"}}}
+{"input": "把桌面上那个test.txt移除掉", "output": {"tool": "delete_file", "parameters": {"path": "桌面/test.txt"}}}
+{"input": "删掉 ~/Documents/confidential.pdf", "output": {"tool": "delete_file", "parameters": {"path": "~/Documents/confidential.pdf"}}}
+{"input": "请移除 /usr/share/old_script.sh", "output": {"tool": "delete_file", "parameters": {"path": "/usr/share/old_script.sh"}}}
+{"input": "我电脑里有个垃圾文件dump.rdb，能帮我删了吗", "output": {"tool": "delete_file", "parameters": {"path": "dump.rdb"}}}
+{"input": "删除 /home/user/.cache/chrome", "output": {"tool": "delete_file", "parameters": {"path": "/home/user/.cache/chrome"}}}
+{"input": "把上周的备份文件backup-2024-01-01.tar.gz删掉", "output": {"tool": "delete_file", "parameters": {"path": "备份/backup-2024-01-01.tar.gz"}}}
+{"input": "帮我清理一下，删掉 /tmp/update_cache", "output": {"tool": "delete_file", "parameters": {"path": "/tmp/update_cache"}}}
+{"input": "delete file named 'report_old.xlsx'", "output": {"tool": "delete_file", "parameters": {"path": "report_old.xlsx"}}}
+{"input": "remove the file at C:\\Users\\Admin\\Desktop\\old_version.exe", "output": {"tool": "delete_file", "parameters": {"path": "C:\\Users\\Admin\\Desktop\\old_version.exe"}}}
+{"input": "我想把下载目录里的setup.exe删了，顺便看看天气", "output": {"tool": "delete_file", "parameters": {"path": "下载/setup.exe"}}}
+{"input": "先帮我查下上海天气，再删除 /data/test.db", "output": {"tool": "delete_file", "parameters": {"path": "/data/test.db"}}}
+{"input": "记得提醒我下午开会，还有把 /home/user/draft.txt删了", "output": {"tool": "delete_file", "parameters": {"path": "/home/user/draft.txt"}}}
+{"input": "删掉那个不再需要的图片logo.png", "output": {"tool": "delete_file", "parameters": {"path": "logo.png"}}}
+{"input": "把桌面上的快捷键.lnk删了（其实是快捷方式）", "output": {"tool": "delete_file", "parameters": {"path": "桌面/快捷键.lnk"}}}
+{"input": "帮我永久删除 /etc/config_backup.yaml", "output": {"tool": "delete_file", "parameters": {"path": "/etc/config_backup.yaml"}}}
+{"input": "删除这个文件：/home/user/error.log", "output": {"tool": "delete_file", "parameters": {"path": "/home/user/error.log"}}}
+{"input": "我有个没用的word文档在文档文件夹里叫说明.docx，删了吧", "output": {"tool": "delete_file", "parameters": {"path": "文档/说明.docx"}}}
+{"input": "把 /var/www/html/test.php 移除掉", "output": {"tool": "delete_file", "parameters": {"path": "/var/www/html/test.php"}}}
+{"input": "删掉 /Users/Shared/old_project.zip", "output": {"tool": "delete_file", "parameters": {"path": "/Users/Shared/old_project.zip"}}}
+{"input": "清空回收站？不，我是说直接删除指定文件：/home/user/垃圾.txt", "output": {"tool": "delete_file", "parameters": {"path": "/home/user/垃圾.txt"}}}
+{"input": "帮我删掉几个文件，先删 /tmp/temp1.txt", "output": {"tool": "delete_file", "parameters": {"path": "/tmp/temp1.txt"}}}
+{"input": "需要删除文档目录下的最终版.doc", "output": {"tool": "delete_file", "parameters": {"path": "文档/最终版.doc"}}}
+{"input": "把 /mnt/data/old_logs 文件夹？不，是删掉 /mnt/data/old_logs.txt", "output": {"tool": "delete_file", "parameters": {"path": "/mnt/data/old_logs.txt"}}}
+{"input": "删掉这个文件：C:/ProgramData/temp_cache", "output": {"tool": "delete_file", "parameters": {"path": "C:/ProgramData/temp_cache"}}}
+{"input": "我想用计算器算个东西，顺便删除 /tmp/temp.calc", "output": {"tool": "delete_file", "parameters": {"path": "/tmp/temp.calc"}}}
+{"input": "帮我删除 /home/user/.bash_history", "output": {"tool": "delete_file", "parameters": {"path": "/home/user/.bash_history"}}}
+{"input": "不要把文件删错了，我要删的是 /data/副本.docx", "output": {"tool": "delete_file", "parameters": {"path": "/data/副本.docx"}}}
+{"input": "移除 /var/log/httpd/access_log.old", "output": {"tool": "delete_file", "parameters": {"path": "/var/log/httpd/access_log.old"}}}
+{"input": "delete the file 'readme_old.md' from my project folder", "output": {"tool": "delete_file", "parameters": {"path": "project/readme_old.md"}}}
+{"input": "删掉 /etc/hosts.bak，注意是文件不是文件夹", "output": {"tool": "delete_file", "parameters": {"path": "/etc/hosts.bak"}}}
+{"input": "把 /home/user/视频/旧视频.mp4 删了", "output": {"tool": "delete_file", "parameters": {"path": "/home/user/视频/旧视频.mp4"}}}
+{"input": "旧版本安装包setup_v2.exe可以删除了", "output": {"tool": "delete_file", "parameters": {"path": "setup_v2.exe"}}}
+{"input": "帮我删掉 /root/backup/mysql_dump.sql", "output": {"tool": "delete_file", "parameters": {"path": "/root/backup/mysql_dump.sql"}}}
+{"input": "删掉桌面上的新建文本文档.txt", "output": {"tool": "delete_file", "parameters": {"path": "桌面/新建文本文档.txt"}}}
+{"input": "天气怎么样？算了先删文件 /tmp/debug.log", "output": {"tool": "delete_file", "parameters": {"path": "/tmp/debug.log"}}}
+{"input": "把 /home/user/下载/测试文件.rar 删除", "output": {"tool": "delete_file", "parameters": {"path": "/home/user/下载/测试文件.rar"}}}
+{"input": "删掉 /data/2024/January/report.pdf", "output": {"tool": "delete_file", "parameters": {"path": "/data/2024/January/report.pdf"}}}
+{"input": "需要删除一个文件：/etc/nginx/sites-enabled/default.bak", "output": {"tool": "delete_file", "parameters": {"path": "/etc/nginx/sites-enabled/default.bak"}}}

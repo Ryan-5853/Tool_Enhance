@@ -1,0 +1,200 @@
+{"input": "请改写一下这句话：今天天气很好", "output": {"tool": "paraphrase", "parameters": {"text": "今天天气很好"}}}
+{"input": "帮我把这段文字润色一下：我很高兴见到你", "output": {"tool": "paraphrase", "parameters": {"text": "我很高兴见到你"}}}
+{"input": "改写下以下内容：快速处理订单流程", "output": {"tool": "paraphrase", "parameters": {"text": "快速处理订单流程"}}}
+{"input": "帮我润色这个句子：他去了商店然后买了牛奶", "output": {"tool": "paraphrase", "parameters": {"text": "他去了商店然后买了牛奶"}}}
+{"input": "请用正式风格改写这句话：请马上过来", "output": {"tool": "paraphrase", "parameters": {"text": "请马上过来", "style": "正式"}}}
+{"input": "用幽默的语气重新表述一下：我迟到了", "output": {"tool": "paraphrase", "parameters": {"text": "我迟到了", "style": "幽默"}}}
+{"input": "帮我改写一下，要更礼貌些：你错了", "output": {"tool": "paraphrase", "parameters": {"text": "你错了", "style": "礼貌"}}}
+{"input": "润色这个段落：人工智能正在改变世界，我们应该拥抱它。", "output": {"tool": "paraphrase", "parameters": {"text": "人工智能正在改变世界，我们应该拥抱它。"}}}
+{"input": "把这段话改得更简洁：由于天气原因，航班将延迟起飞，请各位乘客耐心等待。", "output": {"tool": "paraphrase", "parameters": {"text": "由于天气原因，航班将延迟起飞，请各位乘客耐心等待。"}}}
+{"input": "帮我改一下这个句子，让它更专业：这个产品很好用。", "output": {"tool": "paraphrase", "parameters": {"text": "这个产品很好用", "style": "专业"}}}
+{"input": "诶，帮我把这句话润色一下呗：你吃饭了吗？", "output": {"tool": "paraphrase", "parameters": {"text": "你吃饭了吗？"}}}
+{"input": "哥们，帮我改改写看看：这电影真好看", "output": {"tool": "paraphrase", "parameters": {"text": "这电影真好看"}}}
+{"input": "亲，帮我润色下这段话：谢谢你的帮助", "output": {"tool": "paraphrase", "parameters": {"text": "谢谢你的帮助"}}}
+{"input": "帮我改改啦，这段话写得不好：我今天心情不错", "output": {"tool": "paraphrase", "parameters": {"text": "我今天心情不错"}}}
+{"input": "能不能帮我重新组织一下这句话：我要去超市买苹果和香蕉", "output": {"tool": "paraphrase", "parameters": {"text": "我要去超市买苹果和香蕉"}}}
+{"input": "那个，帮我改写一下这个：明天下午三点开会", "output": {"tool": "paraphrase", "parameters": {"text": "明天下午三点开会"}}}
+{"input": "拜托帮我润色一下这个通知：请注意，大楼将在晚上十点关闭。", "output": {"tool": "paraphrase", "parameters": {"text": "请注意，大楼将在晚上十点关闭。"}}}
+{"input": "帮我改写一下这段话，谢谢啦：我认为这个方案可行。", "output": {"tool": "paraphrase", "parameters": {"text": "我认为这个方案可行。"}}}
+{"input": "能帮我润色一下吗？这句话：他跑得很快。", "output": {"tool": "paraphrase", "parameters": {"text": "他跑得很快。"}}}
+{"input": "帮我优化一下这个表达：我想去旅行", "output": {"tool": "paraphrase", "parameters": {"text": "我想去旅行"}}}
+{"input": "我下周要出差，帮我润色一下这段出差申请：尊敬的领导，我申请下周三出差。", "output": {"tool": "paraphrase", "parameters": {"text": "尊敬的领导，我申请下周三出差。"}}}
+{"input": "我写了一封邮件，帮我润色正文：你好，附件是报告。", "output": {"tool": "paraphrase", "parameters": {"text": "你好，附件是报告。"}}}
+{"input": "刚才那段话我不满意，帮我改一下：今天阳光明媚，适合出去玩。", "output": {"tool": "paraphrase", "parameters": {"text": "今天阳光明媚，适合出去玩。"}}}
+{"input": "我准备发朋友圈，帮我润色这句话：今天去爬山了，很开心。", "output": {"tool": "paraphrase", "parameters": {"text": "今天去爬山了，很开心。"}}}
+{"input": "请重新组织语言：人生就像一场旅行。", "output": {"tool": "paraphrase", "parameters": {"text": "人生就像一场旅行。"}}}
+{"input": "把这段话换种说法：知识就是力量。", "output": {"tool": "paraphrase", "parameters": {"text": "知识就是力量。"}}}
+{"input": "给这个句子换个表达方式：他是一位好老师。", "output": {"tool": "paraphrase", "parameters": {"text": "他是一位好老师。"}}}
+{"input": "优化一下这段文字：成功需要努力。", "output": {"tool": "paraphrase", "parameters": {"text": "成功需要努力。"}}}
+{"input": "帮我润色一下这句文案：买一送一，快来抢购！", "output": {"tool": "paraphrase", "parameters": {"text": "买一送一，快来抢购！"}}}
+{"input": "请改写这段自我介绍：我叫小明，喜欢编程。", "output": {"tool": "paraphrase", "parameters": {"text": "我叫小明，喜欢编程。"}}}
+{"input": "帮我美化一下这个句子：这个产品价格实惠。", "output": {"tool": "paraphrase", "parameters": {"text": "这个产品价格实惠。"}}}
+{"input": "重写这句话：他迟到了，因为堵车。", "output": {"tool": "paraphrase", "parameters": {"text": "他迟到了，因为堵车。"}}}
+{"input": "把这段话改得更有吸引力：我们的服务很好。", "output": {"tool": "paraphrase", "parameters": {"text": "我们的服务很好。"}}}
+{"input": "帮我换个说法表达：我很抱歉。", "output": {"tool": "paraphrase", "parameters": {"text": "我很抱歉。"}}}
+{"input": "帮我优化一下这句话的表达：他做事非常认真。", "output": {"tool": "paraphrase", "parameters": {"text": "他做事非常认真。"}}}
+{"input": "请帮我重写这段文字，让它更流畅：因为下雨，所以比赛取消了。", "output": {"tool": "paraphrase", "parameters": {"text": "因为下雨，所以比赛取消了。"}}}
+{"input": "帮我改进一下这个句子：这个问题很难解决。", "output": {"tool": "paraphrase", "parameters": {"text": "这个问题很难解决。"}}}
+{"input": "请润色一下这个短语：纯天然无添加。", "output": {"tool": "paraphrase", "parameters": {"text": "纯天然无添加。"}}}
+{"input": "帮我调整一下语序：昨天我在公园散步。", "output": {"tool": "paraphrase", "parameters": {"text": "昨天我在公园散步。"}}}
+{"input": "把这句话改得更加简洁明了：由于技术原因，系统将暂停服务。", "output": {"tool": "paraphrase", "parameters": {"text": "由于技术原因，系统将暂停服务。"}}}
+{"input": "帮我美化一下这段话，用于社交平台：今天吃了火锅，超爽！", "output": {"tool": "paraphrase", "parameters": {"text": "今天吃了火锅，超爽！"}}}
+{"input": "请重新表述：我一整天都在工作。", "output": {"tool": "paraphrase", "parameters": {"text": "我一整天都在工作。"}}}
+{"input": "帮我把这段文字改得更有文采：月亮很圆。", "output": {"tool": "paraphrase", "parameters": {"text": "月亮很圆。"}}}
+{"input": "改写一下这个通知，要更亲切：请按时完成作业。", "output": {"tool": "paraphrase", "parameters": {"text": "请按时完成作业。"}}}
+{"input": "帮我把这段话改得正式一点：嘿，你啥时候来？", "output": {"tool": "paraphrase", "parameters": {"text": "嘿，你啥时候来？", "style": "正式"}}}
+{"input": "润色一下这句：这个方案挺好的，就是有点贵。", "output": {"tool": "paraphrase", "parameters": {"text": "这个方案挺好的，就是有点贵。"}}}
+{"input": "改写这句话，让它更幽默：我昨天迟到了。", "output": {"tool": "paraphrase", "parameters": {"text": "我昨天迟到了。", "style": "幽默"}}}
+{"input": "能换个说法表达吗？'项目进展顺利'", "output": {"tool": "paraphrase", "parameters": {"text": "项目进展顺利"}}}
+{"input": "把这句话改得简洁点：由于天气原因，原定于今天下午三点举行的户外活动被迫取消。", "output": {"tool": "paraphrase", "parameters": {"text": "由于天气原因，原定于今天下午三点举行的户外活动被迫取消。", "style": "简洁"}}}
+{"input": "帮我润色一下这个句子，让它更有说服力：我们的产品很好。", "output": {"tool": "paraphrase", "parameters": {"text": "我们的产品很好。", "style": "说服力"}}}
+{"input": "这段话能改成儿童友好的语言吗？'该设备采用先进算法进行数据处理。'", "output": {"tool": "paraphrase", "parameters": {"text": "该设备采用先进算法进行数据处理。", "style": "儿童友好"}}}
+{"input": "改写成学术风格：这个实验很简单。", "output": {"tool": "paraphrase", "parameters": {"text": "这个实验很简单。", "style": "学术"}}}
+{"input": "把这句话的语气变得礼貌一点：你给我把文件发过来。", "output": {"tool": "paraphrase", "parameters": {"text": "你给我把文件发过来。", "style": "礼貌"}}}
+{"input": "重新表述一下：我不喜欢这个颜色。", "output": {"tool": "paraphrase", "parameters": {"text": "我不喜欢这个颜色。"}}}
+{"input": "能帮我把这句话改成被动态吗？'公司推出了新产品。'", "output": {"tool": "paraphrase", "parameters": {"text": "公司推出了新产品。", "style": "被动态"}}}
+{"input": "润色一下这段广告文案，让它更吸引人：买一送一，快来抢购！", "output": {"tool": "paraphrase", "parameters": {"text": "买一送一，快来抢购！", "style": "吸引人"}}}
+{"input": "改写这句话，去掉重复部分：他非常非常高兴。", "output": {"tool": "paraphrase", "parameters": {"text": "他非常非常高兴。", "style": "简洁"}}}
+{"input": "用更专业的说法表达：咱们这个事搞定了。", "output": {"tool": "paraphrase", "parameters": {"text": "咱们这个事搞定了。", "style": "专业"}}}
+{"input": "帮我换个说法：我想跟你聊聊。", "output": {"tool": "paraphrase", "parameters": {"text": "我想跟你聊聊。"}}}
+{"input": "把这句话改得文艺一点：今天的夕阳很美。", "output": {"tool": "paraphrase", "parameters": {"text": "今天的夕阳很美。", "style": "文艺"}}}
+{"input": "把它改成疑问句：你明天会来。", "output": {"tool": "paraphrase", "parameters": {"text": "你明天会来。", "style": "疑问句"}}}
+{"input": "润色一下这个道歉信：对不起，我错了。", "output": {"tool": "paraphrase", "parameters": {"text": "对不起，我错了。"}}}
+{"input": "用更通俗易懂的方式重写：该算法的时间复杂度为O(n log n)。", "output": {"tool": "paraphrase", "parameters": {"text": "该算法的时间复杂度为O(n log n)。", "style": "通俗"}}}
+{"input": "帮我把这句话改成比较委婉的拒绝：我不想去。", "output": {"tool": "paraphrase", "parameters": {"text": "我不想去。", "style": "委婉"}}}
+{"input": "改写一下，让它更像宣传语：这个教育软件很实用。", "output": {"tool": "paraphrase", "parameters": {"text": "这个教育软件很实用。", "style": "宣传语"}}}
+{"input": "帮我润色这段话，让语气更坚定：我觉得我们可以试试。", "output": {"tool": "paraphrase", "parameters": {"text": "我觉得我们可以试试。", "style": "坚定"}}}
+{"input": "把这句话改成第二人称：我建议你早点休息。", "output": {"tool": "paraphrase", "parameters": {"text": "我建议你早点休息。", "style": "第二人称"}}}
+{"input": "重新表达，让它更像一句话：尽管困难重重，但我们最终成功了。", "output": {"tool": "paraphrase", "parameters": {"text": "尽管困难重重，但我们最终成功了。"}}}
+{"input": "改成轻松活泼的口吻：请注意安全。", "output": {"tool": "paraphrase", "parameters": {"text": "请注意安全。", "style": "轻松活泼"}}}
+{"input": "帮我把这段话改写成Rap歌词风格：我要努力学习，天天向上。", "output": {"tool": "paraphrase", "parameters": {"text": "我要努力学习，天天向上。", "style": "Rap"}}}
+{"input": "润色一下这条短信：明天老地方见。", "output": {"tool": "paraphrase", "parameters": {"text": "明天老地方见。"}}}
+{"input": "把这句话变成正式通知格式：下午两点开会。", "output": {"tool": "paraphrase", "parameters": {"text": "下午两点开会。", "style": "正式通知"}}}
+{"input": "帮我改写，强调一下重要性：这个项目必须完成。", "output": {"tool": "paraphrase", "parameters": {"text": "这个项目必须完成。", "style": "强调"}}}
+{"input": "重新表述，避免使用'很'字：这个菜很好吃。", "output": {"tool": "paraphrase", "parameters": {"text": "这个菜很好吃。", "style": "避免'很'"}}}
+{"input": "润色一下，让它更有诗意：春天来了，花开满地。", "output": {"tool": "paraphrase", "parameters": {"text": "春天来了，花开满地。", "style": "诗意"}}}
+{"input": "帮我把这句话改成幽默一点：我今天又胖了一斤。", "output": {"tool": "paraphrase", "parameters": {"text": "我今天又胖了一斤。", "style": "幽默"}}}
+{"input": "用更积极的角度改写：这次考试我没考好。", "output": {"tool": "paraphrase", "parameters": {"text": "这次考试我没考好。", "style": "积极"}}}
+{"input": "改成对比句式：夏天热，冬天冷。", "output": {"tool": "paraphrase", "parameters": {"text": "夏天热，冬天冷。", "style": "对比"}}}
+{"input": "帮我润色一下这个自我介绍：我叫张三，来自北京，今年25岁。", "output": {"tool": "paraphrase", "parameters": {"text": "我叫张三，来自北京，今年25岁。"}}}
+{"input": "把这句话改成反问句：你应该知道答案。", "output": {"tool": "paraphrase", "parameters": {"text": "你应该知道答案。", "style": "反问句"}}}
+{"input": "用一个比喻来改写：他很聪明。", "output": {"tool": "paraphrase", "parameters": {"text": "他很聪明。", "style": "比喻"}}}
+{"input": "改成口语化的说法：此次会议将于明日举行。", "output": {"tool": "paraphrase", "parameters": {"text": "此次会议将于明日举行。", "style": "口语化"}}}
+{"input": "润色这段招聘文案，让它更有吸引力：我们正在招聘工程师。", "output": {"tool": "paraphrase", "parameters": {"text": "我们正在招聘工程师。", "style": "吸引力"}}}
+{"input": "帮我把这句话改成排比句式：我爱学习，我爱运动，我爱生活。", "output": {"tool": "paraphrase", "parameters": {"text": "我爱学习，我爱运动，我爱生活。", "style": "排比"}}}
+{"input": "改写，让它更像一个故事开头：那天天气很好。", "output": {"tool": "paraphrase", "parameters": {"text": "那天天气很好。", "style": "故事开头"}}}
+{"input": "用更精确的数字表达：这个产品销量很好。", "output": {"tool": "paraphrase", "parameters": {"text": "这个产品销量很好。", "style": "精确"}}}
+{"input": "改成更谦逊的说法：我是这个领域的专家。", "output": {"tool": "paraphrase", "parameters": {"text": "我是这个领域的专家。", "style": "谦逊"}}}
+{"input": "润色一下这个生日祝福：祝你生日快乐。", "output": {"tool": "paraphrase", "parameters": {"text": "祝你生日快乐。"}}}
+{"input": "帮我改写，加入一些细节：他走过街道。", "output": {"tool": "paraphrase", "parameters": {"text": "他走过街道。", "style": "加细节"}}}
+{"input": "把这句话改得更有节奏感：我们走，我们跑，我们跳。", "output": {"tool": "paraphrase", "parameters": {"text": "我们走，我们跑，我们跳。", "style": "节奏感"}}}
+{"input": "改成更加客观中立的表述：我认为这个方案不好。", "output": {"tool": "paraphrase", "parameters": {"text": "我认为这个方案不好。", "style": "客观"}}}
+{"input": "帮我用不同的词汇重写：他非常愤怒。", "output": {"tool": "paraphrase", "parameters": {"text": "他非常愤怒。", "style": "换词"}}}
+{"input": "润色一下，让这句话更朗朗上口：好好学习天天向上。", "output": {"tool": "paraphrase", "parameters": {"text": "好好学习天天向上。", "style": "朗朗上口"}}}
+{"input": "改成一种更优雅的表达：她穿了一件红裙子。", "output": {"tool": "paraphrase", "parameters": {"text": "她穿了一件红裙子。", "style": "优雅"}}}
+{"input": "帮我把这句话改成古风风格：你还好吗？", "output": {"tool": "paraphrase", "parameters": {"text": "你还好吗？", "style": "古风"}}}
+{"input": "帮我把这句话改得正式一点：\"老板，那个报告我还没做完\"", "output": {"tool": "paraphrase", "parameters": {"text": "老板，那个报告我还没做完", "style": "formal"}}}
+{"input": "润色一下这段文字：今天天气真好，我们出去玩吧", "output": {"tool": "paraphrase", "parameters": {"text": "今天天气真好，我们出去玩吧"}}}
+{"input": "能不能换个说法？\"他非常生气\"", "output": {"tool": "paraphrase", "parameters": {"text": "他非常生气"}}}
+{"input": "请改写这段话，让它更口语化：\"鉴于上述情况，我方决定终止合作\"", "output": {"tool": "paraphrase", "parameters": {"text": "鉴于上述情况，我方决定终止合作", "style": "casual"}}}
+{"input": "帮我润色一下邮件内容：希望您能尽快回复", "output": {"tool": "paraphrase", "parameters": {"text": "希望您能尽快回复"}}}
+{"input": "把下面这句话改得简洁一些：\"由于天气原因，本次航班将延迟起飞，请各位旅客耐心等待\"", "output": {"tool": "paraphrase", "parameters": {"text": "由于天气原因，本次航班将延迟起飞，请各位旅客耐心等待", "style": "concise"}}}
+{"input": "我想让这段文字更专业：\"这个东西挺好用的，价格也不贵\"", "output": {"tool": "paraphrase", "parameters": {"text": "这个东西挺好用的，价格也不贵", "style": "professional"}}}
+{"input": "换种说法表达：\"我很抱歉给您带来了不便\"", "output": {"tool": "paraphrase", "parameters": {"text": "我很抱歉给您带来了不便"}}}
+{"input": "改写一下，让它更有礼貌：\"给我拿杯水\"", "output": {"tool": "paraphrase", "parameters": {"text": "给我拿杯水", "style": "formal"}}}
+{"input": "帮我润色这段文案：限时特惠，错过今天就没有了", "output": {"tool": "paraphrase", "parameters": {"text": "限时特惠，错过今天就没有了"}}}
+{"input": "这句话怎么改更好？\"我昨天去了公园，看到了很多花\"", "output": {"tool": "paraphrase", "parameters": {"text": "我昨天去了公园，看到了很多花"}}}
+{"input": "请把这段话改得啰嗦一点（开玩笑的，正常润色）：\"他走了\"", "output": {"tool": "paraphrase", "parameters": {"text": "他走了"}}}
+{"input": "润色一下这个句子，让它更生动：\"夕阳很美\"", "output": {"tool": "paraphrase", "parameters": {"text": "夕阳很美"}}}
+{"input": "帮我改写这段话，去掉重复的词语：\"我们需要认真考虑这个问题，这个问题很重要\"", "output": {"tool": "paraphrase", "parameters": {"text": "我们需要认真考虑这个问题，这个问题很重要"}}}
+{"input": "把这句话改成疑问句的语气：\"我不确定是不是这样\"", "output": {"tool": "paraphrase", "parameters": {"text": "我不确定是不是这样"}}}
+{"input": "帮忙润色一下通知：会议时间改为下午三点，请大家准时参加", "output": {"tool": "paraphrase", "parameters": {"text": "会议时间改为下午三点，请大家准时参加"}}}
+{"input": "这句话能不能换个更文艺的说法？\"我很想你\"", "output": {"tool": "paraphrase", "parameters": {"text": "我很想你", "style": "formal"}}}
+{"input": "请改写，让它更符合商务场合：\"咱们下周碰个头聊聊\"", "output": {"tool": "paraphrase", "parameters": {"text": "咱们下周碰个头聊聊", "style": "professional"}}}
+{"input": "润色这个句子：\"他跑得很快\"（不要改得太复杂）", "output": {"tool": "paraphrase", "parameters": {"text": "他跑得很快"}}}
+{"input": "帮我换种说法表达同一个意思：\"这个方案不可行\"", "output": {"tool": "paraphrase", "parameters": {"text": "这个方案不可行"}}}
+{"input": "改写一下这段文字，让它更连贯：\"早上起床，刷牙洗脸。然后吃了早餐。最后去上班。\"", "output": {"tool": "paraphrase", "parameters": {"text": "早上起床，刷牙洗脸。然后吃了早餐。最后去上班。"}}}
+{"input": "帮我把这个句子改得委婉一些：\"你错了\"", "output": {"tool": "paraphrase", "parameters": {"text": "你错了", "style": "formal"}}}
+{"input": "润色一段诗意的文字：\"夜空中最亮的星，请指引我\"", "output": {"tool": "paraphrase", "parameters": {"text": "夜空中最亮的星，请指引我"}}}
+{"input": "请把这段话改成第三人称：\"我认为这样做不对\"", "output": {"tool": "paraphrase", "parameters": {"text": "我认为这样做不对"}}}
+{"input": "帮忙改写一下，去掉那些口头禅：\"那个，怎么说呢，我觉得吧，其实还行\"", "output": {"tool": "paraphrase", "parameters": {"text": "那个，怎么说呢，我觉得吧，其实还行"}}}
+{"input": "这句话太啰嗦了，帮我精简：\"鉴于当前我们所面临的诸多不确定性因素，经过慎重考虑，我们决定暂时搁置该计划\"", "output": {"tool": "paraphrase", "parameters": {"text": "鉴于当前我们所面临的诸多不确定性因素，经过慎重考虑，我们决定暂时搁置该计划", "style": "concise"}}}
+{"input": "帮我润色一下这条朋友圈文案：\"今天吃火锅了，好开心\"", "output": {"tool": "paraphrase", "parameters": {"text": "今天吃火锅了，好开心"}}}
+{"input": "把这句话改成更正式的通知语气：\"大家记得交报告哈\"", "output": {"tool": "paraphrase", "parameters": {"text": "大家记得交报告哈", "style": "formal"}}}
+{"input": "用更幽默的方式表达：\"我迟到了，因为闹钟没响\"", "output": {"tool": "paraphrase", "parameters": {"text": "我迟到了，因为闹钟没响", "style": "casual"}}}
+{"input": "帮我改写这段文字，让它对儿童更友好：\"该设备操作复杂，请成年人操作\"", "output": {"tool": "paraphrase", "parameters": {"text": "该设备操作复杂，请成年人操作"}}}
+{"input": "换个角度说这句话：\"失败是成功之母\"", "output": {"tool": "paraphrase", "parameters": {"text": "失败是成功之母"}}}
+{"input": "润色一下这个招聘口号：\"加入我们，改变世界\"", "output": {"tool": "paraphrase", "parameters": {"text": "加入我们，改变世界"}}}
+{"input": "帮我改写，用更地道的英语式的表达（中文）：\"他非常聪明\"（变成\"他脑子很好使\"？但改写任务不指定语言，就正常润色）", "output": {"tool": "paraphrase", "parameters": {"text": "他非常聪明"}}}
+{"input": "把这段话改成积极肯定的语气：\"虽然你这次没考好，但不要气馁\"", "output": {"tool": "paraphrase", "parameters": {"text": "虽然你这次没考好，但不要气馁", "style": "formal"}}}
+{"input": "帮我换种句式：\"因为下雨，所以比赛取消了\"", "output": {"tool": "paraphrase", "parameters": {"text": "因为下雨，所以比赛取消了"}}}
+{"input": "润色一下这段话，让它更押韵：\"春风又绿江南岸，明月何时照我还\"（算了不改古诗）", "output": {"tool": "paraphrase", "parameters": {"text": "春风又绿江南岸，明月何时照我还"}}}
+{"input": "请把这句话改得像广告语：\"我们的产品质量很好\"", "output": {"tool": "paraphrase", "parameters": {"text": "我们的产品质量很好", "style": "professional"}}}
+{"input": "帮忙改写一下，把\"然后\"换成其他连接词：\"我先去了超市，然后去了银行\"", "output": {"tool": "paraphrase", "parameters": {"text": "我先去了超市，然后去了银行"}}}
+{"input": "把我写的这段文字润色一下，感觉读起来不顺：\"这本书我看了一部分，觉得还不错，但是后面有点无聊\"", "output": {"tool": "paraphrase", "parameters": {"text": "这本书我看了一部分，觉得还不错，但是后面有点无聊"}}}
+{"input": "用更简洁的方式说：\"我们不得不推迟会议，因为主讲人生病了\"", "output": {"tool": "paraphrase", "parameters": {"text": "我们不得不推迟会议，因为主讲人生病了", "style": "concise"}}}
+{"input": "请改写这句话，让它听起来更自信：\"我可能能完成这个任务\"", "output": {"tool": "paraphrase", "parameters": {"text": "我可能能完成这个任务"}}}
+{"input": "帮我润色一下道歉信的内容：\"对不起，我迟到了\"", "output": {"tool": "paraphrase", "parameters": {"text": "对不起，我迟到了", "style": "formal"}}}
+{"input": "把这句话改成问句：\"我不知道他会不会来\"", "output": {"tool": "paraphrase", "parameters": {"text": "我不知道他会不会来"}}}
+{"input": "改写一下，不要在开头重复使用\"我\"：\"我觉得这个方案好，我觉得那个方案也行\"", "output": {"tool": "paraphrase", "parameters": {"text": "我觉得这个方案好，我觉得那个方案也行"}}}
+{"input": "帮我润色一下，让这段话更有感染力：\"我们团队一起努力就能成功\"", "output": {"tool": "paraphrase", "parameters": {"text": "我们团队一起努力就能成功"}}}
+{"input": "请把这句话改成更客观的陈述：\"我认为这个产品很糟糕\"", "output": {"tool": "paraphrase", "parameters": {"text": "我认为这个产品很糟糕", "style": "formal"}}}
+{"input": "换个更礼貌的说法：\"你听明白了吗\"", "output": {"tool": "paraphrase", "parameters": {"text": "你听明白了吗", "style": "formal"}}}
+{"input": "润色一下这段代码注释：\"这里处理用户输入\"（虽然有点像代码但也是文本）", "output": {"tool": "paraphrase", "parameters": {"text": "这里处理用户输入"}}}
+{"input": "帮我改写这段话，去掉所有例子：\"比如苹果、香蕉、橘子等水果都富含维生素\"", "output": {"tool": "paraphrase", "parameters": {"text": "比如苹果、香蕉、橘子等水果都富含维生素"}}}
+{"input": "把这句话改成被动语态：\"我们完成了任务\"", "output": {"tool": "paraphrase", "parameters": {"text": "我们完成了任务"}}}
+{"input": "请润色一下，让这句话更符合网络流行语风格：\"这个东西超级好用\"", "output": {"tool": "paraphrase", "parameters": {"text": "这个东西超级好用", "style": "casual"}}}
+{"input": "帮我把这段话改得更正式一点", "output": {"tool": "paraphrase", "parameters": {"text": "帮我把这段话改得更正式一点", "style": "formal"}}}
+{"input": "润色一下这段文字", "output": {"tool": "paraphrase", "parameters": {"text": "润色一下这段文字"}}}
+{"input": "能给我换个说法吗", "output": {"tool": "paraphrase", "parameters": {"text": "能给我换个说法吗"}}}
+{"input": "这句话写得太啰嗦了，帮我精简一下", "output": {"tool": "paraphrase", "parameters": {"text": "这句话写得太啰嗦了，帮我精简一下", "style": "concise"}}}
+{"input": "把这个句子改得更优美一些", "output": {"tool": "paraphrase", "parameters": {"text": "把这个句子改得更优美一些", "style": "elegant"}}}
+{"input": "帮我改写一下这个段落，让它更适合演讲", "output": {"tool": "paraphrase", "parameters": {"text": "帮我改写一下这个段落，让它更适合演讲", "style": "speech"}}}
+{"input": "把这段文字翻译成中文啊不，是改写", "output": {"tool": "paraphrase", "parameters": {"text": "把这段文字翻译成中文啊不，是改写"}}}
+{"input": "帮我换个更幽默的说法", "output": {"tool": "paraphrase", "parameters": {"text": "帮我换个更幽默的说法", "style": "humorous"}}}
+{"input": "这段话能不能说得更委婉一些", "output": {"tool": "paraphrase", "parameters": {"text": "这段话能不能说得更委婉一些", "style": "polite"}}}
+{"input": "我需要把这几句话润色成广告文案风格", "output": {"tool": "paraphrase", "parameters": {"text": "我需要把这几句话润色成广告文案风格", "style": "advertisement"}}}
+{"input": "请用更学术的语言改写下面这段话", "output": {"tool": "paraphrase", "parameters": {"text": "请用更学术的语言改写下面这段话", "style": "academic"}}}
+{"input": "帮我改改这个句子，让它听起来更自然", "output": {"tool": "paraphrase", "parameters": {"text": "帮我改改这个句子，让它听起来更自然", "style": "natural"}}}
+{"input": "可以把这段文字改得更有感染力吗", "output": {"tool": "paraphrase", "parameters": {"text": "可以把这段文字改得更有感染力吗", "style": "persuasive"}}}
+{"input": "我想让这段话更简洁一些", "output": {"tool": "paraphrase", "parameters": {"text": "我想让这段话更简洁一些", "style": "concise"}}}
+{"input": "改写一下这段，要像小学生作文一样简单", "output": {"tool": "paraphrase", "parameters": {"text": "改写一下这段，要像小学生作文一样简单", "style": "simple"}}}
+{"input": "帮我润色这段邮件，使它显得更专业", "output": {"tool": "paraphrase", "parameters": {"text": "帮我润色这段邮件，使它显得更专业", "style": "professional"}}}
+{"input": "把这句话改得更有诗意一些", "output": {"tool": "paraphrase", "parameters": {"text": "把这句话改得更有诗意一些", "style": "poetic"}}}
+{"input": "帮我换个说法，避免重复", "output": {"tool": "paraphrase", "parameters": {"text": "帮我换个说法，避免重复"}}}
+{"input": "这段话有点生硬，帮我改得圆滑一点", "output": {"tool": "paraphrase", "parameters": {"text": "这段话有点生硬，帮我改得圆滑一点", "style": "smooth"}}}
+{"input": "我需要把这句话改写成更正式的风格，用于报告", "output": {"tool": "paraphrase", "parameters": {"text": "我需要把这句话改写成更正式的风格，用于报告", "style": "formal"}}}
+{"input": "帮我用另一种方式表达这个意思", "output": {"tool": "paraphrase", "parameters": {"text": "帮我用另一种方式表达这个意思"}}}
+{"input": "把这段文字改得更生动形象", "output": {"tool": "paraphrase", "parameters": {"text": "把这段文字改得更生动形象", "style": "vivid"}}}
+{"input": "润色一下这句话，但不要改变原意", "output": {"tool": "paraphrase", "parameters": {"text": "润色一下这句话，但不要改变原意"}}}
+{"input": "帮我改写成口语化的表达", "output": {"tool": "paraphrase", "parameters": {"text": "帮我改写成口语化的表达", "style": "colloquial"}}}
+{"input": "这段话太长，帮我缩写一下", "output": {"tool": "paraphrase", "parameters": {"text": "这段话太长，帮我缩写一下", "style": "concise"}}}
+{"input": "能不能帮我把这个句子改得更有逻辑性", "output": {"tool": "paraphrase", "parameters": {"text": "能不能帮我把这个句子改得更有逻辑性", "style": "logical"}}}
+{"input": "帮我把这段中文改得更地道", "output": {"tool": "paraphrase", "parameters": {"text": "帮我把这段中文改得更地道"}}}
+{"input": "改写下这个段落，变成新闻稿的风格", "output": {"tool": "paraphrase", "parameters": {"text": "改写下这个段落，变成新闻稿的风格", "style": "news"}}}
+{"input": "我想让这句话听起来更自信", "output": {"tool": "paraphrase", "parameters": {"text": "我想让这句话听起来更自信", "style": "confident"}}}
+{"input": "帮我润色一下，让它更适合发朋友圈", "output": {"tool": "paraphrase", "parameters": {"text": "帮我润色一下，让它更适合发朋友圈", "style": "social"}}}
+{"input": "把这句话改写成更礼貌的版本", "output": {"tool": "paraphrase", "parameters": {"text": "把这句话改写成更礼貌的版本", "style": "polite"}}}
+{"input": "我写了一段话，但感觉太啰嗦，帮我精简", "output": {"tool": "paraphrase", "parameters": {"text": "我写了一段话，但感觉太啰嗦，帮我精简", "style": "concise"}}}
+{"input": "请用更高级的词汇替换这段话中的表达", "output": {"tool": "paraphrase", "parameters": {"text": "请用更高级的词汇替换这段话中的表达", "style": "elevated"}}}
+{"input": "这句话有语法错误吗？另外帮我改写一下", "output": {"tool": "paraphrase", "parameters": {"text": "这句话有语法错误吗？另外帮我改写一下"}}}
+{"input": "帮我改写成儿童读物的语言", "output": {"tool": "paraphrase", "parameters": {"text": "帮我改写成儿童读物的语言", "style": "children"}}}
+{"input": "这段话的措辞太强硬了，帮我软化一下", "output": {"tool": "paraphrase", "parameters": {"text": "这段话的措辞太强硬了，帮我软化一下", "style": "soft"}}}
+{"input": "我想把这句话改得更有说服力", "output": {"tool": "paraphrase", "parameters": {"text": "我想把这句话改得更有说服力", "style": "persuasive"}}}
+{"input": "润色这段文字，让它更像法律文件的语言", "output": {"tool": "paraphrase", "parameters": {"text": "润色这段文字，让它更像法律文件的语言", "style": "legal"}}}
+{"input": "帮我改写一下，要带上一点讽刺的语气", "output": {"tool": "paraphrase", "parameters": {"text": "帮我改写一下，要带上一点讽刺的语气", "style": "sarcastic"}}}
+{"input": "把这个句子改成疑问句", "output": {"tool": "paraphrase", "parameters": {"text": "把这个句子改成疑问句", "style": "interrogative"}}}
+{"input": "帮我用同义词替换这段中的重复词语", "output": {"tool": "paraphrase", "parameters": {"text": "帮我用同义词替换这段中的重复词语"}}}
+{"input": "把这段话改写成适合在演讲中使用的版本", "output": {"tool": "paraphrase", "parameters": {"text": "把这段话改写成适合在演讲中使用的版本", "style": "speech"}}}
+{"input": "这段话太正式了，帮我改得随意一点", "output": {"tool": "paraphrase", "parameters": {"text": "这段话太正式了，帮我改得随意一点", "style": "casual"}}}
+{"input": "我需要一份改写，要突出幽默感", "output": {"tool": "paraphrase", "parameters": {"text": "我需要一份改写，要突出幽默感", "style": "humorous"}}}
+{"input": "帮我把这段文字改成繁体字……算了，还是润色吧", "output": {"tool": "paraphrase", "parameters": {"text": "帮我把这段文字改成繁体字……算了，还是润色吧"}}}
+{"input": "这句话怎么改更好？帮我想几个不同的表达", "output": {"tool": "paraphrase", "parameters": {"text": "这句话怎么改更好？帮我想几个不同的表达"}}}
+{"input": "帮我改写一下，要更符合现代人的阅读习惯", "output": {"tool": "paraphrase", "parameters": {"text": "帮我改写一下，要更符合现代人的阅读习惯", "style": "modern"}}}
+{"input": "把这段话改写成诗歌风格", "output": {"tool": "paraphrase", "parameters": {"text": "把这段话改写成诗歌风格", "style": "poetic"}}}
+{"input": "润色，用更温暖的语言", "output": {"tool": "paraphrase", "parameters": {"text": "润色，用更温暖的语言", "style": "warm"}}}
+{"input": "请帮我改写这段，让它像是一个故事的开头", "output": {"tool": "paraphrase", "parameters": {"text": "请帮我改写这段，让它像是一个故事的开头", "style": "narrative"}}}
+{"input": "帮我改写一下这段文字：今天天气很好。", "output": {"tool": "paraphrase", "parameters": {"text": "今天天气很好。"}}}
+{"input": "诶，帮我润色一下这个句子呗：你吃饭了吗？", "output": {"tool": "paraphrase", "parameters": {"text": "你吃饭了吗？"}}}
+{"input": "我准备发个朋友圈，但文案太普通了，你帮我把这句话改得文艺一点：今天去公园散步了。", "output": {"tool": "paraphrase", "parameters": {"text": "今天去公园散步了。", "style": "文艺"}}}
+{"input": "帮我把这句话paraphrase一下：明天开会记得带笔记本。", "output": {"tool": "paraphrase", "parameters": {"text": "明天开会记得带笔记本。"}}}

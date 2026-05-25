@@ -1,0 +1,200 @@
+{"input": "删除提醒", "output": {"tool": "delete_reminder", "parameters": {"reminder_id": ""}}}
+{"input": "帮我删掉提醒", "output": {"tool": "delete_reminder", "parameters": {"reminder_id": ""}}}
+{"input": "把提醒删了", "output": {"tool": "delete_reminder", "parameters": {"reminder_id": ""}}}
+{"input": "删除提醒12345", "output": {"tool": "delete_reminder", "parameters": {"reminder_id": "12345"}}}
+{"input": "帮我取消提醒abc", "output": {"tool": "delete_reminder", "parameters": {"reminder_id": "abc"}}}
+{"input": "把提醒id为xyz的删掉", "output": {"tool": "delete_reminder", "parameters": {"reminder_id": "xyz"}}}
+{"input": "提醒太多了，帮我删一个，id是001", "output": {"tool": "delete_reminder", "parameters": {"reminder_id": "001"}}}
+{"input": "取消提醒remind_99", "output": {"tool": "delete_reminder", "parameters": {"reminder_id": "remind_99"}}}
+{"input": "删除掉那个下午三点的提醒", "output": {"tool": "delete_reminder", "parameters": {"reminder_id": ""}}}
+{"input": "我有个提醒不需要了，删了吧", "output": {"tool": "delete_reminder", "parameters": {"reminder_id": ""}}}
+{"input": "删除提醒，id是abc123", "output": {"tool": "delete_reminder", "parameters": {"reminder_id": "abc123"}}}
+{"input": "帮我把提醒列表里的第3个删掉", "output": {"tool": "delete_reminder", "parameters": {"reminder_id": ""}}}
+{"input": "删除提醒reminder_20240520", "output": {"tool": "delete_reminder", "parameters": {"reminder_id": "reminder_20240520"}}}
+{"input": "取消提醒，id是7", "output": {"tool": "delete_reminder", "parameters": {"reminder_id": "7"}}}
+{"input": "删掉那个叫'开会'的提醒", "output": {"tool": "delete_reminder", "parameters": {"reminder_id": ""}}}
+{"input": "把提醒888888删掉", "output": {"tool": "delete_reminder", "parameters": {"reminder_id": "888888"}}}
+{"input": "帮我清除提醒yyyy", "output": {"tool": "delete_reminder", "parameters": {"reminder_id": "yyyy"}}}
+{"input": "删除提醒r-001", "output": {"tool": "delete_reminder", "parameters": {"reminder_id": "r-001"}}}
+{"input": "取消提醒，id=test123", "output": {"tool": "delete_reminder", "parameters": {"reminder_id": "test123"}}}
+{"input": "把提醒删掉，id是'abc'", "output": {"tool": "delete_reminder", "parameters": {"reminder_id": "abc"}}}
+{"input": "删除提醒record_abc", "output": {"tool": "delete_reminder", "parameters": {"reminder_id": "record_abc"}}}
+{"input": "帮我删一个提醒，id是42", "output": {"tool": "delete_reminder", "parameters": {"reminder_id": "42"}}}
+{"input": "取消id为abc的提醒", "output": {"tool": "delete_reminder", "parameters": {"reminder_id": "abc"}}}
+{"input": "删除提醒remind_me_later", "output": {"tool": "delete_reminder", "parameters": {"reminder_id": "remind_me_later"}}}
+{"input": "我想删掉那个提醒，id是final", "output": {"tool": "delete_reminder", "parameters": {"reminder_id": "final"}}}
+{"input": "把提醒000删掉", "output": {"tool": "delete_reminder", "parameters": {"reminder_id": "000"}}}
+{"input": "删除提醒task-1", "output": {"tool": "delete_reminder", "parameters": {"reminder_id": "task-1"}}}
+{"input": "帮我取消提醒'吃药'", "output": {"tool": "delete_reminder", "parameters": {"reminder_id": ""}}}
+{"input": "删除提醒，编号是qwerty", "output": {"tool": "delete_reminder", "parameters": {"reminder_id": "qwerty"}}}
+{"input": "提醒太多了，删除id是last_one", "output": {"tool": "delete_reminder", "parameters": {"reminder_id": "last_one"}}}
+{"input": "取消提醒r_100", "output": {"tool": "delete_reminder", "parameters": {"reminder_id": "r_100"}}}
+{"input": "把提醒'明天开会'删了", "output": {"tool": "delete_reminder", "parameters": {"reminder_id": ""}}}
+{"input": "删除提醒id= 'hello'", "output": {"tool": "delete_reminder", "parameters": {"reminder_id": "hello"}}}
+{"input": "帮我删除提醒123abc", "output": {"tool": "delete_reminder", "parameters": {"reminder_id": "123abc"}}}
+{"input": "取消提醒reminder_x", "output": {"tool": "delete_reminder", "parameters": {"reminder_id": "reminder_x"}}}
+{"input": "删掉提醒8", "output": {"tool": "delete_reminder", "parameters": {"reminder_id": "8"}}}
+{"input": "帮我取消提醒，id是'study'", "output": {"tool": "delete_reminder", "parameters": {"reminder_id": "study"}}}
+{"input": "删除提醒work_reminder", "output": {"tool": "delete_reminder", "parameters": {"reminder_id": "work_reminder"}}}
+{"input": "把提醒test删除", "output": {"tool": "delete_reminder", "parameters": {"reminder_id": "test"}}}
+{"input": "帮我删掉id为'my_rem'的提醒", "output": {"tool": "delete_reminder", "parameters": {"reminder_id": "my_rem"}}}
+{"input": "删除提醒123456789", "output": {"tool": "delete_reminder", "parameters": {"reminder_id": "123456789"}}}
+{"input": "取消提醒，id是0", "output": {"tool": "delete_reminder", "parameters": {"reminder_id": "0"}}}
+{"input": "提醒太多了，麻烦把id为'多余'的删掉", "output": {"tool": "delete_reminder", "parameters": {"reminder_id": "多余"}}}
+{"input": "删除提醒R2024", "output": {"tool": "delete_reminder", "parameters": {"reminder_id": "R2024"}}}
+{"input": "帮我取消提醒'买牛奶'", "output": {"tool": "delete_reminder", "parameters": {"reminder_id": ""}}}
+{"input": "删掉提醒abc-def", "output": {"tool": "delete_reminder", "parameters": {"reminder_id": "abc-def"}}}
+{"input": "删除提醒，id是'last'", "output": {"tool": "delete_reminder", "parameters": {"reminder_id": "last"}}}
+{"input": "把提醒'reminder1'删了", "output": {"tool": "delete_reminder", "parameters": {"reminder_id": "reminder1"}}}
+{"input": "取消提醒号123", "output": {"tool": "delete_reminder", "parameters": {"reminder_id": "123"}}}
+{"input": "删除提醒001", "output": {"tool": "delete_reminder", "parameters": {"reminder_id": "001"}}}
+{"input": "删除提醒 123", "output": {"tool": "delete_reminder", "parameters": {"reminder_id": "123"}}}
+{"input": "把ID为reminder_abc的提醒删掉", "output": {"tool": "delete_reminder", "parameters": {"reminder_id": "reminder_abc"}}}
+{"input": "帮我取消提醒 456", "output": {"tool": "delete_reminder", "parameters": {"reminder_id": "456"}}}
+{"input": "移除提醒 789", "output": {"tool": "delete_reminder", "parameters": {"reminder_id": "789"}}}
+{"input": "删掉那个提醒，编号是reminder_001", "output": {"tool": "delete_reminder", "parameters": {"reminder_id": "reminder_001"}}}
+{"input": "把提醒#200删除", "output": {"tool": "delete_reminder", "parameters": {"reminder_id": "200"}}}
+{"input": "清除提醒 100", "output": {"tool": "delete_reminder", "parameters": {"reminder_id": "100"}}}
+{"input": "我想删掉提醒 500", "output": {"tool": "delete_reminder", "parameters": {"reminder_id": "500"}}}
+{"input": "请删除提醒 reminder_x7y", "output": {"tool": "delete_reminder", "parameters": {"reminder_id": "reminder_x7y"}}}
+{"input": "帮我取消一个提醒，id=600", "output": {"tool": "delete_reminder", "parameters": {"reminder_id": "600"}}}
+{"input": "把我之前设的提醒删了，编号是reminder_007", "output": {"tool": "delete_reminder", "parameters": {"reminder_id": "reminder_007"}}}
+{"input": "删除提醒 888", "output": {"tool": "delete_reminder", "parameters": {"reminder_id": "888"}}}
+{"input": "移除提醒 999", "output": {"tool": "delete_reminder", "parameters": {"reminder_id": "999"}}}
+{"input": "删掉提醒 ID_2025", "output": {"tool": "delete_reminder", "parameters": {"reminder_id": "ID_2025"}}}
+{"input": "把提醒取消掉，id是reminder_todo", "output": {"tool": "delete_reminder", "parameters": {"reminder_id": "reminder_todo"}}}
+{"input": "帮我把提醒001删了", "output": {"tool": "delete_reminder", "parameters": {"reminder_id": "001"}}}
+{"input": "嗯，那个提醒帮我取消一下，ID是abc123", "output": {"tool": "delete_reminder", "parameters": {"reminder_id": "abc123"}}}
+{"input": "取消提醒 777", "output": {"tool": "delete_reminder", "parameters": {"reminder_id": "777"}}}
+{"input": "喂，帮我把提醒reminder_xyz删掉", "output": {"tool": "delete_reminder", "parameters": {"reminder_id": "reminder_xyz"}}}
+{"input": "删掉提醒 321", "output": {"tool": "delete_reminder", "parameters": {"reminder_id": "321"}}}
+{"input": "把提醒#45移除", "output": {"tool": "delete_reminder", "parameters": {"reminder_id": "45"}}}
+{"input": "帮我清除提醒 notification_10", "output": {"tool": "delete_reminder", "parameters": {"reminder_id": "notification_10"}}}
+{"input": "提醒ID 1111 给删了", "output": {"tool": "delete_reminder", "parameters": {"reminder_id": "1111"}}}
+{"input": "去掉提醒 2222", "output": {"tool": "delete_reminder", "parameters": {"reminder_id": "2222"}}}
+{"input": "啊对了，把我那个提醒删掉，编号是RM_001", "output": {"tool": "delete_reminder", "parameters": {"reminder_id": "RM_001"}}}
+{"input": "取消掉提醒 ID:remind_me", "output": {"tool": "delete_reminder", "parameters": {"reminder_id": "remind_me"}}}
+{"input": "删除提醒 3333", "output": {"tool": "delete_reminder", "parameters": {"reminder_id": "3333"}}}
+{"input": "帮我把提醒编号5555删了", "output": {"tool": "delete_reminder", "parameters": {"reminder_id": "5555"}}}
+{"input": "把那个提醒给消了，id是77", "output": {"tool": "delete_reminder", "parameters": {"reminder_id": "77"}}}
+{"input": "请移除提醒 88", "output": {"tool": "delete_reminder", "parameters": {"reminder_id": "88"}}}
+{"input": "删掉提醒 reminder_2024", "output": {"tool": "delete_reminder", "parameters": {"reminder_id": "reminder_2024"}}}
+{"input": "我那个提醒不要了，编号是alert_99", "output": {"tool": "delete_reminder", "parameters": {"reminder_id": "alert_99"}}}
+{"input": "取消提醒 remind_01", "output": {"tool": "delete_reminder", "parameters": {"reminder_id": "remind_01"}}}
+{"input": "把提醒#12给我删掉", "output": {"tool": "delete_reminder", "parameters": {"reminder_id": "12"}}}
+{"input": "删除提醒 6666", "output": {"tool": "delete_reminder", "parameters": {"reminder_id": "6666"}}}
+{"input": "帮我取消提醒 reminder_alpha", "output": {"tool": "delete_reminder", "parameters": {"reminder_id": "reminder_alpha"}}}
+{"input": "清除提醒 0001", "output": {"tool": "delete_reminder", "parameters": {"reminder_id": "0001"}}}
+{"input": "把这个提醒删除：ID beta", "output": {"tool": "delete_reminder", "parameters": {"reminder_id": "beta"}}}
+{"input": "删掉提醒 31415", "output": {"tool": "delete_reminder", "parameters": {"reminder_id": "31415"}}}
+{"input": "提醒ID=RM_999 帮我取消", "output": {"tool": "delete_reminder", "parameters": {"reminder_id": "RM_999"}}}
+{"input": "移除提醒 2718", "output": {"tool": "delete_reminder", "parameters": {"reminder_id": "2718"}}}
+{"input": "把提醒编号101删了", "output": {"tool": "delete_reminder", "parameters": {"reminder_id": "101"}}}
+{"input": "帮我删掉提醒 reminder_000", "output": {"tool": "delete_reminder", "parameters": {"reminder_id": "reminder_000"}}}
+{"input": "取消掉提醒 a1b2c3", "output": {"tool": "delete_reminder", "parameters": {"reminder_id": "a1b2c3"}}}
+{"input": "删掉那个提醒，ID是日程提醒001", "output": {"tool": "delete_reminder", "parameters": {"reminder_id": "日程提醒001"}}}
+{"input": "提醒#8888 给取消了", "output": {"tool": "delete_reminder", "parameters": {"reminder_id": "8888"}}}
+{"input": "清除提醒 reminder_last", "output": {"tool": "delete_reminder", "parameters": {"reminder_id": "reminder_last"}}}
+{"input": "帮我把提醒 000 删掉", "output": {"tool": "delete_reminder", "parameters": {"reminder_id": "000"}}}
+{"input": "删掉提醒 id-007", "output": {"tool": "delete_reminder", "parameters": {"reminder_id": "id-007"}}}
+{"input": "取消提醒 42", "output": {"tool": "delete_reminder", "parameters": {"reminder_id": "42"}}}
+{"input": "那个提醒不要了，id=reminder_end", "output": {"tool": "delete_reminder", "parameters": {"reminder_id": "reminder_end"}}}
+{"input": "帮我删掉提醒12345", "output": {"tool": "delete_reminder", "parameters": {"reminder_id": "12345"}}}
+{"input": "删除提醒abcde", "output": {"tool": "delete_reminder", "parameters": {"reminder_id": "abcde"}}}
+{"input": "把提醒xy789删了", "output": {"tool": "delete_reminder", "parameters": {"reminder_id": "xy789"}}}
+{"input": "取消提醒ID为89765的那条", "output": {"tool": "delete_reminder", "parameters": {"reminder_id": "89765"}}}
+{"input": "提醒太多，帮我删掉reminder_3344", "output": {"tool": "delete_reminder", "parameters": {"reminder_id": "reminder_3344"}}}
+{"input": "把昨天设的那个提醒删了，ID是20250321", "output": {"tool": "delete_reminder", "parameters": {"reminder_id": "20250321"}}}
+{"input": "删掉提醒：买牛奶，编号rm_001", "output": {"tool": "delete_reminder", "parameters": {"reminder_id": "rm_001"}}}
+{"input": "帮我取消提醒a1b2c3", "output": {"tool": "delete_reminder", "parameters": {"reminder_id": "a1b2c3"}}}
+{"input": "删除名为'开会'的提醒，ID是meet_45", "output": {"tool": "delete_reminder", "parameters": {"reminder_id": "meet_45"}}}
+{"input": "提醒列表里第一条删掉，它的ID是111111", "output": {"tool": "delete_reminder", "parameters": {"reminder_id": "111111"}}}
+{"input": "帮我把提醒r_9999移除", "output": {"tool": "delete_reminder", "parameters": {"reminder_id": "r_9999"}}}
+{"input": "把那个10分钟后提醒我的删了，ID是t_10", "output": {"tool": "delete_reminder", "parameters": {"reminder_id": "t_10"}}}
+{"input": "删掉提醒编号f8d3k7", "output": {"tool": "delete_reminder", "parameters": {"reminder_id": "f8d3k7"}}}
+{"input": "取消reminder_abc123", "output": {"tool": "delete_reminder", "parameters": {"reminder_id": "reminder_abc123"}}}
+{"input": "我不想被提醒了，把那个ID为5a6b的提醒删了", "output": {"tool": "delete_reminder", "parameters": {"reminder_id": "5a6b"}}}
+{"input": "帮我删除提醒到期还款，ID是loan_202503", "output": {"tool": "delete_reminder", "parameters": {"reminder_id": "loan_202503"}}}
+{"input": "提醒8253不要了", "output": {"tool": "delete_reminder", "parameters": {"reminder_id": "8253"}}}
+{"input": "删掉提醒，ID是'abcd-efgh'", "output": {"tool": "delete_reminder", "parameters": {"reminder_id": "abcd-efgh"}}}
+{"input": "把提醒里写'取快递'的那个删了，ID是kd_007", "output": {"tool": "delete_reminder", "parameters": {"reminder_id": "kd_007"}}}
+{"input": "取消提醒d114514", "output": {"tool": "delete_reminder", "parameters": {"reminder_id": "d114514"}}}
+{"input": "帮我删除提醒任务: 送孩子上学，ID是school_8", "output": {"tool": "delete_reminder", "parameters": {"reminder_id": "school_8"}}}
+{"input": "把ID为note_23的提醒删掉", "output": {"tool": "delete_reminder", "parameters": {"reminder_id": "note_23"}}}
+{"input": "删除提醒bmw_2024", "output": {"tool": "delete_reminder", "parameters": {"reminder_id": "bmw_2024"}}}
+{"input": "提醒删一下，id是call_mom", "output": {"tool": "delete_reminder", "parameters": {"reminder_id": "call_mom"}}}
+{"input": "帮我取消提醒pills_11", "output": {"tool": "delete_reminder", "parameters": {"reminder_id": "pills_11"}}}
+{"input": "删掉提醒：明天早上9点开会，ID是m_0900", "output": {"tool": "delete_reminder", "parameters": {"reminder_id": "m_0900"}}}
+{"input": "把提醒列表里最后一个删了，它的ID是last_99", "output": {"tool": "delete_reminder", "parameters": {"reminder_id": "last_99"}}}
+{"input": "提醒太多了，帮我删掉reminder_7788", "output": {"tool": "delete_reminder", "parameters": {"reminder_id": "reminder_7788"}}}
+{"input": "我需要删除一个提醒，编号是alert_42", "output": {"tool": "delete_reminder", "parameters": {"reminder_id": "alert_42"}}}
+{"input": "帮我移除提醒ID=test_001", "output": {"tool": "delete_reminder", "parameters": {"reminder_id": "test_001"}}}
+{"input": "删掉提醒：买菜清单，ID是grocery_3", "output": {"tool": "delete_reminder", "parameters": {"reminder_id": "grocery_3"}}}
+{"input": "把那个提醒我吃药的删掉，ID是med_12", "output": {"tool": "delete_reminder", "parameters": {"reminder_id": "med_12"}}}
+{"input": "取消提醒1700", "output": {"tool": "delete_reminder", "parameters": {"reminder_id": "1700"}}}
+{"input": "删除提醒3388", "output": {"tool": "delete_reminder", "parameters": {"reminder_id": "3388"}}}
+{"input": "提醒abcd-1234删了", "output": {"tool": "delete_reminder", "parameters": {"reminder_id": "abcd-1234"}}}
+{"input": "帮我清掉提醒书单，ID是book_re_5", "output": {"tool": "delete_reminder", "parameters": {"reminder_id": "book_re_5"}}}
+{"input": "把之前设的那个下午茶提醒删了，ID是tea_16", "output": {"tool": "delete_reminder", "parameters": {"reminder_id": "tea_16"}}}
+{"input": "删掉提醒：运动，ID=workout_22", "output": {"tool": "delete_reminder", "parameters": {"reminder_id": "workout_22"}}}
+{"input": "不需要那个提醒了，id是cancel_me", "output": {"tool": "delete_reminder", "parameters": {"reminder_id": "cancel_me"}}}
+{"input": "把ID为'birthday_rem'的提醒取消", "output": {"tool": "delete_reminder", "parameters": {"reminder_id": "birthday_rem"}}}
+{"input": "帮我删除提醒scheduler_77", "output": {"tool": "delete_reminder", "parameters": {"reminder_id": "scheduler_77"}}}
+{"input": "提醒列表里有个重复的，删掉ID dup_01", "output": {"tool": "delete_reminder", "parameters": {"reminder_id": "dup_01"}}}
+{"input": "删掉提醒ID=reminder_2024_01", "output": {"tool": "delete_reminder", "parameters": {"reminder_id": "reminder_2024_01"}}}
+{"input": "帮我删除标题为'交党费'的提醒，ID是party_3", "output": {"tool": "delete_reminder", "parameters": {"reminder_id": "party_3"}}}
+{"input": "取消提醒r_001", "output": {"tool": "delete_reminder", "parameters": {"reminder_id": "r_001"}}}
+{"input": "删除提醒：'给老板发邮件'，ID是email_99", "output": {"tool": "delete_reminder", "parameters": {"reminder_id": "email_99"}}}
+{"input": "把那个提醒我交水费的删了，ID=water_bill", "output": {"tool": "delete_reminder", "parameters": {"reminder_id": "water_bill"}}}
+{"input": "删掉提醒xyz_789", "output": {"tool": "delete_reminder", "parameters": {"reminder_id": "xyz_789"}}}
+{"input": "帮我移除提醒：去银行，ID bank_visit", "output": {"tool": "delete_reminder", "parameters": {"reminder_id": "bank_visit"}}}
+{"input": "取消提醒20250321_meeting", "output": {"tool": "delete_reminder", "parameters": {"reminder_id": "20250321_meeting"}}}
+{"input": "把提醒a1b2c3d4删掉", "output": {"tool": "delete_reminder", "parameters": {"reminder_id": "a1b2c3d4"}}}
+{"input": "帮我删掉提醒", "output": {"tool": "delete_reminder", "parameters": {"reminder_id": ""}}}
+{"input": "删除提醒id是12345", "output": {"tool": "delete_reminder", "parameters": {"reminder_id": "12345"}}}
+{"input": "把那个明天下午三点的提醒取消掉", "output": {"tool": "delete_reminder", "parameters": {"reminder_id": ""}}}
+{"input": "我有条提醒不要了，编号是abc-123", "output": {"tool": "delete_reminder", "parameters": {"reminder_id": "abc-123"}}}
+{"input": "删掉提醒123", "output": {"tool": "delete_reminder", "parameters": {"reminder_id": "123"}}}
+{"input": "把提醒里那个‘买牛奶’的删了", "output": {"tool": "delete_reminder", "parameters": {"reminder_id": ""}}}
+{"input": "取消提醒reminder_001", "output": {"tool": "delete_reminder", "parameters": {"reminder_id": "reminder_001"}}}
+{"input": "我不需要那个提醒了，帮我删掉", "output": {"tool": "delete_reminder", "parameters": {"reminder_id": ""}}}
+{"input": "删除我的提醒，id是555", "output": {"tool": "delete_reminder", "parameters": {"reminder_id": "555"}}}
+{"input": "帮我把提醒号888去掉", "output": {"tool": "delete_reminder", "parameters": {"reminder_id": "888"}}}
+{"input": "把提醒‘开会’删掉", "output": {"tool": "delete_reminder", "parameters": {"reminder_id": ""}}}
+{"input": "删除id为rm-999的提醒", "output": {"tool": "delete_reminder", "parameters": {"reminder_id": "rm-999"}}}
+{"input": "之前设置的提醒我想取消了", "output": {"tool": "delete_reminder", "parameters": {"reminder_id": ""}}}
+{"input": "帮我清掉那个提醒，编号a1b2c3", "output": {"tool": "delete_reminder", "parameters": {"reminder_id": "a1b2c3"}}}
+{"input": "取消提醒，id是42", "output": {"tool": "delete_reminder", "parameters": {"reminder_id": "42"}}}
+{"input": "删掉提醒‘吃午饭’", "output": {"tool": "delete_reminder", "parameters": {"reminder_id": ""}}}
+{"input": "我要删除一条提醒，id是abc_def", "output": {"tool": "delete_reminder", "parameters": {"reminder_id": "abc_def"}}}
+{"input": "把reminder_007移掉", "output": {"tool": "delete_reminder", "parameters": {"reminder_id": "reminder_007"}}}
+{"input": "有个提醒不用了，帮我删了，它的id是1111", "output": {"tool": "delete_reminder", "parameters": {"reminder_id": "1111"}}}
+{"input": "删除提醒，今天下午的会议提醒不要了", "output": {"tool": "delete_reminder", "parameters": {"reminder_id": ""}}}
+{"input": "取消id为r-001的提醒", "output": {"tool": "delete_reminder", "parameters": {"reminder_id": "r-001"}}}
+{"input": "把提醒列表里第一条删掉", "output": {"tool": "delete_reminder", "parameters": {"reminder_id": ""}}}
+{"input": "删除提醒reminder_xyz", "output": {"tool": "delete_reminder", "parameters": {"reminder_id": "reminder_xyz"}}}
+{"input": "我不想要那个提醒了，id是9999", "output": {"tool": "delete_reminder", "parameters": {"reminder_id": "9999"}}}
+{"input": "帮我删掉提醒0001", "output": {"tool": "delete_reminder", "parameters": {"reminder_id": "0001"}}}
+{"input": "取消我设置的‘遛狗’提醒", "output": {"tool": "delete_reminder", "parameters": {"reminder_id": ""}}}
+{"input": "删除提醒，reminderId=abc123", "output": {"tool": "delete_reminder", "parameters": {"reminder_id": "abc123"}}}
+{"input": "把那个‘下午3点开会’的提醒删掉", "output": {"tool": "delete_reminder", "parameters": {"reminder_id": ""}}}
+{"input": "id是rem_888的提醒去掉", "output": {"tool": "delete_reminder", "parameters": {"reminder_id": "rem_888"}}}
+{"input": "删掉提醒‘买牛奶’", "output": {"tool": "delete_reminder", "parameters": {"reminder_id": ""}}}
+{"input": "提醒delete, id=77", "output": {"tool": "delete_reminder", "parameters": {"reminder_id": "77"}}}
+{"input": "把那个提醒取消掉，它的编号是aabbcc", "output": {"tool": "delete_reminder", "parameters": {"reminder_id": "aabbcc"}}}
+{"input": "帮我删掉提醒，就是那个提醒我吃饭的", "output": {"tool": "delete_reminder", "parameters": {"reminder_id": ""}}}
+{"input": "删除提醒id=201", "output": {"tool": "delete_reminder", "parameters": {"reminder_id": "201"}}}
+{"input": "取消提醒‘吃药’", "output": {"tool": "delete_reminder", "parameters": {"reminder_id": ""}}}
+{"input": "把reminder_for_meeting删掉", "output": {"tool": "delete_reminder", "parameters": {"reminder_id": "reminder_for_meeting"}}}
+{"input": "帮我删掉这条提醒，id是123-abc", "output": {"tool": "delete_reminder", "parameters": {"reminder_id": "123-abc"}}}
+{"input": "我不想再被提醒了，删掉那个提醒", "output": {"tool": "delete_reminder", "parameters": {"reminder_id": ""}}}
+{"input": "删除提醒，编号000", "output": {"tool": "delete_reminder", "parameters": {"reminder_id": "000"}}}
+{"input": "把‘明天交作业’提醒删了", "output": {"tool": "delete_reminder", "parameters": {"reminder_id": ""}}}
+{"input": "取消id=r2d2的提醒", "output": {"tool": "delete_reminder", "parameters": {"reminder_id": "r2d2"}}}
+{"input": "删掉提醒123456", "output": {"tool": "delete_reminder", "parameters": {"reminder_id": "123456"}}}
+{"input": "帮我移除提醒，那个提醒我打电话的", "output": {"tool": "delete_reminder", "parameters": {"reminder_id": ""}}}
+{"input": "删除提醒，id=abc_def_ghi", "output": {"tool": "delete_reminder", "parameters": {"reminder_id": "abc_def_ghi"}}}
+{"input": "把reminder_99取消掉", "output": {"tool": "delete_reminder", "parameters": {"reminder_id": "reminder_99"}}}
+{"input": "我不需要这个提醒了，id是1001", "output": {"tool": "delete_reminder", "parameters": {"reminder_id": "1001"}}}
+{"input": "删掉那个‘记得回邮件’的提醒", "output": {"tool": "delete_reminder", "parameters": {"reminder_id": ""}}}
+{"input": "取消提醒rm_2024", "output": {"tool": "delete_reminder", "parameters": {"reminder_id": "rm_2024"}}}

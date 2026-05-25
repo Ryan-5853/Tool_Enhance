@@ -1,0 +1,357 @@
+# Tool_Enhance — 工具集定义 v2（30 个工具）
+# 维持 9 个大类，每类新增相近/易混淆工具
+
+tools:
+
+  # ━━━━ 1. 天气环境 (Weather & Environment) ━━━━
+  - name: get_weather
+    description: 查询指定城市当前天气
+    category: weather
+    parameters:
+      city:
+        type: string
+        required: true
+        description: 城市名称（中文或英文）
+  - name: get_forecast
+    description: 查询指定城市未来天气预报
+    category: weather
+    parameters:
+      city:
+        type: string
+        required: true
+        description: 城市名称
+      days:
+        type: integer
+        required: false
+        description: 预报天数，默认为 3
+
+  - name: get_air_quality
+    description: 查询指定城市空气质量指数
+    category: weather
+    parameters:
+      city:
+        type: string
+        required: true
+        description: 城市名称
+
+  # ━━━━ 2. 信息检索 (Web Search) ━━━━
+  - name: web_search
+    description: 在互联网上搜索信息
+    category: search
+    parameters:
+      query:
+        type: string
+        required: true
+        description: 搜索关键词
+  - name: news_search
+    description: 搜索最新新闻
+    category: search
+    parameters:
+      query:
+        type: string
+        required: true
+        description: 新闻搜索关键词
+      source:
+        type: string
+        required: false
+        description: 新闻来源，可选
+
+  - name: image_search
+    description: 搜索图片
+    category: search
+    parameters:
+      query:
+        type: string
+        required: true
+        description: 图片搜索关键词
+      count:
+        type: integer
+        required: false
+        description: 返回图片数量，默认 5
+
+  # ━━━━ 3. 数值运算 (Math & Conversion) ━━━━
+  - name: calculator
+    description: 执行数学计算
+    category: math
+    parameters:
+      expression:
+        type: string
+        required: true
+        description: 数学表达式
+  - name: unit_converter
+    description: 单位换算
+    category: math
+    parameters:
+      value:
+        type: number
+        required: true
+        description: 数值
+      from_unit:
+        type: string
+        required: true
+        description: 原始单位
+      to_unit:
+        type: string
+        required: true
+        description: 目标单位
+
+  - name: currency_converter
+    description: 货币汇率换算
+    category: math
+    parameters:
+      amount:
+        type: number
+        required: true
+        description: 金额
+      from_currency:
+        type: string
+        required: true
+        description: 原始货币代码
+      to_currency:
+        type: string
+        required: true
+        description: 目标货币代码
+
+  # ━━━━ 4. 通信操作 (Communication) ━━━━
+  - name: send_email
+    description: 发送电子邮件
+    category: communication
+    parameters:
+      to:
+        type: string
+        required: true
+        description: 收件人邮箱
+      subject:
+        type: string
+        required: true
+        description: 邮件主题
+      body:
+        type: string
+        required: true
+        description: 邮件正文
+  - name: send_message
+    description: 发送即时消息
+    category: communication
+    parameters:
+      to:
+        type: string
+        required: true
+        description: 收件人姓名或 ID
+      message:
+        type: string
+        required: true
+        description: 消息内容
+
+  - name: schedule_meeting
+    description: 安排会议
+    category: communication
+    parameters:
+      title:
+        type: string
+        required: true
+        description: 会议标题
+      time:
+        type: string
+        required: true
+        description: 会议时间
+      attendees:
+        type: array
+        required: false
+        description: 参会人员列表
+
+  # ━━━━ 5. 文本处理 (Text Processing) ━━━━
+  - name: translate_text
+    description: 翻译文本到目标语言
+    category: text
+    parameters:
+      text:
+        type: string
+        required: true
+        description: 待翻译文本
+      target_lang:
+        type: string
+        required: true
+        description: 目标语言
+
+  - name: summarize
+    description: 生成文本摘要
+    category: text
+    parameters:
+      text:
+        type: string
+        required: true
+        description: 待摘要文本
+      max_length:
+        type: integer
+        required: false
+        description: 摘要最大字数
+
+  - name: check_grammar
+    description: 检查文本语法和拼写错误
+    category: text
+    parameters:
+      text:
+        type: string
+        required: true
+        description: 待检查文本
+
+  - name: paraphrase
+    description: 改写或润色文本
+    category: text
+    parameters:
+      text:
+        type: string
+        required: true
+        description: 待改写文本
+      style:
+        type: string
+        required: false
+        description: 改写风格（正式/口语/简洁）
+
+  # ━━━━ 6. 文件操作 (File Operations) ━━━━
+  - name: read_file
+    description: 读取文件内容
+    category: file
+    parameters:
+      path:
+        type: string
+        required: true
+        description: 文件路径
+  - name: write_file
+    description: 写入内容到文件
+    category: file
+    parameters:
+      path:
+        type: string
+        required: true
+        description: 文件路径
+      content:
+        type: string
+        required: true
+        description: 写入内容
+  - name: copy_file
+    description: 复制文件到目标路径
+    category: file
+    parameters:
+      source:
+        type: string
+        required: true
+        description: 源文件路径
+      destination:
+        type: string
+        required: true
+        description: 目标文件路径
+  - name: delete_file
+    description: 删除指定文件
+    category: file
+    parameters:
+      path:
+        type: string
+        required: true
+        description: 要删除的文件路径
+  - name: list_directory
+    description: 列出目录内容
+    category: file
+    parameters:
+      path:
+        type: string
+        required: true
+        description: 目录路径
+  - name: search_in_file
+    description: 在文件中搜索关键词
+    category: file
+    parameters:
+      path:
+        type: string
+        required: true
+        description: 文件路径
+      keyword:
+        type: string
+        required: true
+        description: 搜索关键词
+
+  # ━━━━ 7. 日程与时间 (Schedule & Time) ━━━━
+  - name: get_time
+    description: 获取当前日期和时间
+    category: schedule
+    parameters:
+      timezone:
+        type: string
+        required: false
+        description: 时区，默认 UTC
+  - name: create_reminder
+    description: 创建提醒事项
+    category: schedule
+    parameters:
+      message:
+        type: string
+        required: true
+        description: 提醒内容
+      time:
+        type: string
+        required: true
+        description: 提醒时间
+  - name: list_reminders
+    description: 列出所有提醒事项
+    category: schedule
+    parameters: {}
+  - name: delete_reminder
+    description: 删除指定提醒
+    category: schedule
+    parameters:
+      reminder_id:
+        type: string
+        required: true
+        description: 提醒 ID
+
+  # ━━━━ 8. 代码 (Code & Development) ━━━━
+  - name: generate_code
+    description: 生成代码片段
+    category: code
+    parameters:
+      language:
+        type: string
+        required: true
+        description: 编程语言
+      description:
+        type: string
+        required: true
+        description: 代码功能描述
+  - name: explain_code
+    description: 解释代码功能
+    category: code
+    parameters:
+      code:
+        type: string
+        required: true
+        description: 待解释的代码
+      language:
+        type: string
+        required: false
+        description: 编程语言
+  - name: debug_code
+    description: 调试代码，找出并修复错误
+    category: code
+    parameters:
+      code:
+        type: string
+        required: true
+        description: 待调试代码
+      language:
+        type: string
+        required: false
+        description: 编程语言
+      error_message:
+        type: string
+        required: false
+        description: 错误信息
+
+  # ━━━━ 9. 知识查询 (Knowledge) ━━━━
+  - name: get_definition
+    description: 查询词语或概念的定义
+    category: knowledge
+    parameters:
+      word:
+        type: string
+        required: true
+        description: 要查询的词语或概念

@@ -1,0 +1,165 @@
+# Sweep 配置 — 固定低 rank：r=1, alpha=2, epoch=1..10
+#
+# 目标：
+# 1. 固定 r=1 / alpha=2
+# 2. 扫描 epoch 1 到 10，观察收敛曲线
+# 3. 同时比较 LoRA 和 DoRA 在相同超参下的表现
+#
+# 已有 baseline:
+#   dora_r4_e7: r=4, alpha=8, epoch=7
+#   lora_r4_e7: r=4, alpha=8, epoch=7
+#
+# 本轮重点：
+#   r=1, alpha=2, epoch=1..10
+
+base_config: train/configs/default.yaml
+
+tasks:
+  # ─────────────────────────────────────────────
+  # Epoch 1..10, each epoch runs LoRA and DoRA
+  # ─────────────────────────────────────────────
+  - tag: lora_r1_a2_e1
+    method: lora
+    params:
+      lora.peft.r: 1
+      lora.peft.lora_alpha: 2
+      lora.num_train_epochs: 1
+
+  - tag: dora_r1_a2_e1
+    method: dora
+    params:
+      dora.peft.r: 1
+      dora.peft.lora_alpha: 2
+      dora.num_train_epochs: 1
+
+  - tag: lora_r1_a2_e2
+    method: lora
+    params:
+      lora.peft.r: 1
+      lora.peft.lora_alpha: 2
+      lora.num_train_epochs: 2
+
+  - tag: dora_r1_a2_e2
+    method: dora
+    params:
+      dora.peft.r: 1
+      dora.peft.lora_alpha: 2
+      dora.num_train_epochs: 2
+
+  - tag: lora_r1_a2_e3
+    method: lora
+    params:
+      lora.peft.r: 1
+      lora.peft.lora_alpha: 2
+      lora.num_train_epochs: 3
+
+  - tag: dora_r1_a2_e3
+    method: dora
+    params:
+      dora.peft.r: 1
+      dora.peft.lora_alpha: 2
+      dora.num_train_epochs: 3
+
+  - tag: lora_r1_a2_e4
+    method: lora
+    params:
+      lora.peft.r: 1
+      lora.peft.lora_alpha: 2
+      lora.num_train_epochs: 4
+
+  - tag: dora_r1_a2_e4
+    method: dora
+    params:
+      dora.peft.r: 1
+      dora.peft.lora_alpha: 2
+      dora.num_train_epochs: 4
+
+  - tag: lora_r1_a2_e5
+    method: lora
+    params:
+      lora.peft.r: 1
+      lora.peft.lora_alpha: 2
+      lora.num_train_epochs: 5
+
+  - tag: dora_r1_a2_e5
+    method: dora
+    params:
+      dora.peft.r: 1
+      dora.peft.lora_alpha: 2
+      dora.num_train_epochs: 5
+
+  - tag: lora_r1_a2_e6
+    method: lora
+    params:
+      lora.peft.r: 1
+      lora.peft.lora_alpha: 2
+      lora.num_train_epochs: 6
+
+  - tag: dora_r1_a2_e6
+    method: dora
+    params:
+      dora.peft.r: 1
+      dora.peft.lora_alpha: 2
+      dora.num_train_epochs: 6
+
+  - tag: lora_r1_a2_e7
+    method: lora
+    params:
+      lora.peft.r: 1
+      lora.peft.lora_alpha: 2
+      lora.num_train_epochs: 7
+
+  - tag: dora_r1_a2_e7
+    method: dora
+    params:
+      dora.peft.r: 1
+      dora.peft.lora_alpha: 2
+      dora.num_train_epochs: 7
+
+  - tag: lora_r1_a2_e8
+    method: lora
+    params:
+      lora.peft.r: 1
+      lora.peft.lora_alpha: 2
+      lora.num_train_epochs: 8
+
+  - tag: dora_r1_a2_e8
+    method: dora
+    params:
+      dora.peft.r: 1
+      dora.peft.lora_alpha: 2
+      dora.num_train_epochs: 8
+
+  - tag: lora_r1_a2_e9
+    method: lora
+    params:
+      lora.peft.r: 1
+      lora.peft.lora_alpha: 2
+      lora.num_train_epochs: 9
+
+  - tag: dora_r1_a2_e9
+    method: dora
+    params:
+      dora.peft.r: 1
+      dora.peft.lora_alpha: 2
+      dora.num_train_epochs: 9
+
+  - tag: lora_r1_a2_e10
+    method: lora
+    params:
+      lora.peft.r: 1
+      lora.peft.lora_alpha: 2
+      lora.num_train_epochs: 10
+
+  - tag: dora_r1_a2_e10
+    method: dora
+    params:
+      dora.peft.r: 1
+      dora.peft.lora_alpha: 2
+      dora.num_train_epochs: 10
+
+retry:
+  max_attempts: 2
+  retry_delay: 30
+
+seed: 42

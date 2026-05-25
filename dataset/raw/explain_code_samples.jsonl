@@ -1,0 +1,200 @@
+{"input": "这段代码是什么意思", "output": {"tool": "explain_code", "parameters": {"code": "这段代码是什么意思"}}}
+{"input": "帮我解释一下这个Python函数", "output": {"tool": "explain_code", "parameters": {"code": "这个Python函数", "language": "python"}}}
+{"input": "看看这行Java代码干了啥", "output": {"tool": "explain_code", "parameters": {"code": "这行Java代码", "language": "java"}}}
+{"input": "解释下这段JavaScript代码的功能", "output": {"tool": "explain_code", "parameters": {"code": "这段JavaScript代码", "language": "javascript"}}}
+{"input": "诶，帮我看下这个for循环是干嘛的", "output": {"tool": "explain_code", "parameters": {"code": "这个for循环"}}}
+{"input": "我有一段C++代码，你能解释一下吗", "output": {"tool": "explain_code", "parameters": {"code": "一段C++代码", "language": "cpp"}}}
+{"input": "这段代码是做什么的？我不太懂", "output": {"tool": "explain_code", "parameters": {"code": "这段代码"}}}
+{"input": "分析一下这个算法实现", "output": {"tool": "explain_code", "parameters": {"code": "这个算法实现"}}}
+{"input": "帮我解读下这个lambda表达式", "output": {"tool": "explain_code", "parameters": {"code": "这个lambda表达式"}}}
+{"input": "这段Python代码的作用是什么", "output": {"tool": "explain_code", "parameters": {"code": "这段Python代码", "language": "python"}}}
+{"input": "解释一下下面这段代码，谢谢", "output": {"tool": "explain_code", "parameters": {"code": "下面这段代码"}}}
+{"input": "我在学Python，能解释下这个列表推导式吗", "output": {"tool": "explain_code", "parameters": {"code": "这个列表推导式", "language": "python"}}}
+{"input": "这个SQL查询是什么意思", "output": {"tool": "explain_code", "parameters": {"code": "这个SQL查询", "language": "sql"}}}
+{"input": "帮我分析一下这个Rust代码的逻辑", "output": {"tool": "explain_code", "parameters": {"code": "这个Rust代码", "language": "rust"}}}
+{"input": "这段代码的功能是啥？我看不懂", "output": {"tool": "explain_code", "parameters": {"code": "这段代码"}}}
+{"input": "看看这个递归函数是怎么工作的", "output": {"tool": "explain_code", "parameters": {"code": "这个递归函数"}}}
+{"input": "解释下这个Python装饰器的用法", "output": {"tool": "explain_code", "parameters": {"code": "这个Python装饰器", "language": "python"}}}
+{"input": "这段代码里用了异步，给我讲讲", "output": {"tool": "explain_code", "parameters": {"code": "这段代码里用了异步"}}}
+{"input": "帮我解释一下这个React组件", "output": {"tool": "explain_code", "parameters": {"code": "这个React组件", "language": "javascript"}}}
+{"input": "这个正则表达式是什么意思", "output": {"tool": "explain_code", "parameters": {"code": "这个正则表达式"}}}
+{"input": "分析一下这个Go语言的并发代码", "output": {"tool": "explain_code", "parameters": {"code": "这个Go语言的并发代码", "language": "go"}}}
+{"input": "帮我解读一下这个位运算操作", "output": {"tool": "explain_code", "parameters": {"code": "这个位运算操作"}}}
+{"input": "这段C#代码是干啥的", "output": {"tool": "explain_code", "parameters": {"code": "这段C#代码", "language": "csharp"}}}
+{"input": "看看这个函数是不是有bug", "output": {"tool": "explain_code", "parameters": {"code": "这个函数"}}}
+{"input": "这个循环嵌套的逻辑是什么", "output": {"tool": "explain_code", "parameters": {"code": "这个循环嵌套"}}}
+{"input": "解释一下这个Redis Lua脚本", "output": {"tool": "explain_code", "parameters": {"code": "这个Redis Lua脚本", "language": "lua"}}}
+{"input": "这段代码用到了什么设计模式？", "output": {"tool": "explain_code", "parameters": {"code": "这段代码"}}}
+{"input": "帮我分析一下这个TypeScript类型定义", "output": {"tool": "explain_code", "parameters": {"code": "这个TypeScript类型定义", "language": "typescript"}}}
+{"input": "这个HTML模板里的逻辑是什么", "output": {"tool": "explain_code", "parameters": {"code": "这个HTML模板", "language": "html"}}}
+{"input": "看看这个Shell脚本做了什么", "output": {"tool": "explain_code", "parameters": {"code": "这个Shell脚本", "language": "bash"}}}
+{"input": "解释一下这个CSS动画", "output": {"tool": "explain_code", "parameters": {"code": "这个CSS动画", "language": "css"}}}
+{"input": "这段代码的性能怎么样？帮我分析下", "output": {"tool": "explain_code", "parameters": {"code": "这段代码"}}}
+{"input": "这个数据结构实现是做什么的", "output": {"tool": "explain_code", "parameters": {"code": "这个数据结构实现"}}}
+{"input": "帮我说明一下这个异常处理逻辑", "output": {"tool": "explain_code", "parameters": {"code": "这个异常处理逻辑"}}}
+{"input": "解释下这个多线程代码的执行流程", "output": {"tool": "explain_code", "parameters": {"code": "这个多线程代码"}}}
+{"input": "这个配置文件里写的是什么意思", "output": {"tool": "explain_code", "parameters": {"code": "这个配置文件", "language": "yaml"}}}
+{"input": "我有一段汇编代码，能解释吗", "output": {"tool": "explain_code", "parameters": {"code": "一段汇编代码", "language": "assembly"}}}
+{"input": "这个正则替换模式是做什么的", "output": {"tool": "explain_code", "parameters": {"code": "这个正则替换模式"}}}
+{"input": "帮我解释一下这个Vue指令的用法", "output": {"tool": "explain_code", "parameters": {"code": "这个Vue指令", "language": "javascript"}}}
+{"input": "这个SQL存储过程的功能是什么", "output": {"tool": "explain_code", "parameters": {"code": "这个SQL存储过程", "language": "sql"}}}
+{"input": "看看这段代码是用什么算法写的", "output": {"tool": "explain_code", "parameters": {"code": "这段代码"}}}
+{"input": "帮我解读一下这个二分查找实现", "output": {"tool": "explain_code", "parameters": {"code": "这个二分查找实现"}}}
+{"input": "这个Python脚本是用来做什么的？", "output": {"tool": "explain_code", "parameters": {"code": "这个Python脚本", "language": "python"}}}
+{"input": "解释下这段代码中的闭包", "output": {"tool": "explain_code", "parameters": {"code": "这段代码中的闭包"}}}
+{"input": "这个对象序列化的代码是干什么的", "output": {"tool": "explain_code", "parameters": {"code": "这个对象序列化的代码"}}}
+{"input": "帮我说明一下这个Dockerfile的每行作用", "output": {"tool": "explain_code", "parameters": {"code": "这个Dockerfile", "language": "dockerfile"}}}
+{"input": "这个GraphQL查询是什么意思", "output": {"tool": "explain_code", "parameters": {"code": "这个GraphQL查询", "language": "graphql"}}}
+{"input": "看看这个CSS Flexbox布局是怎么实现的", "output": {"tool": "explain_code", "parameters": {"code": "这个CSS Flexbox布局", "language": "css"}}}
+{"input": "帮我解释下这个Kotlin协程代码", "output": {"tool": "explain_code", "parameters": {"code": "这个Kotlin协程代码", "language": "kotlin"}}}
+{"input": "这段代码里用了什么第三方库？从功能上解释", "output": {"tool": "explain_code", "parameters": {"code": "这段代码"}}}
+{"input": "解释这段Python代码", "output": {"tool": "explain_code", "parameters": {"code": "这段Python代码", "language": "python"}}}
+{"input": "这行JS代码是干什么的", "output": {"tool": "explain_code", "parameters": {"code": "这行JS代码", "language": "javascript"}}}
+{"input": "帮我看看这个函数啥意思", "output": {"tool": "explain_code", "parameters": {"code": "这个函数", "language": ""}}}
+{"input": "能解释一下这个C++代码片段吗", "output": {"tool": "explain_code", "parameters": {"code": "这个C++代码片段", "language": "cpp"}}}
+{"input": "这段代码的逻辑是什么", "output": {"tool": "explain_code", "parameters": {"code": "这段代码", "language": ""}}}
+{"input": "解析一下这个脚本", "output": {"tool": "explain_code", "parameters": {"code": "这个脚本", "language": ""}}}
+{"input": "给我讲讲这段Java代码干了啥", "output": {"tool": "explain_code", "parameters": {"code": "这段Java代码", "language": "java"}}}
+{"input": "这段Python的for循环怎么工作的", "output": {"tool": "explain_code", "parameters": {"code": "这段Python的for循环", "language": "python"}}}
+{"input": "解释下这个SQL查询语句", "output": {"tool": "explain_code", "parameters": {"code": "这个SQL查询语句", "language": "sql"}}}
+{"input": "我出差回来发现这段代码看不懂，帮我解释下", "output": {"tool": "explain_code", "parameters": {"code": "这段代码", "language": ""}}}
+{"input": "诶，这段Ruby代码是干嘛的", "output": {"tool": "explain_code", "parameters": {"code": "这段Ruby代码", "language": "ruby"}}}
+{"input": "帮我分析一下这个递归函数", "output": {"tool": "explain_code", "parameters": {"code": "这个递归函数", "language": ""}}}
+{"input": "这段代码啥意思啊，我看不懂", "output": {"tool": "explain_code", "parameters": {"code": "这段代码", "language": ""}}}
+{"input": "解释一下这段Rust代码的功能", "output": {"tool": "explain_code", "parameters": {"code": "这段Rust代码", "language": "rust"}}}
+{"input": "请说明以下代码的用途：def foo(): pass", "output": {"tool": "explain_code", "parameters": {"code": "def foo(): pass", "language": "python"}}}
+{"input": "帮我看看这个Lambda表达式", "output": {"tool": "explain_code", "parameters": {"code": "这个Lambda表达式", "language": ""}}}
+{"input": "这个数组排序代码是怎么实现的", "output": {"tool": "explain_code", "parameters": {"code": "这个数组排序代码", "language": ""}}}
+{"input": "解释下Go语言的这段并发代码", "output": {"tool": "explain_code", "parameters": {"code": "这段Go语言的并发代码", "language": "go"}}}
+{"input": "这段代码的时间复杂度能分析下吗", "output": {"tool": "explain_code", "parameters": {"code": "这段代码", "language": ""}}}
+{"input": "能不能解释一下这个HTML+CSS的代码块", "output": {"tool": "explain_code", "parameters": {"code": "这个HTML+CSS的代码块", "language": "html"}}}
+{"input": "这个PHP函数是干啥的", "output": {"tool": "explain_code", "parameters": {"code": "这个PHP函数", "language": "php"}}}
+{"input": "我想要知道这段代码每个部分的作用", "output": {"tool": "explain_code", "parameters": {"code": "这段代码", "language": ""}}}
+{"input": "你帮我解释一下这个数据清洗的Python脚本", "output": {"tool": "explain_code", "parameters": {"code": "这个数据清洗的Python脚本", "language": "python"}}}
+{"input": "看看这段Kotlin代码有什么问题？哦不对，解释下功能就行", "output": {"tool": "explain_code", "parameters": {"code": "这段Kotlin代码", "language": "kotlin"}}}
+{"input": "这个shell脚本是在做什么操作", "output": {"tool": "explain_code", "parameters": {"code": "这个shell脚本", "language": "shell"}}}
+{"input": "能给我解析一下这个正则表达式吗", "output": {"tool": "explain_code", "parameters": {"code": "这个正则表达式", "language": ""}}}
+{"input": "这段TypeScript的类型定义是什么意思", "output": {"tool": "explain_code", "parameters": {"code": "这段TypeScript的类型定义", "language": "typescript"}}}
+{"input": "帮我看看这个机器学习的代码", "output": {"tool": "explain_code", "parameters": {"code": "这个机器学习的代码", "language": ""}}}
+{"input": "解释下这个Dockerfile每一行", "output": {"tool": "explain_code", "parameters": {"code": "这个Dockerfile", "language": "dockerfile"}}}
+{"input": "这个C#的LINQ查询咋读", "output": {"tool": "explain_code", "parameters": {"code": "这个C#的LINQ查询", "language": "csharp"}}}
+{"input": "请问这段代码的意图是什么", "output": {"tool": "explain_code", "parameters": {"code": "这段代码", "language": ""}}}
+{"input": "描述一下这个二分查找的实现", "output": {"tool": "explain_code", "parameters": {"code": "这个二分查找的实现", "language": ""}}}
+{"input": "解释一下这段汇编代码", "output": {"tool": "explain_code", "parameters": {"code": "这段汇编代码", "language": "assembly"}}}
+{"input": "帮我解释一下这个数学公式的实现代码", "output": {"tool": "explain_code", "parameters": {"code": "这个数学公式的实现代码", "language": ""}}}
+{"input": "这段代码里有几个函数？顺便解释下每个函数", "output": {"tool": "explain_code", "parameters": {"code": "这段代码", "language": ""}}}
+{"input": "我看不懂这个Swift的闭包，讲讲", "output": {"tool": "explain_code", "parameters": {"code": "这个Swift的闭包", "language": "swift"}}}
+{"input": "解释一下这段代码里的装饰器是干嘛的", "output": {"tool": "explain_code", "parameters": {"code": "这段代码里的装饰器", "language": ""}}}
+{"input": "这个YAML配置文件是用来干什么的", "output": {"tool": "explain_code", "parameters": {"code": "这个YAML配置文件", "language": "yaml"}}}
+{"input": "帮我分析一下这个网页的JavaScript代码", "output": {"tool": "explain_code", "parameters": {"code": "这个网页的JavaScript代码", "language": "javascript"}}}
+{"input": "这段代码的异常处理部分怎么理解", "output": {"tool": "explain_code", "parameters": {"code": "这段代码的异常处理部分", "language": ""}}}
+{"input": "解释下这个用Pandas做数据操作的代码", "output": {"tool": "explain_code", "parameters": {"code": "这个用Pandas做数据操作的代码", "language": "python"}}}
+{"input": "能给我说明一下这个git钩子脚本吗", "output": {"tool": "explain_code", "parameters": {"code": "这个git钩子脚本", "language": "shell"}}}
+{"input": "这个Lua脚本是做什么的", "output": {"tool": "explain_code", "parameters": {"code": "这个Lua脚本", "language": "lua"}}}
+{"input": "帮我看看这个代码片段，顺便把结果算出来", "output": {"tool": "explain_code", "parameters": {"code": "这个代码片段", "language": ""}}}
+{"input": "拜托解释一下这个Python类的继承关系", "output": {"tool": "explain_code", "parameters": {"code": "这个Python类的继承关系", "language": "python"}}}
+{"input": "这段代码里用了哪些设计模式？解释一下", "output": {"tool": "explain_code", "parameters": {"code": "这段代码", "language": ""}}}
+{"input": "这个R语言的统计分析代码咋读", "output": {"tool": "explain_code", "parameters": {"code": "这个R语言的统计分析代码", "language": "r"}}}
+{"input": "解释下这个Android的Activity代码", "output": {"tool": "explain_code", "parameters": {"code": "这个Android的Activity代码", "language": "java"}}}
+{"input": "帮我解读一下这个加密算法的实现", "output": {"tool": "explain_code", "parameters": {"code": "这个加密算法的实现", "language": ""}}}
+{"input": "这个Perl脚本是在处理什么", "output": {"tool": "explain_code", "parameters": {"code": "这个Perl脚本", "language": "perl"}}}
+{"input": "解释一下这段代码：print('hello world')", "output": {"tool": "explain_code", "parameters": {"code": "print('hello world')"}}}
+{"input": "帮我看看这段python代码是干嘛的：def add(a,b): return a+b", "output": {"tool": "explain_code", "parameters": {"code": "def add(a,b): return a+b", "language": "python"}}}
+{"input": "这行代码啥意思：x = [i**2 for i in range(10)]", "output": {"tool": "explain_code", "parameters": {"code": "x = [i**2 for i in range(10)]"}}}
+{"input": "解释一下javascript代码：document.getElementById('btn').addEventListener('click', function(){alert('clicked')})", "output": {"tool": "explain_code", "parameters": {"code": "document.getElementById('btn').addEventListener('click', function(){alert('clicked')})", "language": "javascript"}}}
+{"input": "这段代码是干嘛的：if (a > b) { console.log('a is bigger'); } else { console.log('b is bigger'); }", "output": {"tool": "explain_code", "parameters": {"code": "if (a > b) { console.log('a is bigger'); } else { console.log('b is bigger'); }"}}}
+{"input": "帮我解释下这个SQL：SELECT * FROM users WHERE age > 18", "output": {"tool": "explain_code", "parameters": {"code": "SELECT * FROM users WHERE age > 18", "language": "sql"}}}
+{"input": "这是什么代码：while True: print('loop')", "output": {"tool": "explain_code", "parameters": {"code": "while True: print('loop')"}}}
+{"input": "给我讲讲这段Java代码：public class Hello { public static void main(String[] args) { System.out.println(\"Hello\"); } }", "output": {"tool": "explain_code", "parameters": {"code": "public class Hello { public static void main(String[] args) { System.out.println(\"Hello\"); } }", "language": "java"}}}
+{"input": "这段代码是用来干嘛的：import os; os.listdir('.')", "output": {"tool": "explain_code", "parameters": {"code": "import os; os.listdir('.')"}}}
+{"input": "诶，帮我看看这段ruby代码是什么意思：5.times { puts 'Hello' }", "output": {"tool": "explain_code", "parameters": {"code": "5.times { puts 'Hello' }", "language": "ruby"}}}
+{"input": "我写了个函数，但不太确定它干啥的，解释一下：function fib(n) { if (n <= 1) return n; return fib(n-1) + fib(n-2); }", "output": {"tool": "explain_code", "parameters": {"code": "function fib(n) { if (n <= 1) return n; return fib(n-1) + fib(n-2); }"}}}
+{"input": "解释一下这个C代码的作用：int main() { printf(\"Hello\"); return 0; }", "output": {"tool": "explain_code", "parameters": {"code": "int main() { printf(\"Hello\"); return 0; }", "language": "c"}}}
+{"input": "这行代码是干嘛的：const name = 'Alice'; console.log(`Hello ${name}`);", "output": {"tool": "explain_code", "parameters": {"code": "const name = 'Alice'; console.log(`Hello ${name}`);"}}}
+{"input": "帮我解释下这个正则表达式：/^[a-zA-Z0-9]+$/", "output": {"tool": "explain_code", "parameters": {"code": "/^[a-zA-Z0-9]+$/", "language": "regex"}}}
+{"input": "这段代码啥意思：with open('file.txt', 'r') as f: content = f.read()", "output": {"tool": "explain_code", "parameters": {"code": "with open('file.txt', 'r') as f: content = f.read()"}}}
+{"input": "解释一下这个shell脚本：for i in {1..5}; do echo $i; done", "output": {"tool": "explain_code", "parameters": {"code": "for i in {1..5}; do echo $i; done", "language": "bash"}}}
+{"input": "帮我看看这个代码块是做什么的：try { riskyFunction(); } catch (error) { console.error(error); }", "output": {"tool": "explain_code", "parameters": {"code": "try { riskyFunction(); } catch (error) { console.error(error); }"}}}
+{"input": "我不懂这段代码，给解释下：@app.route('/') def index(): return 'Hello World'", "output": {"tool": "explain_code", "parameters": {"code": "@app.route('/') def index(): return 'Hello World'", "language": "python"}}}
+{"input": "解释下这个lambda表达式：sorted(list, key=lambda x: x[1])", "output": {"tool": "explain_code", "parameters": {"code": "sorted(list, key=lambda x: x[1])"}}}
+{"input": "这段代码是干嘛的：array.map(x => x * 2)", "output": {"tool": "explain_code", "parameters": {"code": "array.map(x => x * 2)"}}}
+{"input": "帮我解释下这个CSS代码：.container { display: flex; justify-content: center; }", "output": {"tool": "explain_code", "parameters": {"code": ".container { display: flex; justify-content: center; }", "language": "css"}}}
+{"input": "这段HTML代码是啥意思：<a href=\"https://example.com\">Click here</a>", "output": {"tool": "explain_code", "parameters": {"code": "<a href=\"https://example.com\">Click here</a>", "language": "html"}}}
+{"input": "解释一下这个Python装饰器：@staticmethod def my_method(): pass", "output": {"tool": "explain_code", "parameters": {"code": "@staticmethod def my_method(): pass", "language": "python"}}}
+{"input": "这个代码片段是做什么的：const fs = require('fs'); fs.readFileSync('data.json')", "output": {"tool": "explain_code", "parameters": {"code": "const fs = require('fs'); fs.readFileSync('data.json')"}}}
+{"input": "帮我看看这段代码有没有什么问题，顺便解释一下：x = 10 / 0", "output": {"tool": "explain_code", "parameters": {"code": "x = 10 / 0"}}}
+{"input": "解释一下这个class：class Dog: def bark(self): print('Woof')", "output": {"tool": "explain_code", "parameters": {"code": "class Dog: def bark(self): print('Woof')", "language": "python"}}}
+{"input": "这段代码是干嘛的：import pandas as pd; df = pd.read_csv('data.csv')", "output": {"tool": "explain_code", "parameters": {"code": "import pandas as pd; df = pd.read_csv('data.csv')"}}}
+{"input": "解释下这个Go代码：func main() { fmt.Println(\"Hello\") }", "output": {"tool": "explain_code", "parameters": {"code": "func main() { fmt.Println(\"Hello\") }", "language": "go"}}}
+{"input": "这个Rust代码是干嘛的：fn main() { println!(\"Hello\"); }", "output": {"tool": "explain_code", "parameters": {"code": "fn main() { println!(\"Hello\"); }", "language": "rust"}}}
+{"input": "帮我解释下这个Kotlin代码：fun main() { println(\"Hello\") }", "output": {"tool": "explain_code", "parameters": {"code": "fun main() { println(\"Hello\") }", "language": "kotlin"}}}
+{"input": "这段代码是干嘛的：SELECT COUNT(*) FROM orders GROUP BY status", "output": {"tool": "explain_code", "parameters": {"code": "SELECT COUNT(*) FROM orders GROUP BY status", "language": "sql"}}}
+{"input": "解释一下这个正则替换：re.sub(r'\\s+', '_', text)", "output": {"tool": "explain_code", "parameters": {"code": "re.sub(r'\\s+', '_', text)", "language": "python"}}}
+{"input": "我不太懂这个code，帮我解释下：let arr = [1,2,3]; let sum = arr.reduce((a,b)=>a+b, 0);", "output": {"tool": "explain_code", "parameters": {"code": "let arr = [1,2,3]; let sum = arr.reduce((a,b)=>a+b, 0);"}}}
+{"input": "能解释一下这个shell管道吗？cat file.txt | grep 'error' | wc -l", "output": {"tool": "explain_code", "parameters": {"code": "cat file.txt | grep 'error' | wc -l", "language": "bash"}}}
+{"input": "这段代码是什么意思：while(scanf(\"%d\",&n)!=EOF){...}", "output": {"tool": "explain_code", "parameters": {"code": "while(scanf(\"%d\",&n)!=EOF){...}", "language": "c"}}}
+{"input": "解释下这个Ruby块：[1,2,3].each { |n| puts n }", "output": {"tool": "explain_code", "parameters": {"code": "[1,2,3].each { |n| puts n }", "language": "ruby"}}}
+{"input": "这个代码是干嘛的：props: { message: String }", "output": {"tool": "explain_code", "parameters": {"code": "props: { message: String }", "language": "vue"}}}
+{"input": "帮我解释下这个JSX代码：<div className='app'>{children}</div>", "output": {"tool": "explain_code", "parameters": {"code": "<div className='app'>{children}</div>", "language": "jsx"}}}
+{"input": "这段代码是啥：from datetime import datetime; now = datetime.now()", "output": {"tool": "explain_code", "parameters": {"code": "from datetime import datetime; now = datetime.now()"}}}
+{"input": "解释下这个TypeScript类型：interface User { name: string; age: number }", "output": {"tool": "explain_code", "parameters": {"code": "interface User { name: string; age: number }", "language": "typescript"}}}
+{"input": "这个代码块是做什么的：import React from 'react'; export default function App() { return <h1>Hello</h1> }", "output": {"tool": "explain_code", "parameters": {"code": "import React from 'react'; export default function App() { return <h1>Hello</h1> }", "language": "javascript"}}}
+{"input": "能帮我解释一下这段代码的逻辑吗？if x > 0: print('positive') elif x == 0: print('zero') else: print('negative')", "output": {"tool": "explain_code", "parameters": {"code": "if x > 0: print('positive') elif x == 0: print('zero') else: print('negative')"}}}
+{"input": "解释下这个异步函数：async function fetchData() { const res = await fetch(url); return res.json(); }", "output": {"tool": "explain_code", "parameters": {"code": "async function fetchData() { const res = await fetch(url); return res.json(); }"}}}
+{"input": "这段代码是干嘛的：$('p').hide(); (来自jQuery)", "output": {"tool": "explain_code", "parameters": {"code": "$('p').hide();", "language": "javascript"}}}
+{"input": "帮我看看这个代码的作用：plt.plot(x, y); plt.show()", "output": {"tool": "explain_code", "parameters": {"code": "plt.plot(x, y); plt.show()", "language": "python"}}}
+{"input": "解释下这个dockerfile：FROM node:14; COPY . /app; CMD [\"node\", \"app.js\"]", "output": {"tool": "explain_code", "parameters": {"code": "FROM node:14; COPY . /app; CMD [\"node\", \"app.js\"]", "language": "dockerfile"}}}
+{"input": "这段代码是干啥的：git commit -m 'fix bug'", "output": {"tool": "explain_code", "parameters": {"code": "git commit -m 'fix bug'", "language": "bash"}}}
+{"input": "解释一下这个正则表达式：/(?<=\\$)\\d+(\\.\\d+)?/", "output": {"tool": "explain_code", "parameters": {"code": "/(?<=\\$)\\d+(\\.\\d+)?/", "language": "regex"}}}
+{"input": "这个代码是干嘛的：@Configuration class AppConfig { @Bean public MyService myService() { return new MyService(); } }", "output": {"tool": "explain_code", "parameters": {"code": "@Configuration class AppConfig { @Bean public MyService myService() { return new MyService(); } }", "language": "java"}}}
+{"input": "帮我解释下这段代码，顺便帮我检查下有没有错误：for i in range(10): print(i", "output": {"tool": "explain_code", "parameters": {"code": "for i in range(10): print(i"}}}
+{"input": "解释一下这段Python代码：print('hello world')", "output": {"tool": "explain_code", "parameters": {"code": "print('hello world')", "language": "python"}}}
+{"input": "帮我看看这段Java代码是干嘛的", "output": {"tool": "explain_code", "parameters": {"code": "public class Hello { public static void main(String[] args) { System.out.println(\"Hello\"); } }", "language": "java"}}}
+{"input": "这段代码是什么意思？for i in range(10): print(i)", "output": {"tool": "explain_code", "parameters": {"code": "for i in range(10): print(i)", "language": "python"}}}
+{"input": "讲讲这段JavaScript代码的功能", "output": {"tool": "explain_code", "parameters": {"code": "document.getElementById('btn').addEventListener('click', function() { alert('clicked'); });", "language": "javascript"}}}
+{"input": "我有一段C++代码，能帮我解释一下吗？", "output": {"tool": "explain_code", "parameters": {"code": "#include <iostream>\nint main() { std::cout << \"Hello\"; return 0; }", "language": "cpp"}}}
+{"input": "这个代码是干啥的？def add(a,b): return a+b", "output": {"tool": "explain_code", "parameters": {"code": "def add(a,b): return a+b", "language": "python"}}}
+{"input": "帮我解析一下这个SQL查询：SELECT * FROM users WHERE age > 18", "output": {"tool": "explain_code", "parameters": {"code": "SELECT * FROM users WHERE age > 18", "language": "sql"}}}
+{"input": "这个是啥意思？const x = 5;", "output": {"tool": "explain_code", "parameters": {"code": "const x = 5;", "language": "javascript"}}}
+{"input": "解释一下这段代码的逻辑", "output": {"tool": "explain_code", "parameters": {"code": "if (a > b) { return a; } else { return b; }", "language": "javascript"}}}
+{"input": "诶，帮我看看这个Python代码是干嘛的", "output": {"tool": "explain_code", "parameters": {"code": "import os\nprint(os.getcwd())", "language": "python"}}}
+{"input": "这段代码有什么作用？", "output": {"tool": "explain_code", "parameters": {"code": "while True: print('loop')", "language": "python"}}}
+{"input": "能解释一下这个函数吗？def Fibonacci(n): if n<=1: return n else: return Fibonacci(n-1)+Fibonacci(n-2)", "output": {"tool": "explain_code", "parameters": {"code": "def Fibonacci(n): if n<=1: return n else: return Fibonacci(n-1)+Fibonacci(n-2)", "language": "python"}}}
+{"input": "帮忙解释这段代码，我写的", "output": {"tool": "explain_code", "parameters": {"code": "let arr = [1,2,3]; arr.forEach(x => console.log(x));", "language": "javascript"}}}
+{"input": "这个代码块是干什么用的？", "output": {"tool": "explain_code", "parameters": {"code": "<div>Hello</div>", "language": "html"}}}
+{"input": "解释一下这段bash脚本的功能", "output": {"tool": "explain_code", "parameters": {"code": "#!/bin/bash\necho 'Hello'", "language": "bash"}}}
+{"input": "这段R代码是什么意思？", "output": {"tool": "explain_code", "parameters": {"code": "x <- c(1,2,3); mean(x)", "language": "r"}}}
+{"input": "看看这行代码是干嘛的：printf(\"hello\");", "output": {"tool": "explain_code", "parameters": {"code": "printf(\"hello\");", "language": "c"}}}
+{"input": "帮我理解下这个递归函数", "output": {"tool": "explain_code", "parameters": {"code": "def factorial(n): return 1 if n==0 else n*factorial(n-1)", "language": "python"}}}
+{"input": "能解释一下这段代码吗？它是用Go写的", "output": {"tool": "explain_code", "parameters": {"code": "package main\nimport \"fmt\"\nfunc main() { fmt.Println(\"Hello\") }", "language": "go"}}}
+{"input": "这个lambda表达式是什么意思？", "output": {"tool": "explain_code", "parameters": {"code": "lambda x: x*2", "language": "python"}}}
+{"input": "解释这段HTML代码", "output": {"tool": "explain_code", "parameters": {"code": "<!DOCTYPE html><html><body><h1>Hello</h1></body></html>", "language": "html"}}}
+{"input": "这段代码是干嘛的？我忘了", "output": {"tool": "explain_code", "parameters": {"code": "int i = 0; while(i<10) { i++; }", "language": "java"}}}
+{"input": "帮我分析一下这个CSS代码的效果", "output": {"tool": "explain_code", "parameters": {"code": ".box { color: red; font-size: 20px; }", "language": "css"}}}
+{"input": "这个正则表达式是什么意思？", "output": {"tool": "explain_code", "parameters": {"code": "^[a-zA-Z0-9]+$", "language": "regex"}}}
+{"input": "解释一下这条指令：git commit -m \"message\"", "output": {"tool": "explain_code", "parameters": {"code": "git commit -m \"message\"", "language": "bash"}}}
+{"input": "这段代码的功能是什么？", "output": {"tool": "explain_code", "parameters": {"code": "data = pd.read_csv('file.csv')", "language": "python"}}}
+{"input": "帮我解释一下这个Python的一行代码", "output": {"tool": "explain_code", "parameters": {"code": "sum([x**2 for x in range(10)])", "language": "python"}}}
+{"input": "这段Swift代码是什么意思？", "output": {"tool": "explain_code", "parameters": {"code": "let name = \"World\"; print(\"Hello \\(name)\")", "language": "swift"}}}
+{"input": "能解析一下这个Kotlin代码吗？", "output": {"tool": "explain_code", "parameters": {"code": "fun main() { println(\"Hello\") }", "language": "kotlin"}}}
+{"input": "看看这段代码，是做什么用的？", "output": {"tool": "explain_code", "parameters": {"code": "class MyClass:\n    def __init__(self):\n        self.x = 0", "language": "python"}}}
+{"input": "解释这段PHP代码", "output": {"tool": "explain_code", "parameters": {"code": "<?php echo 'Hello'; ?>", "language": "php"}}}
+{"input": "这段代码有bug吗？你帮我解释一下它的意图", "output": {"tool": "explain_code", "parameters": {"code": "def divide(a,b): return a/b", "language": "python"}}}
+{"input": "我自学编程，能帮我解释这行代码吗？", "output": {"tool": "explain_code", "parameters": {"code": "cout << \"Hello\" << endl;", "language": "cpp"}}}
+{"input": "这个代码片段的作用？", "output": {"tool": "explain_code", "parameters": {"code": "String str = \"Hello\"; System.out.println(str.length());", "language": "java"}}}
+{"input": "解释一下这个数组方法", "output": {"tool": "explain_code", "parameters": {"code": "arr.map(x => x * 2)", "language": "javascript"}}}
+{"input": "这段代码是干什么的？看起来像是排序", "output": {"tool": "explain_code", "parameters": {"code": "def bubble_sort(arr):\n    n = len(arr)\n    for i in range(n):\n        for j in range(0, n-i-1):\n            if arr[j] > arr[j+1]:\n                arr[j], arr[j+1] = arr[j+1], arr[j]", "language": "python"}}}
+{"input": "解释一下这个TypeScript类型定义", "output": {"tool": "explain_code", "parameters": {"code": "interface Person { name: string; age: number; }", "language": "typescript"}}}
+{"input": "能帮我看看这段代码的逻辑吗？", "output": {"tool": "explain_code", "parameters": {"code": "if (x % 2 == 0) { console.log('even'); } else { console.log('odd'); }", "language": "javascript"}}}
+{"input": "这段代码是什么意思？是用Ruby写的", "output": {"tool": "explain_code", "parameters": {"code": "def hello\n  puts \"Hello\"\nend", "language": "ruby"}}}
+{"input": "解释一下这个配置文件的内容", "output": {"tool": "explain_code", "parameters": {"code": "server {\n    listen 80;\n    server_name example.com;\n}", "language": "nginx"}}}
+{"input": "这个Dockerfile的每一行是干嘛的？", "output": {"tool": "explain_code", "parameters": {"code": "FROM python:3.9\nCOPY . /app\nRUN pip install -r requirements.txt\nCMD [\"python\", \"app.py\"]", "language": "dockerfile"}}}
+{"input": "解释一下这个YAML配置", "output": {"tool": "explain_code", "parameters": {"code": "version: '3'\nservices:\n  web:\n    image: nginx", "language": "yaml"}}}
+{"input": "这段代码的功能我有点模糊，帮我解释清楚", "output": {"tool": "explain_code", "parameters": {"code": "with open('file.txt', 'r') as f:\n    content = f.read()", "language": "python"}}}
+{"input": "帮我解释一下这个Shell脚本", "output": {"tool": "explain_code", "parameters": {"code": "for file in *.txt; do\n    echo $file\ndone", "language": "bash"}}}
+{"input": "这个代码片段是做什么的？像是处理异常", "output": {"tool": "explain_code", "parameters": {"code": "try:\n    result = 10 / 0\nexcept ZeroDivisionError:\n    print('Cannot divide by zero')", "language": "python"}}}
+{"input": "能解释一下这段汇编代码吗？", "output": {"tool": "explain_code", "parameters": {"code": "mov eax, 1\nint 0x80", "language": "assembly"}}}
+{"input": "这个是JavaScript的箭头函数，解释一下", "output": {"tool": "explain_code", "parameters": {"code": "const add = (a, b) => a + b;", "language": "javascript"}}}
+{"input": "解释一下这个SQL的JOIN语句", "output": {"tool": "explain_code", "parameters": {"code": "SELECT * FROM orders JOIN customers ON orders.customer_id = customers.id", "language": "sql"}}}
+{"input": "帮我看看这段代码，我不确定它的效果", "output": {"tool": "explain_code", "parameters": {"code": "div:nth-child(2) { background: blue; }", "language": "css"}}}
+{"input": "能解析一下这个Python的装饰器吗？", "output": {"tool": "explain_code", "parameters": {"code": "@staticmethod\ndef my_method(): pass", "language": "python"}}}

@@ -1,0 +1,200 @@
+{"input": "搜索最新的科技新闻", "output": {"tool": "news_search", "parameters": {"query": "科技"}}}
+{"input": "有什么关于人工智能的新消息", "output": {"tool": "news_search", "parameters": {"query": "人工智能"}}}
+{"input": "帮我找找最近的体育新闻", "output": {"tool": "news_search", "parameters": {"query": "体育"}}}
+{"input": "搜一下苹果公司的新闻", "output": {"tool": "news_search", "parameters": {"query": "苹果公司"}}}
+{"input": "今天有什么大新闻", "output": {"tool": "news_search", "parameters": {"query": "今日热点"}}}
+{"input": "想看关于比特币的最新报道", "output": {"tool": "news_search", "parameters": {"query": "比特币"}}}
+{"input": "查一下最近的政治新闻", "output": {"tool": "news_search", "parameters": {"query": "政治"}}}
+{"input": "我关注新能源汽车，有最新消息吗", "output": {"tool": "news_search", "parameters": {"query": "新能源汽车"}}}
+{"input": "找找英国脱欧的最新进展", "output": {"tool": "news_search", "parameters": {"query": "英国脱欧"}}}
+{"input": "搜一下华为的最新动态", "output": {"tool": "news_search", "parameters": {"query": "华为"}}}
+{"input": "给我看看今天的娱乐新闻", "output": {"tool": "news_search", "parameters": {"query": "娱乐"}}}
+{"input": "最近有没有关于火星探测的新闻", "output": {"tool": "news_search", "parameters": {"query": "火星探测"}}}
+{"input": "找一下新冠疫情的最新消息", "output": {"tool": "news_search", "parameters": {"query": "新冠疫情"}}}
+{"input": "搜一下2024年诺贝尔奖得主相关新闻", "output": {"tool": "news_search", "parameters": {"query": "2024诺贝尔奖"}}}
+{"input": "能帮我搜搜特斯拉股价的新闻吗", "output": {"tool": "news_search", "parameters": {"query": "特斯拉股价"}}}
+{"input": "看看NBA季后赛有什么新闻", "output": {"tool": "news_search", "parameters": {"query": "NBA季后赛"}}}
+{"input": "我想知道最近关于气候变化的报道", "output": {"tool": "news_search", "parameters": {"query": "气候变化"}}}
+{"input": "查一下美联储加息的新闻", "output": {"tool": "news_search", "parameters": {"query": "美联储加息"}}}
+{"input": "找找最近关于5G的新闻", "output": {"tool": "news_search", "parameters": {"query": "5G"}}}
+{"input": "搜一下日本地震的最新情况", "output": {"tool": "news_search", "parameters": {"query": "日本地震"}}}
+{"input": "有没有关于元宇宙的新文章", "output": {"tool": "news_search", "parameters": {"query": "元宇宙"}}}
+{"input": "帮我看看今天微博热搜前十有哪些", "output": {"tool": "news_search", "parameters": {"query": "微博热搜"}}}
+{"input": "搜搜关于芯片短缺的新闻", "output": {"tool": "news_search", "parameters": {"query": "芯片短缺"}}}
+{"input": "最近有什么好玩的游戏新闻", "output": {"tool": "news_search", "parameters": {"query": "游戏"}}}
+{"input": "找一下俄乌冲突的最新战况", "output": {"tool": "news_search", "parameters": {"query": "俄乌冲突"}}}
+{"input": "我想看关于SpaceX的新闻", "output": {"tool": "news_search", "parameters": {"query": "SpaceX"}}}
+{"input": "查查最近有没有关于疫苗研发的新闻", "output": {"tool": "news_search", "parameters": {"query": "疫苗研发"}}}
+{"input": "搜一搜人工智能在医疗领域的应用新闻", "output": {"tool": "news_search", "parameters": {"query": "人工智能医疗"}}}
+{"input": "帮我找找关于中国GDP的报道", "output": {"tool": "news_search", "parameters": {"query": "中国GDP"}}}
+{"input": "最近有什么关于加密货币的新闻", "output": {"tool": "news_search", "parameters": {"query": "加密货币"}}}
+{"input": "搜一下巴黎奥运会的筹备新闻", "output": {"tool": "news_search", "parameters": {"query": "巴黎奥运会"}}}
+{"input": "看看今天有什么科技圈的大事", "output": {"tool": "news_search", "parameters": {"query": "科技圈"}}}
+{"input": "帮我查查关于特斯拉的新闻", "output": {"tool": "news_search", "parameters": {"query": "特斯拉"}}}
+{"input": "找一下关于台风的实时新闻", "output": {"tool": "news_search", "parameters": {"query": "台风"}}}
+{"input": "搜搜关于苹果iPhone 16的新闻", "output": {"tool": "news_search", "parameters": {"query": "iPhone 16"}}}
+{"input": "我想看看最近关于李云迪的新闻", "output": {"tool": "news_search", "parameters": {"query": "李云迪"}}}
+{"input": "搜一下关于教育改革的最新报道", "output": {"tool": "news_search", "parameters": {"query": "教育改革"}}}
+{"input": "帮我找找关于芯片制裁的新闻", "output": {"tool": "news_search", "parameters": {"query": "芯片制裁"}}}
+{"input": "最近有没有什么关于南极冰川融化的新闻", "output": {"tool": "news_search", "parameters": {"query": "南极冰川融化"}}}
+{"input": "搜一下关于ChatGPT的最新动态", "output": {"tool": "news_search", "parameters": {"query": "ChatGPT"}}}
+{"input": "我想知道关于华为Mate60的新闻", "output": {"tool": "news_search", "parameters": {"query": "华为Mate60"}}}
+{"input": "帮我搜搜最近关于比特币暴涨的新闻", "output": {"tool": "news_search", "parameters": {"query": "比特币暴涨"}}}
+{"input": "看看有没有关于中东局势的新闻", "output": {"tool": "news_search", "parameters": {"query": "中东局势"}}}
+{"input": "找一下关于新冠后遗症的研究新闻", "output": {"tool": "news_search", "parameters": {"query": "新冠后遗症"}}}
+{"input": "搜一下关于房价的最新新闻", "output": {"tool": "news_search", "parameters": {"query": "房价"}}}
+{"input": "我想了解关于华为鸿蒙系统的新闻", "output": {"tool": "news_search", "parameters": {"query": "华为鸿蒙"}}}
+{"input": "帮我找找关于中国空间站的新闻", "output": {"tool": "news_search", "parameters": {"query": "中国空间站"}}}
+{"input": "最近有没有关于量子计算的突破性新闻", "output": {"tool": "news_search", "parameters": {"query": "量子计算"}}}
+{"input": "搜一下关于环保的新闻，比如碳排放", "output": {"tool": "news_search", "parameters": {"query": "环保 碳排放"}}}
+{"input": "我想看来自BBC的新闻，关于气候的", "output": {"tool": "news_search", "parameters": {"query": "气候", "source": "BBC"}}}
+{"input": "帮我搜一下CNN上关于美国的新闻", "output": {"tool": "news_search", "parameters": {"query": "美国", "source": "CNN"}}}
+{"input": "最近有什么新闻", "output": {"tool": "news_search", "parameters": {"query": "最新新闻"}}}
+{"input": "帮我搜搜今天的科技新闻", "output": {"tool": "news_search", "parameters": {"query": "科技新闻"}}}
+{"input": "看看比特币新闻", "output": {"tool": "news_search", "parameters": {"query": "比特币"}}}
+{"input": "有啥娱乐新闻吗", "output": {"tool": "news_search", "parameters": {"query": "娱乐新闻"}}}
+{"input": "搜一下特朗普的最新消息", "output": {"tool": "news_search", "parameters": {"query": "特朗普"}}}
+{"input": "我想知道最近关于AI的新闻", "output": {"tool": "news_search", "parameters": {"query": "AI"}}}
+{"input": "帮我查查美国的新闻", "output": {"tool": "news_search", "parameters": {"query": "美国新闻"}}}
+{"input": "搜索今天的热点新闻", "output": {"tool": "news_search", "parameters": {"query": "热点新闻"}}}
+{"input": "有关于新冠疫情的最新报道吗", "output": {"tool": "news_search", "parameters": {"query": "新冠疫情"}}}
+{"input": "查一下华为的最新动态", "output": {"tool": "news_search", "parameters": {"query": "华为"}}}
+{"input": "搜一下体育新闻", "output": {"tool": "news_search", "parameters": {"query": "体育新闻"}}}
+{"input": "给我看看股票市场的新闻", "output": {"tool": "news_search", "parameters": {"query": "股票市场"}}}
+{"input": "最近出了什么大事", "output": {"tool": "news_search", "parameters": {"query": "最新新闻"}}}
+{"input": "帮我查查刘德华的新闻", "output": {"tool": "news_search", "parameters": {"query": "刘德华"}}}
+{"input": "今天有啥头条", "output": {"tool": "news_search", "parameters": {"query": "头条新闻"}}}
+{"input": "我想搜索关于电动汽车的新闻", "output": {"tool": "news_search", "parameters": {"query": "电动汽车"}}}
+{"input": "看看俄乌冲突的最新进展", "output": {"tool": "news_search", "parameters": {"query": "俄乌冲突"}}}
+{"input": "搜一下苹果发布会的消息", "output": {"tool": "news_search", "parameters": {"query": "苹果发布会"}}}
+{"input": "查查关于减肥的最新研究新闻", "output": {"tool": "news_search", "parameters": {"query": "减肥研究"}}}
+{"input": "有没有关于天气的新闻", "output": {"tool": "news_search", "parameters": {"query": "天气新闻"}}}
+{"input": "帮我搜搜足球比赛的新闻", "output": {"tool": "news_search", "parameters": {"query": "足球"}}}
+{"input": "我要看财经新闻", "output": {"tool": "news_search", "parameters": {"query": "财经新闻"}}}
+{"input": "搜索一下东京奥运会的新闻", "output": {"tool": "news_search", "parameters": {"query": "东京奥运会"}}}
+{"input": "最近关于马斯克有什么新闻", "output": {"tool": "news_search", "parameters": {"query": "马斯克"}}}
+{"input": "帮我查查杭州最近的新闻", "output": {"tool": "news_search", "parameters": {"query": "杭州新闻"}}}
+{"input": "搜一下国际新闻", "output": {"tool": "news_search", "parameters": {"query": "国际新闻"}}}
+{"input": "看看娱乐圈八卦新闻", "output": {"tool": "news_search", "parameters": {"query": "娱乐八卦"}}}
+{"input": "帮我搜一下5G的最新动态", "output": {"tool": "news_search", "parameters": {"query": "5G"}}}
+{"input": "搜索关于气候变化的最新报道", "output": {"tool": "news_search", "parameters": {"query": "气候变化"}}}
+{"input": "查查最近的地震新闻", "output": {"tool": "news_search", "parameters": {"query": "地震新闻"}}}
+{"input": "搜一下游戏行业的新闻", "output": {"tool": "news_search", "parameters": {"query": "游戏行业"}}}
+{"input": "我想知道英国脱欧的最新情况", "output": {"tool": "news_search", "parameters": {"query": "英国脱欧"}}}
+{"input": "帮我搜一下关于大熊猫的新闻", "output": {"tool": "news_search", "parameters": {"query": "大熊猫"}}}
+{"input": "看看新能源汽车的新闻", "output": {"tool": "news_search", "parameters": {"query": "新能源汽车"}}}
+{"input": "搜索癌症治疗突破的新闻", "output": {"tool": "news_search", "parameters": {"query": "癌症治疗突破"}}}
+{"input": "查查今天有哪些科技公司新闻", "output": {"tool": "news_search", "parameters": {"query": "科技公司"}}}
+{"input": "最近有啥关于任天堂的新闻", "output": {"tool": "news_search", "parameters": {"query": "任天堂"}}}
+{"input": "帮我搜一下关于航空旅行的新闻", "output": {"tool": "news_search", "parameters": {"query": "航空旅行"}}}
+{"input": "搜一下新冠病毒变种的新闻", "output": {"tool": "news_search", "parameters": {"query": "新冠病毒变种"}}}
+{"input": "我想查查中国航天的最新消息", "output": {"tool": "news_search", "parameters": {"query": "中国航天"}}}
+{"input": "最近有没有关于猪肉价格的新闻", "output": {"tool": "news_search", "parameters": {"query": "猪肉价格"}}}
+{"input": "帮我查查关于火星探测的新闻", "output": {"tool": "news_search", "parameters": {"query": "火星探测"}}}
+{"input": "搜索一下时装周的新闻", "output": {"tool": "news_search", "parameters": {"query": "时装周"}}}
+{"input": "看看关于深海探索的最新新闻", "output": {"tool": "news_search", "parameters": {"query": "深海探索"}}}
+{"input": "查查关于区块链的新闻", "output": {"tool": "news_search", "parameters": {"query": "区块链"}}}
+{"input": "搜一下教育改革的最新动态", "output": {"tool": "news_search", "parameters": {"query": "教育改革"}}}
+{"input": "帮我搜搜关于火星人的新闻（如果有的话）", "output": {"tool": "news_search", "parameters": {"query": "火星人"}}}
+{"input": "我想知道伦敦的新闻，从BBC来源", "output": {"tool": "news_search", "parameters": {"query": "伦敦", "source": "BBC"}}}
+{"input": "帮我找一下关于世界杯的新闻，来源是CNN", "output": {"tool": "news_search", "parameters": {"query": "世界杯", "source": "CNN"}}}
+{"input": "搜一下中国的新闻，特别是人民日报的", "output": {"tool": "news_search", "parameters": {"query": "中国", "source": "人民日报"}}}
+{"input": "最近有什么新闻", "output": {"tool": "news_search", "parameters": {"query": "新闻"}}}
+{"input": "帮我搜一下关于特斯拉的最新消息", "output": {"tool": "news_search", "parameters": {"query": "特斯拉"}}}
+{"input": "有没有关于AI的新闻", "output": {"tool": "news_search", "parameters": {"query": "AI"}}}
+{"input": "搜新闻：苹果公司", "output": {"tool": "news_search", "parameters": {"query": "苹果公司"}}}
+{"input": "今天有什么科技新闻", "output": {"tool": "news_search", "parameters": {"query": "科技"}}}
+{"input": "我想看有关气候变化的最新报道", "output": {"tool": "news_search", "parameters": {"query": "气候变化"}}}
+{"input": "查一下比特币最近的消息", "output": {"tool": "news_search", "parameters": {"query": "比特币"}}}
+{"input": "最近中国有什么大新闻", "output": {"tool": "news_search", "parameters": {"query": "中国"}}}
+{"input": "给我看看世界杯的新闻", "output": {"tool": "news_search", "parameters": {"query": "世界杯"}}}
+{"input": "你能找一下新冠疫情的最新动态吗", "output": {"tool": "news_search", "parameters": {"query": "新冠疫情"}}}
+{"input": "搜一搜关于华为的新闻", "output": {"tool": "news_search", "parameters": {"query": "华为"}}}
+{"input": "最近有什么娱乐新闻", "output": {"tool": "news_search", "parameters": {"query": "娱乐"}}}
+{"input": "查一下美联储加息的新闻", "output": {"tool": "news_search", "parameters": {"query": "美联储加息"}}}
+{"input": "我想了解俄乌战争的最新进展", "output": {"tool": "news_search", "parameters": {"query": "俄乌战争"}}}
+{"input": "帮我搜索一下spacex的新闻", "output": {"tool": "news_search", "parameters": {"query": "SpaceX"}}}
+{"input": "有什么关于东京奥运会的新闻", "output": {"tool": "news_search", "parameters": {"query": "东京奥运会"}}}
+{"input": "搜一下今天的热点新闻", "output": {"tool": "news_search", "parameters": {"query": "热点"}}}
+{"input": "给我找一篇关于芯片短缺的文章", "output": {"tool": "news_search", "parameters": {"query": "芯片短缺"}}}
+{"input": "最近的气候大会有什么新闻", "output": {"tool": "news_search", "parameters": {"query": "气候大会"}}}
+{"input": "我想看关于元宇宙的新闻", "output": {"tool": "news_search", "parameters": {"query": "元宇宙"}}}
+{"input": "查一下NBA最新的消息", "output": {"tool": "news_search", "parameters": {"query": "NBA"}}}
+{"input": "搜新闻，关键词：疫苗", "output": {"tool": "news_search", "parameters": {"query": "疫苗"}}}
+{"input": "有没有关于马斯克的新闻", "output": {"tool": "news_search", "parameters": {"query": "马斯克"}}}
+{"input": "帮我看看日本地震的新闻", "output": {"tool": "news_search", "parameters": {"query": "日本地震"}}}
+{"input": "最近有什么经济新闻", "output": {"tool": "news_search", "parameters": {"query": "经济"}}}
+{"input": "搜索关于新冠特效药的消息", "output": {"tool": "news_search", "parameters": {"query": "新冠特效药"}}}
+{"input": "我想知道5G方面的新闻", "output": {"tool": "news_search", "parameters": {"query": "5G"}}}
+{"input": "帮我查一下高考的最新资讯", "output": {"tool": "news_search", "parameters": {"query": "高考"}}}
+{"input": "有没有关于阿里巴巴的新闻", "output": {"tool": "news_search", "parameters": {"query": "阿里巴巴"}}}
+{"input": "搜一下娱乐圈的最新八卦", "output": {"tool": "news_search", "parameters": {"query": "娱乐圈"}}}
+{"input": "最近有什么体育新闻", "output": {"tool": "news_search", "parameters": {"query": "体育"}}}
+{"input": "给我看看关于特朗普的新闻", "output": {"tool": "news_search", "parameters": {"query": "特朗普"}}}
+{"input": "我想查一下养老金政策的新闻", "output": {"tool": "news_search", "parameters": {"query": "养老金政策"}}}
+{"input": "帮我搜一下今天的天文新闻", "output": {"tool": "news_search", "parameters": {"query": "天文"}}}
+{"input": "有没有关于机器人技术的新闻", "output": {"tool": "news_search", "parameters": {"query": "机器人技术"}}}
+{"input": "查一下油价调整的最新消息", "output": {"tool": "news_search", "parameters": {"query": "油价调整"}}}
+{"input": "搜新闻：新能源汽车", "output": {"tool": "news_search", "parameters": {"query": "新能源汽车"}}}
+{"input": "最近有什么关于中国的新闻", "output": {"tool": "news_search", "parameters": {"query": "中国"}}}
+{"input": "我想看关于人工智能的深度报道", "output": {"tool": "news_search", "parameters": {"query": "人工智能"}}}
+{"input": "帮我找找关于台风的最新消息", "output": {"tool": "news_search", "parameters": {"query": "台风"}}}
+{"input": "我要搜索关于COVID的新闻，注意是新闻不是一般搜索", "output": {"tool": "news_search", "parameters": {"query": "COVID"}}}
+{"input": "帮我搜一下量子计算的最新进展", "output": {"tool": "news_search", "parameters": {"query": "量子计算"}}}
+{"input": "帮我找找关于2025年经济预测的新闻", "output": {"tool": "news_search", "parameters": {"query": "2025年经济预测"}}}
+{"input": "搜一下中国空间站的新闻", "output": {"tool": "news_search", "parameters": {"query": "中国空间站"}}}
+{"input": "有没有关于华为上市的新闻", "output": {"tool": "news_search", "parameters": {"query": "华为上市"}}}
+{"input": "我想知道最近有什么关于特斯拉的负面新闻", "output": {"tool": "news_search", "parameters": {"query": "特斯拉 负面"}}}
+{"input": "最近有什么新闻", "output": {"tool": "news_search", "parameters": {"query": "最新新闻", "source": null}}}
+{"input": "搜一下今天的科技新闻", "output": {"tool": "news_search", "parameters": {"query": "科技新闻", "source": null}}}
+{"input": "帮我查查最近苹果公司的新闻", "output": {"tool": "news_search", "parameters": {"query": "苹果公司", "source": null}}}
+{"input": "有没有关于AI的最新消息", "output": {"tool": "news_search", "parameters": {"query": "AI", "source": null}}}
+{"input": "俄乌战争最新进展", "output": {"tool": "news_search", "parameters": {"query": "俄乌战争", "source": null}}}
+{"input": "今天有什么热点新闻吗", "output": {"tool": "news_search", "parameters": {"query": "热点新闻", "source": null}}}
+{"input": "搜一下特朗普相关的新闻", "output": {"tool": "news_search", "parameters": {"query": "特朗普", "source": null}}}
+{"input": "我想看财经新闻", "output": {"tool": "news_search", "parameters": {"query": "财经新闻", "source": null}}}
+{"input": "查一下最近的体育新闻", "output": {"tool": "news_search", "parameters": {"query": "体育新闻", "source": null}}}
+{"input": "找找关于特斯拉的新闻", "output": {"tool": "news_search", "parameters": {"query": "特斯拉", "source": null}}}
+{"input": "帮我搜下娱乐圈八卦", "output": {"tool": "news_search", "parameters": {"query": "娱乐圈八卦", "source": null}}}
+{"input": "看一下今天人民日报的新闻", "output": {"tool": "news_search", "parameters": {"query": "人民日报", "source": null}}}
+{"input": "最近有什么关于华为的消息", "output": {"tool": "news_search", "parameters": {"query": "华为", "source": null}}}
+{"input": "搜一下中国的航天新闻", "output": {"tool": "news_search", "parameters": {"query": "中国航天", "source": null}}}
+{"input": "帮我查查比特币的最新价格新闻", "output": {"tool": "news_search", "parameters": {"query": "比特币价格", "source": null}}}
+{"input": "最近有哪些关于气候变化的新闻", "output": {"tool": "news_search", "parameters": {"query": "气候变化", "source": null}}}
+{"input": "搜一下日本地震的最新消息", "output": {"tool": "news_search", "parameters": {"query": "日本地震", "source": null}}}
+{"input": "查查关于疫苗的最新新闻", "output": {"tool": "news_search", "parameters": {"query": "疫苗", "source": null}}}
+{"input": "有没有关于区块链的新闻", "output": {"tool": "news_search", "parameters": {"query": "区块链", "source": null}}}
+{"input": "找找最近的电影票房新闻", "output": {"tool": "news_search", "parameters": {"query": "电影票房", "source": null}}}
+{"input": "我想知道今天NBA的新闻", "output": {"tool": "news_search", "parameters": {"query": "NBA", "source": null}}}
+{"input": "搜一下关于元宇宙的新闻", "output": {"tool": "news_search", "parameters": {"query": "元宇宙", "source": null}}}
+{"input": "帮我找找新冠疫情的新闻", "output": {"tool": "news_search", "parameters": {"query": "新冠疫情", "source": null}}}
+{"input": "最近有没有什么好新闻推荐", "output": {"tool": "news_search", "parameters": {"query": "推荐新闻", "source": null}}}
+{"input": "搜一下抖音上的热门新闻", "output": {"tool": "news_search", "parameters": {"query": "抖音热门新闻", "source": null}}}
+{"input": "帮我看看今天有哪些国际新闻", "output": {"tool": "news_search", "parameters": {"query": "国际新闻", "source": null}}}
+{"input": "查一下关于芯片的新闻", "output": {"tool": "news_search", "parameters": {"query": "芯片", "source": null}}}
+{"input": "最近房地产有什么新闻", "output": {"tool": "news_search", "parameters": {"query": "房地产", "source": null}}}
+{"input": "搜一下关于拜登的新闻", "output": {"tool": "news_search", "parameters": {"query": "拜登", "source": null}}}
+{"input": "有没有关于5G的最新消息", "output": {"tool": "news_search", "parameters": {"query": "5G", "source": null}}}
+{"input": "我想看今天的娱乐新闻", "output": {"tool": "news_search", "parameters": {"query": "娱乐新闻", "source": null}}}
+{"input": "帮我搜下关于嫦娥五号的新闻", "output": {"tool": "news_search", "parameters": {"query": "嫦娥五号", "source": null}}}
+{"input": "查查关于新能源车的新闻", "output": {"tool": "news_search", "parameters": {"query": "新能源车", "source": null}}}
+{"input": "最近有什么关于疫情的新闻吗", "output": {"tool": "news_search", "parameters": {"query": "疫情", "source": null}}}
+{"input": "搜一下关于SpaceX的新闻", "output": {"tool": "news_search", "parameters": {"query": "SpaceX", "source": null}}}
+{"input": "帮我找找关于双十一的新闻", "output": {"tool": "news_search", "parameters": {"query": "双十一", "source": null}}}
+{"input": "查查最近的足球新闻", "output": {"tool": "news_search", "parameters": {"query": "足球新闻", "source": null}}}
+{"input": "有没有关于人工智能的新闻", "output": {"tool": "news_search", "parameters": {"query": "人工智能", "source": null}}}
+{"input": "搜一下关于央行降息的最新消息", "output": {"tool": "news_search", "parameters": {"query": "央行降息", "source": null}}}
+{"input": "我想看看关于反垄断的新闻", "output": {"tool": "news_search", "parameters": {"query": "反垄断", "source": null}}}
+{"input": "帮我搜下关于高考的新闻", "output": {"tool": "news_search", "parameters": {"query": "高考", "source": null}}}
+{"input": "查查关于苹果发布会的新闻", "output": {"tool": "news_search", "parameters": {"query": "苹果发布会", "source": null}}}
+{"input": "最近有什么关于元宇宙的新闻", "output": {"tool": "news_search", "parameters": {"query": "元宇宙新闻", "source": null}}}
+{"input": "搜一下关于中俄关系的新闻", "output": {"tool": "news_search", "parameters": {"query": "中俄关系", "source": null}}}
+{"input": "我想看关于环保的新闻", "output": {"tool": "news_search", "parameters": {"query": "环保新闻", "source": null}}}
+{"input": "帮我找找关于特斯拉股价的新闻", "output": {"tool": "news_search", "parameters": {"query": "特斯拉股价", "source": null}}}
+{"input": "查查关于英伟达的新闻", "output": {"tool": "news_search", "parameters": {"query": "英伟达", "source": null}}}
+{"input": "最近有哪些关于减肥的新闻", "output": {"tool": "news_search", "parameters": {"query": "减肥", "source": null}}}
+{"input": "搜一下关于数字货币的新闻", "output": {"tool": "news_search", "parameters": {"query": "数字货币", "source": null}}}
+{"input": "帮我查查关于旅游的新闻", "output": {"tool": "news_search", "parameters": {"query": "旅游新闻", "source": null}}}
+{"input": "最近有什么科技新闻", "output": {"tool": "news_search", "parameters": {"query": "科技新闻"}}}
+{"input": "诶帮我搜下今天的国际新闻呗，有没有啥大事", "output": {"tool": "news_search", "parameters": {"query": "国际新闻"}}}
+{"input": "我下周要去日本，先搜一下最近的日本旅游新闻，顺便看看汇率", "output": {"tool": "news_search", "parameters": {"query": "日本旅游新闻"}}}

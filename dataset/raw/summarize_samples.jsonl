@@ -1,0 +1,200 @@
+{"input": "帮我总结这段文字", "output": {"tool": "summarize", "parameters": {"text": "这段文字"}}}
+{"input": "把这篇报道的核心内容浓缩一下", "output": {"tool": "summarize", "parameters": {"text": "这篇报道"}}}
+{"input": "生成一下这篇论文的摘要，不超过100字", "output": {"tool": "summarize", "parameters": {"text": "这篇论文", "max_length": 100}}}
+{"input": "能给我个摘要吗？就这段话", "output": {"tool": "summarize", "parameters": {"text": "这段话"}}}
+{"input": "总结一下这个文档，要简洁", "output": {"tool": "summarize", "parameters": {"text": "这个文档"}}}
+{"input": "诶，帮我看看这篇文章说了啥，总结一下", "output": {"tool": "summarize", "parameters": {"text": "这篇文章"}}}
+{"input": "给我提炼下要点，这段话太长了", "output": {"tool": "summarize", "parameters": {"text": "这段话"}}}
+{"input": "我需要一个500字以内的摘要，内容如下：", "output": {"tool": "summarize", "parameters": {"text": "内容如下：", "max_length": 500}}}
+{"input": "把这个网页的内容概括一下", "output": {"tool": "summarize", "parameters": {"text": "这个网页的内容"}}}
+{"input": "简短总结：人工智能对未来教育的影响", "output": {"tool": "summarize", "parameters": {"text": "人工智能对未来教育的影响"}}}
+{"input": "能不能把这段英文翻译成中文？哦不对，是先总结一下", "output": {"tool": "summarize", "parameters": {"text": "这段英文"}}}
+{"input": "帮我写个摘要，字数控制在200以内", "output": {"tool": "summarize", "parameters": {"text": "", "max_length": 200}}}
+{"input": "你来总结一下我发给你的那段话", "output": {"tool": "summarize", "parameters": {"text": "那段话"}}}
+{"input": "把这份报告的核心信息提取出来", "output": {"tool": "summarize", "parameters": {"text": "这份报告"}}}
+{"input": "我需要你帮我把这篇文章浓缩成三句话", "output": {"tool": "summarize", "parameters": {"text": "这篇文章"}}}
+{"input": "总结一下刚才的聊天记录", "output": {"tool": "summarize", "parameters": {"text": "刚才的聊天记录"}}}
+{"input": "帮我提炼一下这本书的梗概", "output": {"tool": "summarize", "parameters": {"text": "这本书"}}}
+{"input": "内容太长不想看，你直接说重点", "output": {"tool": "summarize", "parameters": {"text": "内容"}}}
+{"input": "把这段话缩短到50字以内", "output": {"tool": "summarize", "parameters": {"text": "这段话", "max_length": 50}}}
+{"input": "对下面这段文本做个摘要：", "output": {"tool": "summarize", "parameters": {"text": "下面这段文本"}}}
+{"input": "来个简短的摘要，要保留关键数据", "output": {"tool": "summarize", "parameters": {"text": ""}}}
+{"input": "帮我概要一下这个PDF的内容", "output": {"tool": "summarize", "parameters": {"text": "这个PDF的内容"}}}
+{"input": "写个摘要，不超过300字", "output": {"tool": "summarize", "parameters": {"text": "", "max_length": 300}}}
+{"input": "帮我总结一下这个会议纪要", "output": {"tool": "summarize", "parameters": {"text": "这个会议纪要"}}}
+{"input": "给你一段话，帮我精简到100字", "output": {"tool": "summarize", "parameters": {"text": "", "max_length": 100}}}
+{"input": "总结一下，重点是什么？", "output": {"tool": "summarize", "parameters": {"text": ""}}}
+{"input": "把这篇新闻的摘要给我", "output": {"tool": "summarize", "parameters": {"text": "这篇新闻"}}}
+{"input": "我需要一个简介，大概80字左右", "output": {"tool": "summarize", "parameters": {"text": "", "max_length": 80}}}
+{"input": "概括一下这个故事的梗概", "output": {"tool": "summarize", "parameters": {"text": "这个故事"}}}
+{"input": "写个摘要，不要太长", "output": {"tool": "summarize", "parameters": {"text": ""}}}
+{"input": "帮我总结这段代码的作用", "output": {"tool": "summarize", "parameters": {"text": "这段代码的作用"}}}
+{"input": "提炼一下这篇文章的论点", "output": {"tool": "summarize", "parameters": {"text": "这篇文章"}}}
+{"input": "给个总结，字数不限", "output": {"tool": "summarize", "parameters": {"text": ""}}}
+{"input": "你帮我概括一下下面这段话：", "output": {"tool": "summarize", "parameters": {"text": "下面这段话"}}}
+{"input": "我要一个短的摘要，50字以内", "output": {"tool": "summarize", "parameters": {"text": "", "max_length": 50}}}
+{"input": "不用翻译，直接总结就行", "output": {"tool": "summarize", "parameters": {"text": ""}}}
+{"input": "帮我写个结尾摘要", "output": {"tool": "summarize", "parameters": {"text": ""}}}
+{"input": "总结一下那些要点", "output": {"tool": "summarize", "parameters": {"text": "那些要点"}}}
+{"input": "给这段文字写个简介", "output": {"tool": "summarize", "parameters": {"text": "这段文字"}}}
+{"input": "帮我归纳一下重点", "output": {"tool": "summarize", "parameters": {"text": ""}}}
+{"input": "整理出核心内容", "output": {"tool": "summarize", "parameters": {"text": ""}}}
+{"input": "把内容摘要给我看看", "output": {"tool": "summarize", "parameters": {"text": "内容"}}}
+{"input": "总结，并且要保留所有数字信息", "output": {"tool": "summarize", "parameters": {"text": ""}}}
+{"input": "帮忙概括一下这个算法描述", "output": {"tool": "summarize", "parameters": {"text": "这个算法描述"}}}
+{"input": "帮我总结一下这篇文章", "output": {"tool": "summarize", "parameters": {"text": "这篇文章"}}}
+{"input": "把这篇文章总结成100字以内", "output": {"tool": "summarize", "parameters": {"text": "这篇文章", "max_length": 100}}}
+{"input": "总结一下这段文本", "output": {"tool": "summarize", "parameters": {"text": "这段文本"}}}
+{"input": "帮我提炼一下重点", "output": {"tool": "summarize", "parameters": {"text": "重点"}}}
+{"input": "太长不看，给我总结下", "output": {"tool": "summarize", "parameters": {"text": "太长不看"}}}
+{"input": "能不能把这篇论文的主要观点概括一下", "output": {"tool": "summarize", "parameters": {"text": "这篇论文"}}}
+{"input": "给我生成一段摘要，50字左右", "output": {"tool": "summarize", "parameters": {"text": "一段摘要", "max_length": 50}}}
+{"input": "帮我提取一下关键信息", "output": {"tool": "summarize", "parameters": {"text": "关键信息"}}}
+{"input": "给我写个摘要，不超过200字", "output": {"tool": "summarize", "parameters": {"text": "摘要", "max_length": 200}}}
+{"input": "把下面这段话精简一下", "output": {"tool": "summarize", "parameters": {"text": "下面这段话"}}}
+{"input": "帮我总结一下这个新闻的要点", "output": {"tool": "summarize", "parameters": {"text": "这个新闻"}}}
+{"input": "给这个报告做个摘要", "output": {"tool": "summarize", "parameters": {"text": "这个报告"}}}
+{"input": "这篇博客太长了，帮我概括一下", "output": {"tool": "summarize", "parameters": {"text": "这篇博客"}}}
+{"input": "你能把这个故事简短地说一遍吗", "output": {"tool": "summarize", "parameters": {"text": "这个故事"}}}
+{"input": "帮我总结一下会议记录", "output": {"tool": "summarize", "parameters": {"text": "会议记录"}}}
+{"input": "把这段文字浓缩成一句话", "output": {"tool": "summarize", "parameters": {"text": "这段文字"}}}
+{"input": "给我提取一下核心内容", "output": {"tool": "summarize", "parameters": {"text": "核心内容"}}}
+{"input": "摘要一下，50字就够了", "output": {"tool": "summarize", "parameters": {"text": "摘要一下", "max_length": 50}}}
+{"input": "帮我总结一下这个文件的内容", "output": {"tool": "summarize", "parameters": {"text": "这个文件的内容"}}}
+{"input": "把这篇演讲稿概括得简单点", "output": {"tool": "summarize", "parameters": {"text": "这篇演讲稿"}}}
+{"input": "老铁，把这段话给我精简了", "output": {"tool": "summarize", "parameters": {"text": "这段话"}}}
+{"input": "帮我把这个长文本弄个简短版本", "output": {"tool": "summarize", "parameters": {"text": "这个长文本"}}}
+{"input": "总结一下这个网页的内容", "output": {"tool": "summarize", "parameters": {"text": "这个网页的内容"}}}
+{"input": "麻烦概括一下这份合同", "output": {"tool": "summarize", "parameters": {"text": "这份合同"}}}
+{"input": "给这个案例写个摘要", "output": {"tool": "summarize", "parameters": {"text": "这个案例"}}}
+{"input": "我发你一段文字，你帮我总结下，顺便看看有没有语法错误（只需总结）", "output": {"tool": "summarize", "parameters": {"text": "一段文字"}}}
+{"input": "你帮我总结一下这篇文章，然后翻译成英文（先总结）", "output": {"tool": "summarize", "parameters": {"text": "这篇文章"}}}
+{"input": "把这篇文章摘要一下，字数控制在150以内", "output": {"tool": "summarize", "parameters": {"text": "这篇文章", "max_length": 150}}}
+{"input": "能不能给我个TL;DR", "output": {"tool": "summarize", "parameters": {"text": "TL;DR"}}}
+{"input": "直接说重点，总结这个", "output": {"tool": "summarize", "parameters": {"text": "这个"}}}
+{"input": "帮我挑出最重要的几点", "output": {"tool": "summarize", "parameters": {"text": "最重要的几点"}}}
+{"input": "给我浓缩一下", "output": {"tool": "summarize", "parameters": {"text": "浓缩一下"}}}
+{"input": "概括这段文章的大意", "output": {"tool": "summarize", "parameters": {"text": "这段文章"}}}
+{"input": "写个摘要，300字左右", "output": {"tool": "summarize", "parameters": {"text": "摘要", "max_length": 300}}}
+{"input": "帮我总结这个PDF里讲了什么", "output": {"tool": "summarize", "parameters": {"text": "这个PDF里讲了什么"}}}
+{"input": "给这个课程讲义做个摘要", "output": {"tool": "summarize", "parameters": {"text": "这个课程讲义"}}}
+{"input": "把这段话压缩到原来的一半", "output": {"tool": "summarize", "parameters": {"text": "这段话"}}}
+{"input": "我需要一个简短的总结", "output": {"tool": "summarize", "parameters": {"text": "一个简短的总结"}}}
+{"input": "总结下面这段代码的功能（用自然语言）", "output": {"tool": "summarize", "parameters": {"text": "下面这段代码的功能"}}}
+{"input": "帮我概括一下今天新闻的头条", "output": {"tool": "summarize", "parameters": {"text": "今天新闻的头条"}}}
+{"input": "把这个长邮件总结一下", "output": {"tool": "summarize", "parameters": {"text": "这个长邮件"}}}
+{"input": "能不能用一句话总结这个报告", "output": {"tool": "summarize", "parameters": {"text": "这个报告"}}}
+{"input": "给我提炼出主要内容", "output": {"tool": "summarize", "parameters": {"text": "主要内容"}}}
+{"input": "帮我把这些笔记整理成摘要", "output": {"tool": "summarize", "parameters": {"text": "这些笔记"}}}
+{"input": "这个文档太长，来个精简版", "output": {"tool": "summarize", "parameters": {"text": "这个文档"}}}
+{"input": "概括一下用户反馈", "output": {"tool": "summarize", "parameters": {"text": "用户反馈"}}}
+{"input": "给这个实验报告写个摘要", "output": {"tool": "summarize", "parameters": {"text": "这个实验报告"}}}
+{"input": "总结这段历史事件的要点", "output": {"tool": "summarize", "parameters": {"text": "这段历史事件的要点"}}}
+{"input": "帮我简化一下这段文字，不要改变原意", "output": {"tool": "summarize", "parameters": {"text": "这段文字"}}}
+{"input": "把这篇小说梗概给我", "output": {"tool": "summarize", "parameters": {"text": "这篇小说"}}}
+{"input": "总结一下对话记录", "output": {"tool": "summarize", "parameters": {"text": "对话记录"}}}
+{"input": "帮我总结这段文字", "output": {"tool": "summarize", "parameters": {"text": "这段文字"}}}
+{"input": "给这篇文章写个摘要", "output": {"tool": "summarize", "parameters": {"text": "这篇文章"}}}
+{"input": "把下面这段话浓缩一下，不要太长", "output": {"tool": "summarize", "parameters": {"text": "下面这段话", "max_length": 100}}}
+{"input": "摘要：人工智能正在改变世界，请对这段话做摘要", "output": {"tool": "summarize", "parameters": {"text": "人工智能正在改变世界"}}}
+{"input": "帮我提取一下这段内容的要点", "output": {"tool": "summarize", "parameters": {"text": "这段内容"}}}
+{"input": "这篇论文太长了，帮我写个简短总结", "output": {"tool": "summarize", "parameters": {"text": "这篇论文", "max_length": 50}}}
+{"input": "请对以下文本进行概括：……", "output": {"tool": "summarize", "parameters": {"text": "以下文本"}}}
+{"input": "用100字以内概括这段新闻", "output": {"tool": "summarize", "parameters": {"text": "这段新闻", "max_length": 100}}}
+{"input": "诶帮我总结一下这个报告的核心内容", "output": {"tool": "summarize", "parameters": {"text": "这个报告"}}}
+{"input": "我需要一段摘要，把这段话压缩成3句话", "output": {"tool": "summarize", "parameters": {"text": "这段话", "max_length": 3}}}
+{"input": "总结一下这篇博客文章，大概50字左右", "output": {"tool": "summarize", "parameters": {"text": "这篇博客文章", "max_length": 50}}}
+{"input": "把下面的文字简化成一个摘要", "output": {"tool": "summarize", "parameters": {"text": "下面的文字"}}}
+{"input": "给我一个简短的版本，这是原文：……", "output": {"tool": "summarize", "parameters": {"text": "原文"}}}
+{"input": "请你对这段话进行归纳总结", "output": {"tool": "summarize", "parameters": {"text": "这段话"}}}
+{"input": "帮我浓缩一下这个文件的内容，500字以内", "output": {"tool": "summarize", "parameters": {"text": "这个文件", "max_length": 500}}}
+{"input": "这篇文章我想看个摘要，你帮我弄一下", "output": {"tool": "summarize", "parameters": {"text": "这篇文章"}}}
+{"input": "能帮我总结一下这几段话吗", "output": {"tool": "summarize", "parameters": {"text": "这几段话"}}}
+{"input": "把这段对话的要点提取出来", "output": {"tool": "summarize", "parameters": {"text": "这段对话"}}}
+{"input": "写个摘要，文本如下：……", "output": {"tool": "summarize", "parameters": {"text": "文本如下："}}}
+{"input": "我需要一个不超过200字的总结", "output": {"tool": "summarize", "parameters": {"text": "待总结文本", "max_length": 200}}}
+{"input": "总结一下这段代码的功能（虽然你应该用summarize而不是解释代码）", "output": {"tool": "summarize", "parameters": {"text": "这段代码"}}}
+{"input": "帮我概括一下这个会议的讨论内容", "output": {"tool": "summarize", "parameters": {"text": "这个会议的讨论内容"}}}
+{"input": "对这条长消息做个简短摘要", "output": {"tool": "summarize", "parameters": {"text": "这条长消息"}}}
+{"input": "用一句话概括下面这段话", "output": {"tool": "summarize", "parameters": {"text": "下面这段话", "max_length": 1}}}
+{"input": "摘要生成：请为以下文本生成摘要", "output": {"tool": "summarize", "parameters": {"text": "以下文本"}}}
+{"input": "帮我总结一下今天看的新闻，但先给我摘要这个文章", "output": {"tool": "summarize", "parameters": {"text": "这个文章"}}}
+{"input": "我有一篇长文，你帮我精简一下", "output": {"tool": "summarize", "parameters": {"text": "一篇长文"}}}
+{"input": "把这段话改写成摘要形式", "output": {"tool": "summarize", "parameters": {"text": "这段话"}}}
+{"input": "请对以下内容进行浓缩，保持关键信息", "output": {"tool": "summarize", "parameters": {"text": "以下内容"}}}
+{"input": "给我一个摘要，字数控制在150以内", "output": {"tool": "summarize", "parameters": {"text": "待处理文本", "max_length": 150}}}
+{"input": "阅读下面文字后生成摘要：……", "output": {"tool": "summarize", "parameters": {"text": "下面文字"}}}
+{"input": "我需要这篇报告的精简版", "output": {"tool": "summarize", "parameters": {"text": "这篇报告"}}}
+{"input": "把这段课文的主要意思概括出来", "output": {"tool": "summarize", "parameters": {"text": "这段课文"}}}
+{"input": "帮我快速了解一下这段视频字幕的内容，做个摘要", "output": {"tool": "summarize", "parameters": {"text": "这段视频字幕"}}}
+{"input": "摘要：这篇文章讲了什么？请总结", "output": {"tool": "summarize", "parameters": {"text": "这篇文章"}}}
+{"input": "给这个产品描述写个摘要，限制80字", "output": {"tool": "summarize", "parameters": {"text": "这个产品描述", "max_length": 80}}}
+{"input": "你能把这段话总结成几个要点吗", "output": {"tool": "summarize", "parameters": {"text": "这段话"}}}
+{"input": "写一段总结，把下面文字缩短到原来的三分之一", "output": {"tool": "summarize", "parameters": {"text": "下面文字", "max_length": 0}}}
+{"input": "帮我提炼一下这封邮件的关键信息", "output": {"tool": "summarize", "parameters": {"text": "这封邮件"}}}
+{"input": "请对这段法律条文进行摘要", "output": {"tool": "summarize", "parameters": {"text": "这段法律条文"}}}
+{"input": "总结一下这本书的简介部分", "output": {"tool": "summarize", "parameters": {"text": "这本书的简介部分"}}}
+{"input": "我想要一个200词以内的摘要", "output": {"tool": "summarize", "parameters": {"text": "待处理文本", "max_length": 200}}}
+{"input": "先别翻译，帮我总结一下这段话什么意思", "output": {"tool": "summarize", "parameters": {"text": "这段话"}}}
+{"input": "把这篇科技文章的要点总结给我", "output": {"tool": "summarize", "parameters": {"text": "这篇科技文章"}}}
+{"input": "精简一下这个列表的描述", "output": {"tool": "summarize", "parameters": {"text": "这个列表的描述"}}}
+{"input": "给这篇文章做摘要，要求不超过150字", "output": {"tool": "summarize", "parameters": {"text": "这篇文章", "max_length": 150}}}
+{"input": "概括一下这段发言的主要内容", "output": {"tool": "summarize", "parameters": {"text": "这段发言"}}}
+{"input": "我需要一个摘要，把下面这段文字压缩成三行", "output": {"tool": "summarize", "parameters": {"text": "下面这段文字", "max_length": 3}}}
+{"input": "对这篇评论进行总结，保留观点", "output": {"tool": "summarize", "parameters": {"text": "这篇评论"}}}
+{"input": "请为我归纳一下这份合同的核心条款", "output": {"tool": "summarize", "parameters": {"text": "这份合同的核心条款"}}}
+{"input": "帮我总结一下今天开会的内容，但先把这个文档的摘要做了", "output": {"tool": "summarize", "parameters": {"text": "这个文档"}}}
+{"input": "帮我总结一下这篇文章", "output": {"tool": "summarize", "parameters": {"text": "这篇文章"}}}
+{"input": "把这段文字概括一下", "output": {"tool": "summarize", "parameters": {"text": "这段文字"}}}
+{"input": "请为下面的内容生成摘要", "output": {"tool": "summarize", "parameters": {"text": "下面的内容"}}}
+{"input": "讲重点，长话短说", "output": {"tool": "summarize", "parameters": {"text": "长话短说"}}}
+{"input": "提炼一下这篇报道的核心", "output": {"tool": "summarize", "parameters": {"text": "这篇报道"}}}
+{"input": "我想看下这段文本的简版", "output": {"tool": "summarize", "parameters": {"text": "这段文本"}}}
+{"input": "帮我缩写下这段话，控制在100字以内", "output": {"tool": "summarize", "parameters": {"text": "这段话", "max_length": 100}}}
+{"input": "看到一篇很长的文章，帮我总结一下", "output": {"tool": "summarize", "parameters": {"text": "一篇很长的文章"}}}
+{"input": "这个新闻太长了，说重点吧", "output": {"tool": "summarize", "parameters": {"text": "这个新闻"}}}
+{"input": "能告诉我这段文字的大意吗", "output": {"tool": "summarize", "parameters": {"text": "这段文字"}}}
+{"input": "请问可以帮我概括一下这个文档吗", "output": {"tool": "summarize", "parameters": {"text": "这个文档"}}}
+{"input": "帮我整理一下这个讲座的内容，提取要点", "output": {"tool": "summarize", "parameters": {"text": "这个讲座的内容"}}}
+{"input": "把这段英文摘要成中文，字数少一点", "output": {"tool": "summarize", "parameters": {"text": "这段英文"}}}
+{"input": "我会给你一段文字，你帮我生成一个简短摘要，不超过50字", "output": {"tool": "summarize", "parameters": {"text": "一段文字", "max_length": 50}}}
+{"input": "麻烦把这份报告浓缩一下", "output": {"tool": "summarize", "parameters": {"text": "这份报告"}}}
+{"input": "给我一句话总结这篇文章", "output": {"tool": "summarize", "parameters": {"text": "这篇文章"}}}
+{"input": "我需要一个50词的摘要", "output": {"tool": "summarize", "parameters": {"text": "50词的摘要", "max_length": 50}}}
+{"input": "帮我把这个长篇大论压缩一下", "output": {"tool": "summarize", "parameters": {"text": "这个长篇大论"}}}
+{"input": "请提取这段内容的精华", "output": {"tool": "summarize", "parameters": {"text": "这段内容"}}}
+{"input": "能不能帮我用150字概括一下这段", "output": {"tool": "summarize", "parameters": {"text": "这段", "max_length": 150}}}
+{"input": "总结一下我刚才说的", "output": {"tool": "summarize", "parameters": {"text": "我刚才说的"}}}
+{"input": "把这个网页内容简要说一下", "output": {"tool": "summarize", "parameters": {"text": "这个网页内容"}}}
+{"input": "帮我提炼出关键信息", "output": {"tool": "summarize", "parameters": {"text": "关键信息"}}}
+{"input": "写个摘要，200字左右", "output": {"tool": "summarize", "parameters": {"text": "200字左右", "max_length": 200}}}
+{"input": "把这篇文章缩写成3句话", "output": {"tool": "summarize", "parameters": {"text": "这篇文章"}}}
+{"input": "我发了一段话给你，帮我总结一下", "output": {"tool": "summarize", "parameters": {"text": "一段话"}}}
+{"input": "看了这篇论文，你帮我概括一下核心论点", "output": {"tool": "summarize", "parameters": {"text": "这篇论文"}}}
+{"input": "太长了不想看，讲重点", "output": {"tool": "summarize", "parameters": {"text": "太长了不想看"}}}
+{"input": "请为以下文本生成一段简洁的摘要：……", "output": {"tool": "summarize", "parameters": {"text": "以下文本"}}}
+{"input": "帮我提取一下这段视频的文字稿的要点", "output": {"tool": "summarize", "parameters": {"text": "这段视频的文字稿"}}}
+{"input": "我需要这篇报道的摘要，100字", "output": {"tool": "summarize", "parameters": {"text": "这篇报道", "max_length": 100}}}
+{"input": "把这个故事给我讲得简短点", "output": {"tool": "summarize", "parameters": {"text": "这个故事"}}}
+{"input": "概括一下这封邮件的主要内容", "output": {"tool": "summarize", "parameters": {"text": "这封邮件"}}}
+{"input": "帮我做一下文本摘要，max_length是120", "output": {"tool": "summarize", "parameters": {"text": "文本摘要", "max_length": 120}}}
+{"input": "这段文字太长，帮我精简成80字", "output": {"tool": "summarize", "parameters": {"text": "这段文字", "max_length": 80}}}
+{"input": "来个摘要，不要超过30个词", "output": {"tool": "summarize", "parameters": {"text": "摘要", "max_length": 30}}}
+{"input": "能否为这个演讲稿提供一个简短的概述", "output": {"tool": "summarize", "parameters": {"text": "这个演讲稿"}}}
+{"input": "请用一句话概括这篇文章的中心思想", "output": {"tool": "summarize", "parameters": {"text": "这篇文章"}}}
+{"input": "帮我整理一下会议记录的要点", "output": {"tool": "summarize", "parameters": {"text": "会议记录"}}}
+{"input": "把这封信的内容缩写成两句话", "output": {"tool": "summarize", "parameters": {"text": "这封信"}}}
+{"input": "给这段代码加个注释？不，我是说帮我总结一下这段代码的功能", "output": {"tool": "summarize", "parameters": {"text": "这段代码的功能"}}}
+{"input": "帮我查一下今天天气…算了，先帮我概括一下这个文档", "output": {"tool": "summarize", "parameters": {"text": "这个文档"}}}
+{"input": "我想翻译一下这段文字……等等，先帮我总结出来看看", "output": {"tool": "summarize", "parameters": {"text": "这段文字"}}}
+{"input": "帮我搜一下新闻…不对，是帮我把这篇新闻总结一下", "output": {"tool": "summarize", "parameters": {"text": "这篇新闻"}}}
+{"input": "给这段文字生成摘要，最大长度300", "output": {"tool": "summarize", "parameters": {"text": "这段文字", "max_length": 300}}}
+{"input": "把这篇博客的干货提炼出来", "output": {"tool": "summarize", "parameters": {"text": "这篇博客"}}}
+{"input": "你帮我读一下这篇文章然后告诉我重点", "output": {"tool": "summarize", "parameters": {"text": "这篇文章"}}}
+{"input": "说人话，简洁点", "output": {"tool": "summarize", "parameters": {"text": "说人话"}}}
+{"input": "我需要一个非常短的摘要，20个字", "output": {"tool": "summarize", "parameters": {"text": "一个非常短的摘要", "max_length": 20}}}
+{"input": "请总结这段文字，要求不超过500字符", "output": {"tool": "summarize", "parameters": {"text": "这段文字", "max_length": 500}}}
+{"input": "帮我总结一下这篇文章", "output": {"tool": "summarize", "parameters": {"text": "这篇文章"}}}
+{"input": "诶，把这个长篇大论缩写成短点的，不超过100字", "output": {"tool": "summarize", "parameters": {"text": "这个长篇大论", "max_length": 100}}}
+{"input": "我明天要开会，需要准备发言稿，你先帮我把这份报告总结一下", "output": {"tool": "summarize", "parameters": {"text": "这份报告"}}}
+{"input": "把下面这段文字提炼出摘要：今天早晨，阳光明媚，鸟儿在歌唱，人们纷纷外出散步……", "output": {"tool": "summarize", "parameters": {"text": "今天早晨，阳光明媚，鸟儿在歌唱，人们纷纷外出散步……"}}}

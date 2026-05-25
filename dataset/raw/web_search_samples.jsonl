@@ -1,0 +1,200 @@
+{"input": "搜索一下华为最新手机", "output": {"tool": "web_search", "parameters": {"query": "华为最新手机"}}}
+{"input": "帮我查查今天的新闻", "output": {"tool": "web_search", "parameters": {"query": "今日新闻"}}}
+{"input": "百度一下秦始皇", "output": {"tool": "web_search", "parameters": {"query": "秦始皇"}}}
+{"input": "搜一下怎么治感冒", "output": {"tool": "web_search", "parameters": {"query": "感冒治疗方法"}}}
+{"input": "谷歌一下人工智能发展趋势", "output": {"tool": "web_search", "parameters": {"query": "人工智能发展趋势"}}}
+{"input": "诶帮我查查明天的天气预报", "output": {"tool": "web_search", "parameters": {"query": "明天天气预报"}}}
+{"input": "我想知道最近有什么好看的电影", "output": {"tool": "web_search", "parameters": {"query": "最近好看的电影"}}}
+{"input": "搜一下Python教程", "output": {"tool": "web_search", "parameters": {"query": "Python教程"}}}
+{"input": "帮我找找新垣结衣的照片", "output": {"tool": "web_search", "parameters": {"query": "新垣结衣照片"}}}
+{"input": "查查明天从北京到上海的机票价格", "output": {"tool": "web_search", "parameters": {"query": "明天北京到上海机票价格"}}}
+{"input": "搜一下红烧肉的做法", "output": {"tool": "web_search", "parameters": {"query": "红烧肉做法"}}}
+{"input": "帮我查一下特朗普的推特", "output": {"tool": "web_search", "parameters": {"query": "特朗普推特"}}}
+{"input": "百度上能搜到周杰伦新歌吗", "output": {"tool": "web_search", "parameters": {"query": "周杰伦新歌"}}}
+{"input": "快帮我搜一下怎么学英语", "output": {"tool": "web_search", "parameters": {"query": "如何学英语"}}}
+{"input": "我想搜索关于黑洞的资料", "output": {"tool": "web_search", "parameters": {"query": "黑洞"}}}
+{"input": "帮我查查现在几点", "output": {"tool": "web_search", "parameters": {"query": "现在时间"}}}
+{"input": "搜一下怎么煮面条好吃", "output": {"tool": "web_search", "parameters": {"query": "煮面条技巧"}}}
+{"input": "我下周要去旅游，帮我查查西安的景点", "output": {"tool": "web_search", "parameters": {"query": "西安景点推荐"}}}
+{"input": "给我搜一下苹果公司的地址", "output": {"tool": "web_search", "parameters": {"query": "苹果公司地址"}}}
+{"input": "查查最近比特币的价格", "output": {"tool": "web_search", "parameters": {"query": "比特币价格"}}}
+{"input": "我想知道什么是机器学习", "output": {"tool": "web_search", "parameters": {"query": "机器学习定义"}}}
+{"input": "帮我看看明天深圳下不下雨，顺便搜一下好吃的餐厅", "output": {"tool": "web_search", "parameters": {"query": "深圳明天天气和美食餐厅"}}}
+{"input": "搜一下如何做PPT", "output": {"tool": "web_search", "parameters": {"query": "制作PPT技巧"}}}
+{"input": "百度一下李白的诗", "output": {"tool": "web_search", "parameters": {"query": "李白诗歌"}}}
+{"input": "帮我查查世界人口有多少", "output": {"tool": "web_search", "parameters": {"query": "世界人口数量"}}}
+{"input": "帮我搜一下量子计算的最新进展", "output": {"tool": "web_search", "parameters": {"query": "量子计算 最新进展"}}}
+{"input": "搜索python列表推导式用法", "output": {"tool": "web_search", "parameters": {"query": "python列表推导式用法"}}}
+{"input": "北京到上海的高铁时刻表", "output": {"tool": "web_search", "parameters": {"query": "北京到上海高铁时刻表"}}}
+{"input": "诶查查今天比特币价格", "output": {"tool": "web_search", "parameters": {"query": "今日比特币价格"}}}
+{"input": "帮我找一下高血压的注意事项", "output": {"tool": "web_search", "parameters": {"query": "高血压注意事项"}}}
+{"input": "搜索一下2024年奥斯卡最佳影片", "output": {"tool": "web_search", "parameters": {"query": "2024年奥斯卡最佳影片"}}}
+{"input": "我想了解一下机器学习的基本概念", "output": {"tool": "web_search", "parameters": {"query": "机器学习基本概念"}}}
+{"input": "最近有什么好看的电影推荐", "output": {"tool": "web_search", "parameters": {"query": "近期热门电影推荐"}}}
+{"input": "帮我查一下特斯拉的股票代码", "output": {"tool": "web_search", "parameters": {"query": "特斯拉股票代码"}}}
+{"input": "我下周要去东京，搜一下当地美食攻略", "output": {"tool": "web_search", "parameters": {"query": "东京美食攻略"}}}
+{"input": "搜一下怎么快速入睡", "output": {"tool": "web_search", "parameters": {"query": "快速入睡方法"}}}
+{"input": "查查海淀区有哪些好的小学", "output": {"tool": "web_search", "parameters": {"query": "海淀区好小学推荐"}}}
+{"input": "帮我搜索一下人工智能的发展历史", "output": {"tool": "web_search", "parameters": {"query": "人工智能发展历史"}}}
+{"input": "最近NBA季后赛结果", "output": {"tool": "web_search", "parameters": {"query": "NBA季后赛最新结果"}}}
+{"input": "我想知道如何做红烧肉", "output": {"tool": "web_search", "parameters": {"query": "红烧肉做法"}}}
+{"input": "搜一下\"深度学习\"和\"神经网络\"的区别", "output": {"tool": "web_search", "parameters": {"query": "深度学习 神经网络 区别"}}}
+{"input": "帮我查查明天北京的天气", "output": {"tool": "web_search", "parameters": {"query": "明天北京天气"}}}
+{"input": "我要买一台笔记本电脑，搜一下性价比高的推荐", "output": {"tool": "web_search", "parameters": {"query": "性价比高笔记本电脑推荐"}}}
+{"input": "搜索一下如何提高英语口语", "output": {"tool": "web_search", "parameters": {"query": "提高英语口语方法"}}}
+{"input": "帮我找找《三体》英文版在哪里买", "output": {"tool": "web_search", "parameters": {"query": "三体英文版购买"}}}
+{"input": "查一下最近的热搜新闻", "output": {"tool": "web_search", "parameters": {"query": "今日热搜新闻"}}}
+{"input": "搜搜什么是区块链", "output": {"tool": "web_search", "parameters": {"query": "区块链是什么"}}}
+{"input": "我想知道今年诺贝尔文学奖得主", "output": {"tool": "web_search", "parameters": {"query": "2024年诺贝尔文学奖得主"}}}
+{"input": "帮我搜一下怎么拍出好看的照片", "output": {"tool": "web_search", "parameters": {"query": "拍照技巧 好看照片"}}}
+{"input": "搜索一下Python的requests库文档", "output": {"tool": "web_search", "parameters": {"query": "Python requests 文档"}}}
+{"input": "搜索Python教程", "output": {"tool": "web_search", "parameters": {"query": "Python教程"}}}
+{"input": "帮我搜一下明天北京的天气预报", "output": {"tool": "web_search", "parameters": {"query": "明天北京天气预报"}}}
+{"input": "百度一下什么是黑洞", "output": {"tool": "web_search", "parameters": {"query": "什么是黑洞"}}}
+{"input": "在谷歌上搜索最新的科技新闻", "output": {"tool": "web_search", "parameters": {"query": "最新的科技新闻"}}}
+{"input": "帮我找找附近有什么好吃的餐厅", "output": {"tool": "web_search", "parameters": {"query": "附近好吃的餐厅"}}}
+{"input": "我想知道新冠疫情的最新情况", "output": {"tool": "web_search", "parameters": {"query": "新冠疫情最新情况"}}}
+{"input": "查一下刘德华最近有什么电影", "output": {"tool": "web_search", "parameters": {"query": "刘德华 最新电影"}}}
+{"input": "搜索一下怎么做红烧肉", "output": {"tool": "web_search", "parameters": {"query": "红烧肉做法"}}}
+{"input": "帮我搜一下故宫门票多少钱", "output": {"tool": "web_search", "parameters": {"query": "故宫门票价格"}}}
+{"input": "帮我搜一下阿莫西林的副作用", "output": {"tool": "web_search", "parameters": {"query": "阿莫西林副作用"}}}
+{"input": "我想搜索关于人工智能的论文", "output": {"tool": "web_search", "parameters": {"query": "人工智能 论文"}}}
+{"input": "帮我看看明天从北京到上海的飞机票", "output": {"tool": "web_search", "parameters": {"query": "明天北京到上海飞机票"}}}
+{"input": "百度一下怎么养猫", "output": {"tool": "web_search", "parameters": {"query": "怎么养猫"}}}
+{"input": "搜一下中国的人口数量", "output": {"tool": "web_search", "parameters": {"query": "中国人口数量"}}}
+{"input": "帮我查查历史今天发生了什么事", "output": {"tool": "web_search", "parameters": {"query": "历史今天大事"}}}
+{"input": "我想找一下英语学习网站推荐", "output": {"tool": "web_search", "parameters": {"query": "英语学习网站推荐"}}}
+{"input": "搜索最近的热门电影排行", "output": {"tool": "web_search", "parameters": {"query": "热门电影排行"}}}
+{"input": "帮我查一下iPhone15的价格", "output": {"tool": "web_search", "parameters": {"query": "iPhone15价格"}}}
+{"input": "我想了解一下量子力学的基本概念", "output": {"tool": "web_search", "parameters": {"query": "量子力学基本概念"}}}
+{"input": "搜一下减肥的方法", "output": {"tool": "web_search", "parameters": {"query": "减肥方法"}}}
+{"input": "我下周要去北京出差，帮我搜一下北京旅游攻略", "output": {"tool": "web_search", "parameters": {"query": "北京旅游攻略"}}}
+{"input": "查一下2024年奥运会什么时候举办", "output": {"tool": "web_search", "parameters": {"query": "2024年奥运会举办时间"}}}
+{"input": "搜索一下怎么做蛋糕", "output": {"tool": "web_search", "parameters": {"query": "蛋糕做法"}}}
+{"input": "我想看看有没有适合初学者的编程教程", "output": {"tool": "web_search", "parameters": {"query": "初学者编程教程"}}}
+{"input": "帮我搜一下如何提高睡眠质量", "output": {"tool": "web_search", "parameters": {"query": "提高睡眠质量方法"}}}
+{"input": "今天的热点新闻有哪些", "output": {"tool": "web_search", "parameters": {"query": "今日热点新闻"}}}
+{"input": "帮我查一下最近的科技新闻", "output": {"tool": "web_search", "parameters": {"query": "科技新闻"}}}
+{"input": "搜一下怎么做好红烧肉", "output": {"tool": "web_search", "parameters": {"query": "红烧肉做法"}}}
+{"input": "我想知道爱因斯坦的生平", "output": {"tool": "web_search", "parameters": {"query": "爱因斯坦生平"}}}
+{"input": "查一下Python的requests库用法", "output": {"tool": "web_search", "parameters": {"query": "Python requests库用法"}}}
+{"input": "帮我搜搜这部电影的豆瓣评分", "output": {"tool": "web_search", "parameters": {"query": "肖申克的救赎豆瓣评分"}}}
+{"input": "网上有说明天深圳的天气吗", "output": {"tool": "web_search", "parameters": {"query": "深圳明天天气预报"}}}
+{"input": "最近有什么好看的电影推荐", "output": {"tool": "web_search", "parameters": {"query": "热门电影推荐"}}}
+{"input": "搜一下'人工智能'的定义", "output": {"tool": "web_search", "parameters": {"query": "人工智能定义"}}}
+{"input": "给我找一些关于机器学习入门的教程", "output": {"tool": "web_search", "parameters": {"query": "机器学习入门教程"}}}
+{"input": "查一下苹果公司的最新股价", "output": {"tool": "web_search", "parameters": {"query": "苹果公司最新股价"}}}
+{"input": "我想搜索一下中国的历史朝代顺序", "output": {"tool": "web_search", "parameters": {"query": "中国历史朝代顺序"}}}
+{"input": "帮我查查怎么治疗感冒", "output": {"tool": "web_search", "parameters": {"query": "感冒治疗方法"}}}
+{"input": "搜搜最近有什么新出的手机", "output": {"tool": "web_search", "parameters": {"query": "最新手机发布"}}}
+{"input": "请问一下诺贝尔奖得主都有谁", "output": {"tool": "web_search", "parameters": {"query": "诺贝尔奖得主列表"}}}
+{"input": "帮我找一下《三体》的英文版", "output": {"tool": "web_search", "parameters": {"query": "三体英文版"}}}
+{"input": "搜索一下北京到上海的机票价格", "output": {"tool": "web_search", "parameters": {"query": "北京到上海机票价格"}}}
+{"input": "我想了解一下量子计算的基本原理", "output": {"tool": "web_search", "parameters": {"query": "量子计算基本原理"}}}
+{"input": "查一下李白的代表作品", "output": {"tool": "web_search", "parameters": {"query": "李白代表作品"}}}
+{"input": "帮我搜搜怎么减肥最有效", "output": {"tool": "web_search", "parameters": {"query": "最有效减肥方法"}}}
+{"input": "今天是不是有什么重要事件", "output": {"tool": "web_search", "parameters": {"query": "今天重要事件"}}}
+{"input": "给我推荐一些适合小孩看的动画片", "output": {"tool": "web_search", "parameters": {"query": "儿童动画片推荐"}}}
+{"input": "查一下'相对论'是什么", "output": {"tool": "web_search", "parameters": {"query": "相对论"}}}
+{"input": "我下周要出差去上海，帮我查一下上海那边的景点", "output": {"tool": "web_search", "parameters": {"query": "上海景点推荐"}}}
+{"input": "搜一下‘深度学习’和‘机器学习’的区别", "output": {"tool": "web_search", "parameters": {"query": "深度学习与机器学习区别"}}}
+{"input": "帮我搜一下量子计算的最新进展", "output": {"tool": "web_search", "parameters": {"query": "量子计算 最新进展"}}}
+{"input": "今天有哪些科技新闻", "output": {"tool": "web_search", "parameters": {"query": "今天科技新闻"}}}
+{"input": "搜一下爱因斯坦的生日", "output": {"tool": "web_search", "parameters": {"query": "爱因斯坦 生日"}}}
+{"input": "查查怎么去除衣服上的油渍", "output": {"tool": "web_search", "parameters": {"query": "去除衣服油渍 方法"}}}
+{"input": "帮我查一下Python列表去重的方法", "output": {"tool": "web_search", "parameters": {"query": "Python 列表去重"}}}
+{"input": "搜索一下2024年奥运会奖牌榜", "output": {"tool": "web_search", "parameters": {"query": "2024年奥运会 奖牌榜"}}}
+{"input": "我想知道最近有什么好电影上映", "output": {"tool": "web_search", "parameters": {"query": "最近上映电影"}}}
+{"input": "帮我搜一下中国人口2024", "output": {"tool": "web_search", "parameters": {"query": "中国人口 2024"}}}
+{"input": "查查任天堂Switch多少钱", "output": {"tool": "web_search", "parameters": {"query": "任天堂Switch 价格"}}}
+{"input": "搜一下怎么提高睡眠质量", "output": {"tool": "web_search", "parameters": {"query": "提高睡眠质量 方法"}}}
+{"input": "帮我搜个食谱，我要做红烧肉", "output": {"tool": "web_search", "parameters": {"query": "红烧肉 食谱"}}}
+{"input": "查一下iPhone 16发布时间", "output": {"tool": "web_search", "parameters": {"query": "iPhone 16 发布时间"}}}
+{"input": "搜索一下特朗普的年龄", "output": {"tool": "web_search", "parameters": {"query": "特朗普 年龄"}}}
+{"input": "帮我查查明天北京的天气", "output": {"tool": "web_search", "parameters": {"query": "明天北京天气"}}}
+{"input": "诶帮我搜一下今年冬天会不会特别冷", "output": {"tool": "web_search", "parameters": {"query": "今年冬天 气温预测"}}}
+{"input": "我想买双跑鞋，推荐一下性价比高的", "output": {"tool": "web_search", "parameters": {"query": "性价比高 跑鞋 推荐"}}}
+{"input": "搜一下怎么用Excel做数据透视表", "output": {"tool": "web_search", "parameters": {"query": "Excel 数据透视表 教程"}}}
+{"input": "帮我查查梵高的代表作有哪些", "output": {"tool": "web_search", "parameters": {"query": "梵高 代表作"}}}
+{"input": "查一下上海到北京的火车时刻表", "output": {"tool": "web_search", "parameters": {"query": "上海到北京 火车时刻表"}}}
+{"input": "搜一搜最近流行的发型", "output": {"tool": "web_search", "parameters": {"query": "最近流行发型"}}}
+{"input": "帮我找一下《三体》的英文译本", "output": {"tool": "web_search", "parameters": {"query": "三体 英文译本"}}}
+{"input": "查查什么是区块链", "output": {"tool": "web_search", "parameters": {"query": "区块链 定义"}}}
+{"input": "我要去日本旅游，帮我搜一下签证要求", "output": {"tool": "web_search", "parameters": {"query": "日本旅游签证 要求"}}}
+{"input": "搜一下周杰伦的最新专辑", "output": {"tool": "web_search", "parameters": {"query": "周杰伦 最新专辑"}}}
+{"input": "查一下怎么做糖醋排骨，我自己试了几次都不成功", "output": {"tool": "web_search", "parameters": {"query": "糖醋排骨 做法 技巧"}}}
+{"input": "搜索一下今天的新闻", "output": {"tool": "web_search", "parameters": {"query": "今天新闻"}}}
+{"input": "帮我查查爱因斯坦的生平", "output": {"tool": "web_search", "parameters": {"query": "爱因斯坦生平"}}}
+{"input": "东京奥运会是哪一年举办的", "output": {"tool": "web_search", "parameters": {"query": "东京奥运会举办年份"}}}
+{"input": "诶，帮我搜一下怎么做好吃的糖醋排骨", "output": {"tool": "web_search", "parameters": {"query": "糖醋排骨做法"}}}
+{"input": "我想知道Python怎么读取CSV文件", "output": {"tool": "web_search", "parameters": {"query": "Python读取CSV文件"}}}
+{"input": "最近有什么好看的电影推荐", "output": {"tool": "web_search", "parameters": {"query": "近期热门电影推荐"}}}
+{"input": "查一下美国总统是谁", "output": {"tool": "web_search", "parameters": {"query": "现任美国总统"}}}
+{"input": "帮我找找去西藏的旅游攻略", "output": {"tool": "web_search", "parameters": {"query": "西藏旅游攻略"}}}
+{"input": "搜索一下区块链技术原理", "output": {"tool": "web_search", "parameters": {"query": "区块链技术原理"}}}
+{"input": "我想买个手机，搜搜性价比高的", "output": {"tool": "web_search", "parameters": {"query": "性价比高手机推荐"}}}
+{"input": "明天要考试了，帮我查查考点天气", "output": {"tool": "web_search", "parameters": {"query": "明天考点天气"}}}
+{"input": "周杰伦新歌什么时候发", "output": {"tool": "web_search", "parameters": {"query": "周杰伦新歌发行时间"}}}
+{"input": "搜一下高血压不能吃什么", "output": {"tool": "web_search", "parameters": {"query": "高血压饮食禁忌"}}}
+{"input": "帮我找找哈利波特电影顺序", "output": {"tool": "web_search", "parameters": {"query": "哈利波特电影顺序"}}}
+{"input": "中国有多少个省", "output": {"tool": "web_search", "parameters": {"query": "中国省份数量"}}}
+{"input": "最近新冠病毒新变种的消息", "output": {"tool": "web_search", "parameters": {"query": "新冠病毒新变种"}}}
+{"input": "我想学日语，推荐一些学习资料", "output": {"tool": "web_search", "parameters": {"query": "日语学习资料推荐"}}}
+{"input": "搜一下什么是碳中和", "output": {"tool": "web_search", "parameters": {"query": "碳中和定义"}}}
+{"input": "帮我查查故宫门票多少钱", "output": {"tool": "web_search", "parameters": {"query": "故宫门票价格"}}}
+{"input": "诶，最近那个AI画画很火，帮我搜搜怎么用", "output": {"tool": "web_search", "parameters": {"query": "AI画画使用方法"}}}
+{"input": "查一条新闻：昨天苹果发布了新产品", "output": {"tool": "web_search", "parameters": {"query": "苹果新产品发布"}}}
+{"input": "我打算去日本玩，需要签证吗", "output": {"tool": "web_search", "parameters": {"query": "日本旅游签证要求"}}}
+{"input": "搜索一下世界最高峰是什么", "output": {"tool": "web_search", "parameters": {"query": "世界最高峰"}}}
+{"input": "帮我找找小学三年级数学题", "output": {"tool": "web_search", "parameters": {"query": "小学三年级数学题"}}}
+{"input": "我想知道怎么选空调，搜搜选购技巧", "output": {"tool": "web_search", "parameters": {"query": "空调选购技巧"}}}
+{"input": "搜索一下人工智能的最新发展", "output": {"tool": "web_search", "parameters": {"query": "人工智能最新发展"}}}
+{"input": "帮我查查今天比特币价格", "output": {"tool": "web_search", "parameters": {"query": "今天比特币价格"}}}
+{"input": "百度一下去北京的火车票", "output": {"tool": "web_search", "parameters": {"query": "去北京火车票"}}}
+{"input": "诶，帮我搜搜怎么做红烧肉", "output": {"tool": "web_search", "parameters": {"query": "红烧肉做法"}}}
+{"input": "最近有什么好看的电影推荐一下呗", "output": {"tool": "web_search", "parameters": {"query": "2025年热门电影推荐"}}}
+{"input": "查一下特斯拉最新财报", "output": {"tool": "web_search", "parameters": {"query": "特斯拉最新财报"}}}
+{"input": "搜索Python爬虫教程", "output": {"tool": "web_search", "parameters": {"query": "Python爬虫教程"}}}
+{"input": "帮我查查明天上海到北京的航班", "output": {"tool": "web_search", "parameters": {"query": "明天上海到北京航班"}}}
+{"input": "我想知道今年诺贝尔奖得主是谁", "output": {"tool": "web_search", "parameters": {"query": "2025年诺贝尔奖得主"}}}
+{"input": "搜一下感冒了吃什么药好得快", "output": {"tool": "web_search", "parameters": {"query": "感冒吃什么药"}}}
+{"input": "帮我查查东京奥运会中国金牌数", "output": {"tool": "web_search", "parameters": {"query": "东京奥运会中国金牌数"}}}
+{"input": "搜索一下怎么学好英语", "output": {"tool": "web_search", "parameters": {"query": "学好英语方法"}}}
+{"input": "我准备去日本旅游，帮我搜搜签证需要什么材料", "output": {"tool": "web_search", "parameters": {"query": "日本旅游签证材料"}}}
+{"input": "查一下iPhone 16什么时候发布", "output": {"tool": "web_search", "parameters": {"query": "iPhone 16发布时间"}}}
+{"input": "搜一下最新疫情数据", "output": {"tool": "web_search", "parameters": {"query": "最新疫情数据"}}}
+{"input": "帮我查查怎么减肥最有效", "output": {"tool": "web_search", "parameters": {"query": "减肥最有效方法"}}}
+{"input": "查一下故宫门票多少钱", "output": {"tool": "web_search", "parameters": {"query": "故宫门票价格"}}}
+{"input": "搜索世界最高峰是什么", "output": {"tool": "web_search", "parameters": {"query": "世界最高峰"}}}
+{"input": "我想找一份Java开发的工作，帮我搜搜招聘信息", "output": {"tool": "web_search", "parameters": {"query": "Java开发招聘"}}}
+{"input": "帮我查查今年高考作文题目", "output": {"tool": "web_search", "parameters": {"query": "2025年高考作文题目"}}}
+{"input": "搜一下今天新闻热点", "output": {"tool": "web_search", "parameters": {"query": "今日新闻热点"}}}
+{"input": "帮我查查苹果公司创始人", "output": {"tool": "web_search", "parameters": {"query": "苹果公司创始人"}}}
+{"input": "搜索一下怎么选笔记本电脑", "output": {"tool": "web_search", "parameters": {"query": "笔记本电脑选购指南"}}}
+{"input": "查一下最近有什么新上映的电影", "output": {"tool": "web_search", "parameters": {"query": "最新上映电影"}}}
+{"input": "帮我搜一搜怎么开通微信支付", "output": {"tool": "web_search", "parameters": {"query": "微信支付开通方法"}}}
+{"input": "搜索一下量子计算的最新进展", "output": {"tool": "web_search", "parameters": {"query": "量子计算 最新进展"}}}
+{"input": "帮我查查Python列表推导式的用法", "output": {"tool": "web_search", "parameters": {"query": "Python列表推导式 用法"}}}
+{"input": "今天有什么热点新闻", "output": {"tool": "web_search", "parameters": {"query": "今日热点新闻"}}}
+{"input": "诶，搜一下周杰伦演唱会2025年安排", "output": {"tool": "web_search", "parameters": {"query": "周杰伦 2025 演唱会 安排"}}}
+{"input": "我想知道特斯拉Cybertruck的价格", "output": {"tool": "web_search", "parameters": {"query": "特斯拉Cybertruck 价格"}}}
+{"input": "百度一下故宫门票多少钱", "output": {"tool": "web_search", "parameters": {"query": "故宫门票 价格"}}}
+{"input": "谷歌上查查怎么煮意大利面", "output": {"tool": "web_search", "parameters": {"query": "煮意大利面 方法"}}}
+{"input": "帮我搜一下‘机器学习入门书籍推荐’", "output": {"tool": "web_search", "parameters": {"query": "机器学习入门书籍推荐"}}}
+{"input": "现在最火的电影是什么", "output": {"tool": "web_search", "parameters": {"query": "2025年热门电影"}}}
+{"input": "查一下iPhone 16 Pro Max的参数", "output": {"tool": "web_search", "parameters": {"query": "iPhone 16 Pro Max 参数"}}}
+{"input": "我手机坏了，搜搜附近修手机的地方", "output": {"tool": "web_search", "parameters": {"query": "附近修手机 店铺"}}}
+{"input": "帮我找找《三体》的英文版在哪里买", "output": {"tool": "web_search", "parameters": {"query": "三体 英文版 购买"}}}
+{"input": "搜索一下‘如何提高睡眠质量’的科学研究", "output": {"tool": "web_search", "parameters": {"query": "如何提高睡眠质量 研究"}}}
+{"input": "嗯，搜一下北京到上海的机票价格", "output": {"tool": "web_search", "parameters": {"query": "北京到上海 机票 价格"}}}
+{"input": "帮我查查今年诺贝尔物理学奖得主", "output": {"tool": "web_search", "parameters": {"query": "2025年诺贝尔物理学奖 得主"}}}
+{"input": "我想了解区块链的共识机制有哪些", "output": {"tool": "web_search", "parameters": {"query": "区块链 共识机制 种类"}}}
+{"input": "搜一搜‘如何制作抹茶蛋糕’的步骤", "output": {"tool": "web_search", "parameters": {"query": "抹茶蛋糕 制作步骤"}}}
+{"input": "帮我查一下‘大语言模型’的定义", "output": {"tool": "web_search", "parameters": {"query": "大语言模型 定义"}}}
+{"input": "我正在写论文，搜一下‘气候变化的成因’", "output": {"tool": "web_search", "parameters": {"query": "气候变化 成因"}}}
+{"input": "打开网页搜一下‘鲁迅名言’", "output": {"tool": "web_search", "parameters": {"query": "鲁迅 名言"}}}
+{"input": "我想买双跑鞋，帮我看看亚瑟士的推荐", "output": {"tool": "web_search", "parameters": {"query": "亚瑟士 跑鞋 推荐"}}}
+{"input": "帮我搜一下‘2024年奥运会金牌榜’", "output": {"tool": "web_search", "parameters": {"query": "2024年奥运会 金牌榜"}}}
+{"input": "查查‘高血压患者饮食禁忌’", "output": {"tool": "web_search", "parameters": {"query": "高血压 饮食 禁忌"}}}
+{"input": "我想看看‘ChatGPT和DeepSeek的区别’", "output": {"tool": "web_search", "parameters": {"query": "ChatGPT DeepSeek 区别"}}}
+{"input": "帮我在网上找找‘如何用Python爬取网页’的教程", "output": {"tool": "web_search", "parameters": {"query": "Python 爬取网页 教程"}}}

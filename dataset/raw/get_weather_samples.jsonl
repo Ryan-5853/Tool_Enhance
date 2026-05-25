@@ -1,0 +1,200 @@
+{"input": "北京天气怎么样", "output": {"tool": "get_weather", "parameters": {"city": "北京"}}}
+{"input": "明天上海天气", "output": {"tool": "get_weather", "parameters": {"city": "上海", "date": "2025-01-01"}}}
+{"input": "诶帮我看看明天深圳下不下雨", "output": {"tool": "get_weather", "parameters": {"city": "深圳", "date": "2025-01-01"}}}
+{"input": "我下周要出差，顺带帮我看下上海天气", "output": {"tool": "get_weather", "parameters": {"city": "上海"}}}
+{"input": "查一下广州今天的气温", "output": {"tool": "get_weather", "parameters": {"city": "广州"}}}
+{"input": "后天杭州会下雪吗", "output": {"tool": "get_weather", "parameters": {"city": "杭州", "date": "2025-01-02"}}}
+{"input": "南京天气如何", "output": {"tool": "get_weather", "parameters": {"city": "南京"}}}
+{"input": "帮我查查成都2024年12月31日的天气", "output": {"tool": "get_weather", "parameters": {"city": "成都", "date": "2024-12-31"}}}
+{"input": "武汉明天适合出去旅游吗", "output": {"tool": "get_weather", "parameters": {"city": "武汉", "date": "2025-01-01"}}}
+{"input": "西安天气怎么样，我要去旅游", "output": {"tool": "get_weather", "parameters": {"city": "西安"}}}
+{"input": "我想知道昆明今天的空气质量", "output": {"tool": "get_weather", "parameters": {"city": "昆明"}}}
+{"input": "重庆后天有雨吗", "output": {"tool": "get_weather", "parameters": {"city": "重庆", "date": "2025-01-02"}}}
+{"input": "长沙天气查一下", "output": {"tool": "get_weather", "parameters": {"city": "长沙"}}}
+{"input": "帮我看看香港明天的天气预报", "output": {"tool": "get_weather", "parameters": {"city": "香港", "date": "2025-01-01"}}}
+{"input": "拉萨今天冷吗", "output": {"tool": "get_weather", "parameters": {"city": "拉萨"}}}
+{"input": "我想查一下哈尔滨春节期间天气", "output": {"tool": "get_weather", "parameters": {"city": "哈尔滨"}}}
+{"input": "三亚后天温度多少", "output": {"tool": "get_weather", "parameters": {"city": "三亚", "date": "2025-01-02"}}}
+{"input": "大连明天刮风吗", "output": {"tool": "get_weather", "parameters": {"city": "大连", "date": "2025-01-01"}}}
+{"input": "青岛天气怎么样，我想去玩", "output": {"tool": "get_weather", "parameters": {"city": "青岛"}}}
+{"input": "乌鲁木齐今天有沙尘暴吗", "output": {"tool": "get_weather", "parameters": {"city": "乌鲁木齐"}}}
+{"input": "台北明天的天气怎么样", "output": {"tool": "get_weather", "parameters": {"city": "台北", "date": "2025-01-01"}}}
+{"input": "查查厦门后天的天气", "output": {"tool": "get_weather", "parameters": {"city": "厦门", "date": "2025-01-02"}}}
+{"input": "呼和浩特现在多少度", "output": {"tool": "get_weather", "parameters": {"city": "呼和浩特"}}}
+{"input": "我想知道澳门下周的天气情况", "output": {"tool": "get_weather", "parameters": {"city": "澳门"}}}
+{"input": "宁波今天会刮台风吗", "output": {"tool": "get_weather", "parameters": {"city": "宁波"}}}
+{"input": "北京天气", "output": {"tool": "get_weather", "parameters": {"city": "北京"}}}
+{"input": "诶，明天上海下雨不？", "output": {"tool": "get_weather", "parameters": {"city": "上海", "date": "2025-04-02"}}}
+{"input": "我下周要出差，顺带帮我看下广州天气", "output": {"tool": "get_weather", "parameters": {"city": "广州"}}}
+{"input": "查一下深圳的气温", "output": {"tool": "get_weather", "parameters": {"city": "深圳"}}}
+{"input": "杭州今天会不会刮风？", "output": {"tool": "get_weather", "parameters": {"city": "杭州"}}}
+{"input": "想知道成都2025年5月1日的天气", "output": {"tool": "get_weather", "parameters": {"city": "成都", "date": "2025-05-01"}}}
+{"input": "帮我看看明天南京冷吗？", "output": {"tool": "get_weather", "parameters": {"city": "南京", "date": "2025-04-02"}}}
+{"input": "武汉天气", "output": {"tool": "get_weather", "parameters": {"city": "武汉"}}}
+{"input": "我计划去旅游，查查昆明后天天气", "output": {"tool": "get_weather", "parameters": {"city": "昆明", "date": "2025-04-03"}}}
+{"input": "重庆明天的天气预报", "output": {"tool": "get_weather", "parameters": {"city": "重庆", "date": "2025-04-02"}}}
+{"input": "诶，西安今天有没有雨啊？", "output": {"tool": "get_weather", "parameters": {"city": "西安"}}}
+{"input": "长沙这周六天气怎么样？", "output": {"tool": "get_weather", "parameters": {"city": "长沙", "date": "2025-04-05"}}}
+{"input": "我在北京，今天天气如何？", "output": {"tool": "get_weather", "parameters": {"city": "北京"}}}
+{"input": "明天哈尔滨会下雪吗？", "output": {"tool": "get_weather", "parameters": {"city": "哈尔滨", "date": "2025-04-02"}}}
+{"input": "我想知道上海明天的温度范围", "output": {"tool": "get_weather", "parameters": {"city": "上海", "date": "2025-04-02"}}}
+{"input": "诶，深圳后天热不热？", "output": {"tool": "get_weather", "parameters": {"city": "深圳", "date": "2025-04-03"}}}
+{"input": "最近要搬家，查查天津的天气", "output": {"tool": "get_weather", "parameters": {"city": "天津"}}}
+{"input": "青岛天气怎么样", "output": {"tool": "get_weather", "parameters": {"city": "青岛"}}}
+{"input": "查询贵阳2025年4月10日的天气", "output": {"tool": "get_weather", "parameters": {"city": "贵阳", "date": "2025-04-10"}}}
+{"input": "乌鲁木齐今天有沙尘暴吗？", "output": {"tool": "get_weather", "parameters": {"city": "乌鲁木齐"}}}
+{"input": "拉萨明天冷不冷啊？", "output": {"tool": "get_weather", "parameters": {"city": "拉萨", "date": "2025-04-02"}}}
+{"input": "我下周去厦门出差，帮我看下厦门天气", "output": {"tool": "get_weather", "parameters": {"city": "厦门"}}}
+{"input": "Beijing weather tomorrow", "output": {"tool": "get_weather", "parameters": {"city": "北京", "date": "2025-04-02"}}}
+{"input": "帮我查查纽约的天气", "output": {"tool": "get_weather", "parameters": {"city": "纽约"}}}
+{"input": "明天北京是晴天吗？", "output": {"tool": "get_weather", "parameters": {"city": "北京", "date": "2025-04-02"}}}
+{"input": "北京天气怎么样", "output": {"tool": "get_weather", "parameters": {"city": "北京"}}}
+{"input": "明天深圳下雨吗", "output": {"tool": "get_weather", "parameters": {"city": "深圳", "date": "2025-03-19"}}}
+{"input": "诶帮我看看后天广州的天气", "output": {"tool": "get_weather", "parameters": {"city": "广州", "date": "2025-03-20"}}}
+{"input": "我下周要出差，顺带帮我看下上海天气", "output": {"tool": "get_weather", "parameters": {"city": "上海"}}}
+{"input": "查询杭州今日气温", "output": {"tool": "get_weather", "parameters": {"city": "杭州", "date": "2025-03-18"}}}
+{"input": "武汉会不会下雪", "output": {"tool": "get_weather", "parameters": {"city": "武汉"}}}
+{"input": "帮我查一下成都的天气，顺便搜一下航班", "output": {"tool": "get_weather", "parameters": {"city": "成都"}}}
+{"input": "南京周末天气如何", "output": {"tool": "get_weather", "parameters": {"city": "南京", "date": "2025-03-22"}}}
+{"input": "西安明天温度多少", "output": {"tool": "get_weather", "parameters": {"city": "西安", "date": "2025-03-19"}}}
+{"input": "合肥今天有雨吗", "output": {"tool": "get_weather", "parameters": {"city": "合肥", "date": "2025-03-18"}}}
+{"input": "我想知道长沙的天气情况", "output": {"tool": "get_weather", "parameters": {"city": "长沙"}}}
+{"input": "重庆天气预报", "output": {"tool": "get_weather", "parameters": {"city": "重庆"}}}
+{"input": "看看苏州下周三的天气", "output": {"tool": "get_weather", "parameters": {"city": "苏州", "date": "2025-03-26"}}}
+{"input": "昆明现在冷不冷", "output": {"tool": "get_weather", "parameters": {"city": "昆明"}}}
+{"input": "拉萨有没有大风", "output": {"tool": "get_weather", "parameters": {"city": "拉萨"}}}
+{"input": "我后天去青岛，先看看天气", "output": {"tool": "get_weather", "parameters": {"city": "青岛", "date": "2025-03-20"}}}
+{"input": "大连的天气给我查一下", "output": {"tool": "get_weather", "parameters": {"city": "大连"}}}
+{"input": "天津今天有雾霾吗", "output": {"tool": "get_weather", "parameters": {"city": "天津", "date": "2025-03-18"}}}
+{"input": "厦门明天适合游泳吗", "output": {"tool": "get_weather", "parameters": {"city": "厦门", "date": "2025-03-19"}}}
+{"input": "哈尔滨零下多少度", "output": {"tool": "get_weather", "parameters": {"city": "哈尔滨"}}}
+{"input": "乌鲁木齐下雪了没", "output": {"tool": "get_weather", "parameters": {"city": "乌鲁木齐"}}}
+{"input": "深圳这周日天气怎样", "output": {"tool": "get_weather", "parameters": {"city": "深圳", "date": "2025-03-23"}}}
+{"input": "帮我看看北京明天的风力", "output": {"tool": "get_weather", "parameters": {"city": "北京", "date": "2025-03-19"}}}
+{"input": "广州后天下雨概率高吗", "output": {"tool": "get_weather", "parameters": {"city": "广州", "date": "2025-03-20"}}}
+{"input": "武汉这个周末天气怎么样", "output": {"tool": "get_weather", "parameters": {"city": "武汉", "date": "2025-03-22"}}}
+{"input": "北京今天天气怎么样", "output": {"tool": "get_weather", "parameters": {"city": "北京"}}}
+{"input": "上海明天的天气", "output": {"tool": "get_weather", "parameters": {"city": "上海", "date": "2025-04-09"}}}
+{"input": "诶帮我看看明天深圳下不下雨", "output": {"tool": "get_weather", "parameters": {"city": "深圳", "date": "2025-04-09"}}}
+{"input": "查一下广州的天气", "output": {"tool": "get_weather", "parameters": {"city": "广州"}}}
+{"input": "杭州周六天气如何", "output": {"tool": "get_weather", "parameters": {"city": "杭州", "date": "2025-04-12"}}}
+{"input": "我下周要出差，顺带帮我看下上海天气", "output": {"tool": "get_weather", "parameters": {"city": "上海"}}}
+{"input": "南京今天有雨吗", "output": {"tool": "get_weather", "parameters": {"city": "南京"}}}
+{"input": "帮我查成都温度", "output": {"tool": "get_weather", "parameters": {"city": "成都"}}}
+{"input": "武汉后天天气", "output": {"tool": "get_weather", "parameters": {"city": "武汉", "date": "2025-04-11"}}}
+{"input": "西安天气怎么样", "output": {"tool": "get_weather", "parameters": {"city": "西安"}}}
+{"input": "重庆明天会下雪吗", "output": {"tool": "get_weather", "parameters": {"city": "重庆", "date": "2025-04-09"}}}
+{"input": "我想知道长沙的天气情况", "output": {"tool": "get_weather", "parameters": {"city": "长沙"}}}
+{"input": "苏州未来三天的天气呢", "output": {"tool": "get_weather", "parameters": {"city": "苏州"}}}
+{"input": "乌鲁木齐今天最高气温多少", "output": {"tool": "get_weather", "parameters": {"city": "乌鲁木齐"}}}
+{"input": "看看大连的天气", "output": {"tool": "get_weather", "parameters": {"city": "大连"}}}
+{"input": "哈尔滨明天晚上下雨吗", "output": {"tool": "get_weather", "parameters": {"city": "哈尔滨", "date": "2025-04-09"}}}
+{"input": "昆明天气查询", "output": {"tool": "get_weather", "parameters": {"city": "昆明"}}}
+{"input": "帮我查拉萨5月1号的天气", "output": {"tool": "get_weather", "parameters": {"city": "拉萨", "date": "2025-05-01"}}}
+{"input": "厦门今天风和日丽吗", "output": {"tool": "get_weather", "parameters": {"city": "厦门"}}}
+{"input": "沈阳周末天气怎么样", "output": {"tool": "get_weather", "parameters": {"city": "沈阳", "date": "2025-04-12"}}}
+{"input": "青岛明天要不要带伞", "output": {"tool": "get_weather", "parameters": {"city": "青岛", "date": "2025-04-09"}}}
+{"input": "天津现在多少度", "output": {"tool": "get_weather", "parameters": {"city": "天津"}}}
+{"input": "郑州最近三天有雨吗", "output": {"tool": "get_weather", "parameters": {"city": "郑州"}}}
+{"input": "南昌的空气质量怎么样", "output": {"tool": "get_weather", "parameters": {"city": "南昌"}}}
+{"input": "香港的天气咋样", "output": {"tool": "get_weather", "parameters": {"city": "香港"}}}
+{"input": "北京天气怎么样", "output": {"tool": "get_weather", "parameters": {"city": "北京"}}}
+{"input": "诶帮我看看明天深圳下不下雨", "output": {"tool": "get_weather", "parameters": {"city": "深圳", "date": "2025-10-15"}}}
+{"input": "我下周要出差，顺带帮我看下上海天气", "output": {"tool": "get_weather", "parameters": {"city": "上海"}}}
+{"input": "广州今天气温多少", "output": {"tool": "get_weather", "parameters": {"city": "广州", "date": "2025-10-14"}}}
+{"input": "查一下成都的天气", "output": {"tool": "get_weather", "parameters": {"city": "成都"}}}
+{"input": "杭州明天会不会下雨", "output": {"tool": "get_weather", "parameters": {"city": "杭州", "date": "2025-10-15"}}}
+{"input": "帮我查查武汉后天天气", "output": {"tool": "get_weather", "parameters": {"city": "武汉", "date": "2025-10-16"}}}
+{"input": "南京天气如何", "output": {"tool": "get_weather", "parameters": {"city": "南京"}}}
+{"input": "我想知道重庆今天天气怎么样", "output": {"tool": "get_weather", "parameters": {"city": "重庆", "date": "2025-10-14"}}}
+{"input": "西安下周六天气怎么样", "output": {"tool": "get_weather", "parameters": {"city": "西安", "date": "2025-10-18"}}}
+{"input": "长沙的天气怎么样，我要去旅游", "output": {"tool": "get_weather", "parameters": {"city": "长沙"}}}
+{"input": "天气预报查一下天津", "output": {"tool": "get_weather", "parameters": {"city": "天津"}}}
+{"input": "苏州明天温度高吗", "output": {"tool": "get_weather", "parameters": {"city": "苏州", "date": "2025-10-15"}}}
+{"input": "帮我看看青岛这周六的天气", "output": {"tool": "get_weather", "parameters": {"city": "青岛", "date": "2025-10-18"}}}
+{"input": "大连天气查询", "output": {"tool": "get_weather", "parameters": {"city": "大连"}}}
+{"input": "合肥未来三天天气如何", "output": {"tool": "get_weather", "parameters": {"city": "合肥"}}}
+{"input": "昆明今天有雨吗", "output": {"tool": "get_weather", "parameters": {"city": "昆明", "date": "2025-10-14"}}}
+{"input": "哈尔滨明天冷不冷", "output": {"tool": "get_weather", "parameters": {"city": "哈尔滨", "date": "2025-10-15"}}}
+{"input": "乌鲁木齐的天气怎么样", "output": {"tool": "get_weather", "parameters": {"city": "乌鲁木齐"}}}
+{"input": "拉萨后天有雪吗", "output": {"tool": "get_weather", "parameters": {"city": "拉萨", "date": "2025-10-16"}}}
+{"input": "厦门这周末天气如何", "output": {"tool": "get_weather", "parameters": {"city": "厦门"}}}
+{"input": "帮我查一下济南2025年10月20日的天气", "output": {"tool": "get_weather", "parameters": {"city": "济南", "date": "2025-10-20"}}}
+{"input": "宁夏银川的天气呢", "output": {"tool": "get_weather", "parameters": {"city": "银川"}}}
+{"input": "香港明天天气怎么样", "output": {"tool": "get_weather", "parameters": {"city": "香港", "date": "2025-10-15"}}}
+{"input": "台北今天气温多少度", "output": {"tool": "get_weather", "parameters": {"city": "台北", "date": "2025-10-14"}}}
+{"input": "北京天气怎么样", "output": {"tool": "get_weather", "parameters": {"city": "北京"}}}
+{"input": "明天深圳下雨吗", "output": {"tool": "get_weather", "parameters": {"city": "深圳", "date": "2025-04-15"}}}
+{"input": "我不想带伞，帮我看看广州今天有雨没", "output": {"tool": "get_weather", "parameters": {"city": "广州", "date": "2025-04-14"}}}
+{"input": "我下周要出差，顺带帮我看下上海天气", "output": {"tool": "get_weather", "parameters": {"city": "上海"}}}
+{"input": "查一下东京明天的气温", "output": {"tool": "get_weather", "parameters": {"city": "东京", "date": "2025-04-15"}}}
+{"input": "成都今天冷吗", "output": {"tool": "get_weather", "parameters": {"city": "成都"}}}
+{"input": "杭州后天会下雪吗", "output": {"tool": "get_weather", "parameters": {"city": "杭州", "date": "2025-04-16"}}}
+{"input": "帮我看看纽约天气怎么样", "output": {"tool": "get_weather", "parameters": {"city": "纽约"}}}
+{"input": "伦敦4月20号天气如何", "output": {"tool": "get_weather", "parameters": {"city": "伦敦", "date": "2025-04-20"}}}
+{"input": "巴黎今天风力大吗", "output": {"tool": "get_weather", "parameters": {"city": "巴黎"}}}
+{"input": "悉尼明天最高温度多少", "output": {"tool": "get_weather", "parameters": {"city": "悉尼", "date": "2025-04-15"}}}
+{"input": "南京后天有雨吗", "output": {"tool": "get_weather", "parameters": {"city": "南京", "date": "2025-04-16"}}}
+{"input": "武汉最近几天气温怎么样", "output": {"tool": "get_weather", "parameters": {"city": "武汉"}}}
+{"input": "西安明天适合出行吗", "output": {"tool": "get_weather", "parameters": {"city": "西安", "date": "2025-04-15"}}}
+{"input": "重庆现在的天气", "output": {"tool": "get_weather", "parameters": {"city": "重庆"}}}
+{"input": "帮我查查东京4月10号的天气", "output": {"tool": "get_weather", "parameters": {"city": "东京", "date": "2025-04-10"}}}
+{"input": "上海明天会有台风吗", "output": {"tool": "get_weather", "parameters": {"city": "上海", "date": "2025-04-15"}}}
+{"input": "广州五一那天的天气", "output": {"tool": "get_weather", "parameters": {"city": "广州", "date": "2025-05-01"}}}
+{"input": "北京从这个周末开始天气如何", "output": {"tool": "get_weather", "parameters": {"city": "北京"}}}
+{"input": "我要去深圳出差，看看明天天气", "output": {"tool": "get_weather", "parameters": {"city": "深圳", "date": "2025-04-15"}}}
+{"input": "呼和浩特今天有没有沙尘暴", "output": {"tool": "get_weather", "parameters": {"city": "呼和浩特"}}}
+{"input": "乌鲁木齐下周一气温", "output": {"tool": "get_weather", "parameters": {"city": "乌鲁木齐", "date": "2025-04-21"}}}
+{"input": "香港明天会不会下雨", "output": {"tool": "get_weather", "parameters": {"city": "香港", "date": "2025-04-15"}}}
+{"input": "拉萨天气怎么样", "output": {"tool": "get_weather", "parameters": {"city": "拉萨"}}}
+{"input": "三亚今天适合游泳吗", "output": {"tool": "get_weather", "parameters": {"city": "三亚"}}}
+{"input": "北京天气怎么样", "output": {"tool": "get_weather", "parameters": {"city": "北京"}}}
+{"input": "上海今天热不热", "output": {"tool": "get_weather", "parameters": {"city": "上海"}}}
+{"input": "诶帮我看看深圳现在下雨没", "output": {"tool": "get_weather", "parameters": {"city": "深圳"}}}
+{"input": "我下周要出差，顺带帮我看下广州天气", "output": {"tool": "get_weather", "parameters": {"city": "广州"}}}
+{"input": "查一下成都的天气", "output": {"tool": "get_weather", "parameters": {"city": "成都"}}}
+{"input": "杭州现在多少度", "output": {"tool": "get_weather", "parameters": {"city": "杭州"}}}
+{"input": "武汉天气咋样", "output": {"tool": "get_weather", "parameters": {"city": "武汉"}}}
+{"input": "重庆今天适合出门吗", "output": {"tool": "get_weather", "parameters": {"city": "重庆"}}}
+{"input": "南京天气好不好", "output": {"tool": "get_weather", "parameters": {"city": "南京"}}}
+{"input": "西安的天气状况", "output": {"tool": "get_weather", "parameters": {"city": "西安"}}}
+{"input": "帮我查昆明今天有没有雨", "output": {"tool": "get_weather", "parameters": {"city": "昆明"}}}
+{"input": "长沙现在体感温度多少", "output": {"tool": "get_weather", "parameters": {"city": "长沙"}}}
+{"input": "我想知道苏州的实时天气", "output": {"tool": "get_weather", "parameters": {"city": "苏州"}}}
+{"input": "大连今天风大不大", "output": {"tool": "get_weather", "parameters": {"city": "大连"}}}
+{"input": "哈尔滨冷不冷现在", "output": {"tool": "get_weather", "parameters": {"city": "哈尔滨"}}}
+{"input": "郑州的空气质量怎么样……哦先看天气吧", "output": {"tool": "get_weather", "parameters": {"city": "郑州"}}}
+{"input": "天津今天会下雪吗", "output": {"tool": "get_weather", "parameters": {"city": "天津"}}}
+{"input": "搜索一下北京天气", "output": {"tool": "get_weather", "parameters": {"city": "北京"}}}
+{"input": "搜一下成都的天气新闻", "output": {"tool": "get_weather", "parameters": {"city": "成都"}}}
+{"input": "查天气上海", "output": {"tool": "get_weather", "parameters": {"city": "上海"}}}
+{"input": "我今天要去厦门，看看那边天气", "output": {"tool": "get_weather", "parameters": {"city": "厦门"}}}
+{"input": "青岛现在适合游泳吗", "output": {"tool": "get_weather", "parameters": {"city": "青岛"}}}
+{"input": "珠海天气怎么样，顺便帮我查下航班", "output": {"tool": "get_weather", "parameters": {"city": "珠海"}}}
+{"input": "拉萨的气温多少", "output": {"tool": "get_weather", "parameters": {"city": "拉萨"}}}
+{"input": "香港今天湿度大吗", "output": {"tool": "get_weather", "parameters": {"city": "香港"}}}
+{"input": "北京天气怎么样", "output": {"tool": "get_weather", "parameters": {"city": "北京"}}}
+{"input": "上海今天热不热", "output": {"tool": "get_weather", "parameters": {"city": "上海"}}}
+{"input": "诶帮我看看明天深圳下不下雨", "output": {"tool": "get_weather", "parameters": {"city": "深圳"}}}
+{"input": "我下周要出差，顺带帮我看下上海天气", "output": {"tool": "get_weather", "parameters": {"city": "上海"}}}
+{"input": "查一下广州的天气", "output": {"tool": "get_weather", "parameters": {"city": "广州"}}}
+{"input": "杭州现在气温多少度", "output": {"tool": "get_weather", "parameters": {"city": "杭州"}}}
+{"input": "成都今天有雾霾吗", "output": {"tool": "get_weather", "parameters": {"city": "成都"}}}
+{"input": "帮我看看重庆冷不冷", "output": {"tool": "get_weather", "parameters": {"city": "重庆"}}}
+{"input": "武汉天气如何", "output": {"tool": "get_weather", "parameters": {"city": "武汉"}}}
+{"input": "南京今天会不会下雨", "output": {"tool": "get_weather", "parameters": {"city": "南京"}}}
+{"input": "我想知道西安现在的天气", "output": {"tool": "get_weather", "parameters": {"city": "西安"}}}
+{"input": "长沙空气质量怎么样？哦对还有天气", "output": {"tool": "get_weather", "parameters": {"city": "长沙"}}}
+{"input": "今天香港天气适合出门吗", "output": {"tool": "get_weather", "parameters": {"city": "香港"}}}
+{"input": "帮我查查东京的气温", "output": {"tool": "get_weather", "parameters": {"city": "东京"}}}
+{"input": "伦敦现在天气怎么样", "output": {"tool": "get_weather", "parameters": {"city": "伦敦"}}}
+{"input": "纽约今天下雨吗", "output": {"tool": "get_weather", "parameters": {"city": "纽约"}}}
+{"input": "悉尼此时的气温多少", "output": {"tool": "get_weather", "parameters": {"city": "悉尼"}}}
+{"input": "巴黎天气好吗", "output": {"tool": "get_weather", "parameters": {"city": "巴黎"}}}
+{"input": "哈尔滨的天气情况", "output": {"tool": "get_weather", "parameters": {"city": "哈尔滨"}}}
+{"input": "我想搜一下拉萨的新闻……不，先看天气", "output": {"tool": "get_weather", "parameters": {"city": "拉萨"}}}
+{"input": "明天去苏州玩，看看当天天气", "output": {"tool": "get_weather", "parameters": {"city": "苏州"}}}
+{"input": "昆明四季如春，现在实际温度多少", "output": {"tool": "get_weather", "parameters": {"city": "昆明"}}}
+{"input": "帮我计算一下2+3，然后顺便看看广州天气", "output": {"tool": "get_weather", "parameters": {"city": "广州"}}}
+{"input": "今天北京风和日丽吗", "output": {"tool": "get_weather", "parameters": {"city": "北京"}}}
+{"input": "查询乌鲁木齐当前天气", "output": {"tool": "get_weather", "parameters": {"city": "乌鲁木齐"}}}

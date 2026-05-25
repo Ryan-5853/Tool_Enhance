@@ -1,0 +1,200 @@
+{"input": "找几张猫咪的图片", "output": {"tool": "image_search", "parameters": {"query": "猫咪"}}}
+{"input": "给我搜搜长城的高清图", "output": {"tool": "image_search", "parameters": {"query": "长城", "count": 10}}}
+{"input": "我想看巴黎铁塔的照片", "output": {"tool": "image_search", "parameters": {"query": "巴黎铁塔"}}}
+{"input": "有没有日落大海的风景图？发几张", "output": {"tool": "image_search", "parameters": {"query": "日落大海风景", "count": 5}}}
+{"input": "帮我搜一些可爱狗狗的图片", "output": {"tool": "image_search", "parameters": {"query": "可爱狗狗"}}}
+{"input": "找点美食图片，要高清的", "output": {"tool": "image_search", "parameters": {"query": "美食", "count": 10}}}
+{"input": "搜一下故宫的照片", "output": {"tool": "image_search", "parameters": {"query": "故宫"}}}
+{"input": "我要看樱花盛开的图片", "output": {"tool": "image_search", "parameters": {"query": "樱花盛开"}}}
+{"input": "给我找一些极光的照片", "output": {"tool": "image_search", "parameters": {"query": "极光"}}}
+{"input": "搜点搞笑表情包", "output": {"tool": "image_search", "parameters": {"query": "搞笑表情包"}}}
+{"input": "找几张星空摄影作品", "output": {"tool": "image_search", "parameters": {"query": "星空摄影"}}}
+{"input": "有没有泰姬陵的图片？", "output": {"tool": "image_search", "parameters": {"query": "泰姬陵"}}}
+{"input": "帮我搜搜埃菲尔铁塔的高清大图", "output": {"tool": "image_search", "parameters": {"query": "埃菲尔铁塔", "count": 5}}}
+{"input": "我想要一些黑白风格的照片", "output": {"tool": "image_search", "parameters": {"query": "黑白风格照片"}}}
+{"input": "找点儿童节主题的图片", "output": {"tool": "image_search", "parameters": {"query": "儿童节"}}}
+{"input": "帮我搜一下中秋节相关的图", "output": {"tool": "image_search", "parameters": {"query": "中秋节"}}}
+{"input": "我想看海底世界的图片", "output": {"tool": "image_search", "parameters": {"query": "海底世界"}}}
+{"input": "有没有大熊猫的可爱照片？", "output": {"tool": "image_search", "parameters": {"query": "大熊猫可爱"}}}
+{"input": "搜点关于太空的图片", "output": {"tool": "image_search", "parameters": {"query": "太空"}}}
+{"input": "给我找几张汽车的图片", "output": {"tool": "image_search", "parameters": {"query": "汽车"}}}
+{"input": "帮我搜搜玫瑰花的高清图，要10张", "output": {"tool": "image_search", "parameters": {"query": "玫瑰花", "count": 10}}}
+{"input": "我想看一些抽象艺术画作", "output": {"tool": "image_search", "parameters": {"query": "抽象艺术"}}}
+{"input": "找一下北京天安门的图片", "output": {"tool": "image_search", "parameters": {"query": "北京天安门"}}}
+{"input": "有没有黄山的风景照？", "output": {"tool": "image_search", "parameters": {"query": "黄山风景"}}}
+{"input": "给我搜一些动漫壁纸", "output": {"tool": "image_search", "parameters": {"query": "动漫壁纸"}}}
+{"input": "找点水果的高清图", "output": {"tool": "image_search", "parameters": {"query": "水果", "count": 8}}}
+{"input": "搜几张婚礼现场的图片", "output": {"tool": "image_search", "parameters": {"query": "婚礼现场"}}}
+{"input": "我想要一些关于秋天的图片", "output": {"tool": "image_search", "parameters": {"query": "秋天"}}}
+{"input": "帮我找找古代宫殿的图", "output": {"tool": "image_search", "parameters": {"query": "古代宫殿"}}}
+{"input": "有没有小狗和小猫在一起的图片？", "output": {"tool": "image_search", "parameters": {"query": "小狗小猫一起"}}}
+{"input": "搜几张下雨天的图片", "output": {"tool": "image_search", "parameters": {"query": "下雨天"}}}
+{"input": "我想看一些城市夜景的照片", "output": {"tool": "image_search", "parameters": {"query": "城市夜景"}}}
+{"input": "给我找找海边的日落图", "output": {"tool": "image_search", "parameters": {"query": "海边日落"}}}
+{"input": "搜点关于足球的图片", "output": {"tool": "image_search", "parameters": {"query": "足球"}}}
+{"input": "帮我找一下埃菲尔铁塔的图片，要10张高清的", "output": {"tool": "image_search", "parameters": {"query": "埃菲尔铁塔", "count": 10}}}
+{"input": "我要找一些关于春节的图片", "output": {"tool": "image_search", "parameters": {"query": "春节"}}}
+{"input": "有没有荷花的图片？来几张", "output": {"tool": "image_search", "parameters": {"query": "荷花", "count": 5}}}
+{"input": "我想看古代美女的画像", "output": {"tool": "image_search", "parameters": {"query": "古代美女画像"}}}
+{"input": "搜一些关于数学公式的图片", "output": {"tool": "image_search", "parameters": {"query": "数学公式"}}}
+{"input": "给我找找旅行的风景图", "output": {"tool": "image_search", "parameters": {"query": "旅行风景"}}}
+{"input": "帮我搜一下火山的图片", "output": {"tool": "image_search", "parameters": {"query": "火山"}}}
+{"input": "找几张关于篮球的图片", "output": {"tool": "image_search", "parameters": {"query": "篮球"}}}
+{"input": "我想要一些花鸟画的高清图", "output": {"tool": "image_search", "parameters": {"query": "花鸟画", "count": 10}}}
+{"input": "搜一搜极地冰川的照片", "output": {"tool": "image_search", "parameters": {"query": "极地冰川"}}}
+{"input": "有没有关于圣诞节的图片？", "output": {"tool": "image_search", "parameters": {"query": "圣诞节"}}}
+{"input": "帮我找找金字塔的图片", "output": {"tool": "image_search", "parameters": {"query": "金字塔"}}}
+{"input": "我想看一些手绘风格的插画", "output": {"tool": "image_search", "parameters": {"query": "手绘插画"}}}
+{"input": "搜几张关于咖啡的图片", "output": {"tool": "image_search", "parameters": {"query": "咖啡"}}}
+{"input": "给我找找沙漠的图片", "output": {"tool": "image_search", "parameters": {"query": "沙漠"}}}
+{"input": "我要找一些关于彩虹的图片", "output": {"tool": "image_search", "parameters": {"query": "彩虹"}}}
+{"input": "帮我搜一下猫的图片", "output": {"tool": "image_search", "parameters": {"query": "猫", "count": 10}}}
+{"input": "找几张风景照片", "output": {"tool": "image_search", "parameters": {"query": "风景", "count": 10}}}
+{"input": "我要看大熊猫的图片", "output": {"tool": "image_search", "parameters": {"query": "大熊猫", "count": 10}}}
+{"input": "搜一下长城的高清图", "output": {"tool": "image_search", "parameters": {"query": "长城 高清", "count": 10}}}
+{"input": "给我找5张狗狗的照片", "output": {"tool": "image_search", "parameters": {"query": "狗", "count": 5}}}
+{"input": "有没有蓝天白云的图片？", "output": {"tool": "image_search", "parameters": {"query": "蓝天 白云", "count": 10}}}
+{"input": "我要搜一些美食图片", "output": {"tool": "image_search", "parameters": {"query": "美食", "count": 10}}}
+{"input": "帮我找3张星空图", "output": {"tool": "image_search", "parameters": {"query": "星空", "count": 3}}}
+{"input": "搜一下故宫的照片", "output": {"tool": "image_search", "parameters": {"query": "故宫", "count": 10}}}
+{"input": "找几张极光的图片看看", "output": {"tool": "image_search", "parameters": {"query": "极光", "count": 10}}}
+{"input": "给我看看海边的图片", "output": {"tool": "image_search", "parameters": {"query": "海边", "count": 10}}}
+{"input": "搜几张抽象艺术画", "output": {"tool": "image_search", "parameters": {"query": "抽象艺术", "count": 10}}}
+{"input": "我要找一些动漫壁纸", "output": {"tool": "image_search", "parameters": {"query": "动漫 壁纸", "count": 10}}}
+{"input": "帮我搜一下埃菲尔铁塔的图片", "output": {"tool": "image_search", "parameters": {"query": "埃菲尔铁塔", "count": 10}}}
+{"input": "找两张老虎的照片", "output": {"tool": "image_search", "parameters": {"query": "老虎", "count": 2}}}
+{"input": "有没有日落时的图片？", "output": {"tool": "image_search", "parameters": {"query": "日落", "count": 10}}}
+{"input": "搜一些瑜伽姿势的图片", "output": {"tool": "image_search", "parameters": {"query": "瑜伽 姿势", "count": 10}}}
+{"input": "我要看瀑布的图片", "output": {"tool": "image_search", "parameters": {"query": "瀑布", "count": 10}}}
+{"input": "帮我找一下太空的图片", "output": {"tool": "image_search", "parameters": {"query": "太空", "count": 10}}}
+{"input": "搜几张小猫睡觉的图", "output": {"tool": "image_search", "parameters": {"query": "小猫 睡觉", "count": 10}}}
+{"input": "给我搜一些花朵的图片", "output": {"tool": "image_search", "parameters": {"query": "花", "count": 10}}}
+{"input": "我要找圣诞节装饰的图片", "output": {"tool": "image_search", "parameters": {"query": "圣诞节 装饰", "count": 10}}}
+{"input": "搜一下热带雨林的图片", "output": {"tool": "image_search", "parameters": {"query": "热带雨林", "count": 10}}}
+{"input": "帮我找两张古代建筑的图", "output": {"tool": "image_search", "parameters": {"query": "古代建筑", "count": 2}}}
+{"input": "有没有海洋生物的图片？", "output": {"tool": "image_search", "parameters": {"query": "海洋生物", "count": 10}}}
+{"input": "搜一些咖啡拉花的图片", "output": {"tool": "image_search", "parameters": {"query": "咖啡 拉花", "count": 10}}}
+{"input": "我要看雪山的照片", "output": {"tool": "image_search", "parameters": {"query": "雪山", "count": 10}}}
+{"input": "帮我找一下城市夜景的图片", "output": {"tool": "image_search", "parameters": {"query": "城市 夜景", "count": 10}}}
+{"input": "搜几张狗狗和猫在一起的图片", "output": {"tool": "image_search", "parameters": {"query": "狗 猫 一起", "count": 10}}}
+{"input": "给我找1张爱因斯坦的肖像", "output": {"tool": "image_search", "parameters": {"query": "爱因斯坦 肖像", "count": 1}}}
+{"input": "有没有彩虹的图片？", "output": {"tool": "image_search", "parameters": {"query": "彩虹", "count": 10}}}
+{"input": "搜一些樱花开放的图片", "output": {"tool": "image_search", "parameters": {"query": "樱花 开放", "count": 10}}}
+{"input": "我要看闪电的图片", "output": {"tool": "image_search", "parameters": {"query": "闪电", "count": 10}}}
+{"input": "帮我搜一下古代战船的图片", "output": {"tool": "image_search", "parameters": {"query": "古代 战船", "count": 10}}}
+{"input": "给我找3张卡通人物的图片", "output": {"tool": "image_search", "parameters": {"query": "卡通人物", "count": 3}}}
+{"input": "搜一下沙漠的图片", "output": {"tool": "image_search", "parameters": {"query": "沙漠", "count": 10}}}
+{"input": "我要找一些节日烟花的图片", "output": {"tool": "image_search", "parameters": {"query": "节日 烟花", "count": 10}}}
+{"input": "有没有薰衣草田的图？", "output": {"tool": "image_search", "parameters": {"query": "薰衣草田", "count": 10}}}
+{"input": "搜几张可爱兔子的图片", "output": {"tool": "image_search", "parameters": {"query": "可爱 兔子", "count": 10}}}
+{"input": "帮我找一下火箭发射的图片", "output": {"tool": "image_search", "parameters": {"query": "火箭 发射", "count": 10}}}
+{"input": "我要看蒙娜丽莎的图片", "output": {"tool": "image_search", "parameters": {"query": "蒙娜丽莎", "count": 10}}}
+{"input": "搜一些中国水墨画的图片", "output": {"tool": "image_search", "parameters": {"query": "中国 水墨画", "count": 10}}}
+{"input": "给我找4张海底世界的图片", "output": {"tool": "image_search", "parameters": {"query": "海底世界", "count": 4}}}
+{"input": "有没有极简风格的壁纸图片？", "output": {"tool": "image_search", "parameters": {"query": "极简 风格 壁纸", "count": 10}}}
+{"input": "搜一下东京塔的图片", "output": {"tool": "image_search", "parameters": {"query": "东京塔", "count": 10}}}
+{"input": "我要找一些落叶秋天的图片", "output": {"tool": "image_search", "parameters": {"query": "落叶 秋天", "count": 10}}}
+{"input": "帮我搜一下古代书法作品图片", "output": {"tool": "image_search", "parameters": {"query": "古代 书法 作品", "count": 10}}}
+{"input": "有木有银河的照片？", "output": {"tool": "image_search", "parameters": {"query": "银河", "count": 10}}}
+{"input": "给我看几张动漫风景图", "output": {"tool": "image_search", "parameters": {"query": "动漫 风景", "count": 10}}}
+{"input": "搜一下草原的图片，来10张", "output": {"tool": "image_search", "parameters": {"query": "草原", "count": 10}}}
+{"input": "我要找一些关于人工智能的图片", "output": {"tool": "image_search", "parameters": {"query": "人工智能", "count": 10}}}
+{"input": "搜索猫咪图片", "output": {"tool": "image_search", "parameters": {"query": "猫咪"}}}
+{"input": "帮我找几张风景照", "output": {"tool": "image_search", "parameters": {"query": "风景", "count": 5}}}
+{"input": "我要看可爱的狗狗照片", "output": {"tool": "image_search", "parameters": {"query": "可爱的狗狗"}}}
+{"input": "找找美食图片，要10张", "output": {"tool": "image_search", "parameters": {"query": "美食", "count": 10}}}
+{"input": "查一下日落图片", "output": {"tool": "image_search", "parameters": {"query": "日落"}}}
+{"input": "给我搜搜星空图片", "output": {"tool": "image_search", "parameters": {"query": "星空"}}}
+{"input": "我电脑桌面上想放个壁纸，帮我找几张自然风景", "output": {"tool": "image_search", "parameters": {"query": "自然风景壁纸", "count": 5}}}
+{"input": "能帮我看看有没有熊猫的图片吗", "output": {"tool": "image_search", "parameters": {"query": "熊猫"}}}
+{"input": "想要一些动漫头像", "output": {"tool": "image_search", "parameters": {"query": "动漫头像"}}}
+{"input": "搜一下故宫的照片", "output": {"tool": "image_search", "parameters": {"query": "故宫"}}}
+{"input": "找点搞笑表情包", "output": {"tool": "image_search", "parameters": {"query": "搞笑表情包"}}}
+{"input": "我要找一张巴黎铁塔的图片", "output": {"tool": "image_search", "parameters": {"query": "巴黎铁塔"}}}
+{"input": "帮我搜些花的高清图", "output": {"tool": "image_search", "parameters": {"query": "花 高清"}}}
+{"input": "看看最新款的汽车图片", "output": {"tool": "image_search", "parameters": {"query": "最新款汽车"}}}
+{"input": "搜一下鲸鱼图片", "output": {"tool": "image_search", "parameters": {"query": "鲸鱼"}}}
+{"input": "找几张极光的照片", "output": {"tool": "image_search", "parameters": {"query": "极光", "count": 5}}}
+{"input": "有没有哈利波特的剧照", "output": {"tool": "image_search", "parameters": {"query": "哈利波特 剧照"}}}
+{"input": "我想要几张生日蛋糕的图片", "output": {"tool": "image_search", "parameters": {"query": "生日蛋糕"}}}
+{"input": "给我看看夏天的海边", "output": {"tool": "image_search", "parameters": {"query": "夏天 海边"}}}
+{"input": "搜索关于太空的图片", "output": {"tool": "image_search", "parameters": {"query": "太空"}}}
+{"input": "帮我找找长颈鹿的照片", "output": {"tool": "image_search", "parameters": {"query": "长颈鹿"}}}
+{"input": "我想看一些抽象画", "output": {"tool": "image_search", "parameters": {"query": "抽象画"}}}
+{"input": "搜一下古代建筑图片", "output": {"tool": "image_search", "parameters": {"query": "古代建筑"}}}
+{"input": "找些可爱的猫猫图片，8张", "output": {"tool": "image_search", "parameters": {"query": "可爱的猫猫", "count": 8}}}
+{"input": "我要找一张爱因斯坦的照片", "output": {"tool": "image_search", "parameters": {"query": "爱因斯坦"}}}
+{"input": "帮我搜一下玫瑰花的高清壁纸", "output": {"tool": "image_search", "parameters": {"query": "玫瑰花 壁纸"}}}
+{"input": "搜搜最新的科技产品图片", "output": {"tool": "image_search", "parameters": {"query": "最新科技产品"}}}
+{"input": "找几张中秋节相关的图片", "output": {"tool": "image_search", "parameters": {"query": "中秋节"}}}
+{"input": "我想看一些恐怖图片", "output": {"tool": "image_search", "parameters": {"query": "恐怖"}}}
+{"input": "帮我搜一下世界杯的精彩瞬间图片", "output": {"tool": "image_search", "parameters": {"query": "世界杯 精彩瞬间"}}}
+{"input": "找个雪山风景图", "output": {"tool": "image_search", "parameters": {"query": "雪山风景"}}}
+{"input": "搜一下伦敦眼图片", "output": {"tool": "image_search", "parameters": {"query": "伦敦眼"}}}
+{"input": "我要找一些婚礼现场布置的图片", "output": {"tool": "image_search", "parameters": {"query": "婚礼现场布置"}}}
+{"input": "帮我搜搜小狗的表情包", "output": {"tool": "image_search", "parameters": {"query": "小狗表情包"}}}
+{"input": "找找关于编程的幽默图片", "output": {"tool": "image_search", "parameters": {"query": "编程 幽默图片"}}}
+{"input": "我朋友生日，帮我找一张生日祝福图片", "output": {"tool": "image_search", "parameters": {"query": "生日祝福图片"}}}
+{"input": "搜一下中国地图图片", "output": {"tool": "image_search", "parameters": {"query": "中国地图"}}}
+{"input": "我要看一些知名画作的高清图", "output": {"tool": "image_search", "parameters": {"query": "知名画作 高清"}}}
+{"input": "帮我找找关于旅行的图片，要10张", "output": {"tool": "image_search", "parameters": {"query": "旅行", "count": 10}}}
+{"input": "我想搜一张龙的照片", "output": {"tool": "image_search", "parameters": {"query": "龙"}}}
+{"input": "搜一下瀑布图片", "output": {"tool": "image_search", "parameters": {"query": "瀑布"}}}
+{"input": "给我看看哈利波特电影中的城堡图片", "output": {"tool": "image_search", "parameters": {"query": "哈利波特 城堡"}}}
+{"input": "找些关于星座的图片", "output": {"tool": "image_search", "parameters": {"query": "星座"}}}
+{"input": "帮我搜搜NBA球星的高清照片", "output": {"tool": "image_search", "parameters": {"query": "NBA球星 高清"}}}
+{"input": "我想要一张绿色森林的图片", "output": {"tool": "image_search", "parameters": {"query": "绿色森林"}}}
+{"input": "搜一下最新的手机壁纸", "output": {"tool": "image_search", "parameters": {"query": "最新手机壁纸"}}}
+{"input": "找一些关于成功励志的图片", "output": {"tool": "image_search", "parameters": {"query": "成功励志图片"}}}
+{"input": "帮我看看有没有大熊猫吃竹子的图片", "output": {"tool": "image_search", "parameters": {"query": "大熊猫吃竹子"}}}
+{"input": "搜搜晚霞图片", "output": {"tool": "image_search", "parameters": {"query": "晚霞"}}}
+{"input": "我想看一些城市夜景的照片，来5张", "output": {"tool": "image_search", "parameters": {"query": "城市夜景", "count": 5}}}
+{"input": "帮我找一些猫咪的图片", "output": {"tool": "image_search", "parameters": {"query": "猫咪"}}}
+{"input": "搜索日落风景的图片", "output": {"tool": "image_search", "parameters": {"query": "日落风景"}}}
+{"input": "来几张可爱狗狗的照片", "output": {"tool": "image_search", "parameters": {"query": "可爱狗狗"}}}
+{"input": "我要看巴黎埃菲尔铁塔的图片", "output": {"tool": "image_search", "parameters": {"query": "巴黎埃菲尔铁塔"}}}
+{"input": "找点美食图片看看", "output": {"tool": "image_search", "parameters": {"query": "美食"}}}
+{"input": "搜索宇宙星云的图片", "output": {"tool": "image_search", "parameters": {"query": "宇宙星云"}}}
+{"input": "帮我搜一些关于花的照片", "output": {"tool": "image_search", "parameters": {"query": "花"}}}
+{"input": "我想看大海的图片", "output": {"tool": "image_search", "parameters": {"query": "大海"}}}
+{"input": "找几张自然风光的图片", "output": {"tool": "image_search", "parameters": {"query": "自然风光"}}}
+{"input": "搜一下蒙娜丽莎的图片", "output": {"tool": "image_search", "parameters": {"query": "蒙娜丽莎"}}}
+{"input": "给我几张汽车的图片", "output": {"tool": "image_search", "parameters": {"query": "汽车"}}}
+{"input": "我要找彩虹的图片", "output": {"tool": "image_search", "parameters": {"query": "彩虹"}}}
+{"input": "找一些关于秋天的图片", "output": {"tool": "image_search", "parameters": {"query": "秋天"}}}
+{"input": "搜索冬天的雪景图片", "output": {"tool": "image_search", "parameters": {"query": "冬天的雪景"}}}
+{"input": "帮我搜一下NBA球星的图片", "output": {"tool": "image_search", "parameters": {"query": "NBA球星"}}}
+{"input": "来几张动漫壁纸", "output": {"tool": "image_search", "parameters": {"query": "动漫壁纸"}}}
+{"input": "我想看长城的照片", "output": {"tool": "image_search", "parameters": {"query": "长城"}}}
+{"input": "搜索一些关于太空的图片", "output": {"tool": "image_search", "parameters": {"query": "太空"}}}
+{"input": "给我看一些搞笑图片", "output": {"tool": "image_search", "parameters": {"query": "搞笑图片"}}}
+{"input": "找几张家居设计的图片", "output": {"tool": "image_search", "parameters": {"query": "家居设计"}}}
+{"input": "搜索一些关于海洋生物的图片", "output": {"tool": "image_search", "parameters": {"query": "海洋生物"}}}
+{"input": "我要看抽象画的图片", "output": {"tool": "image_search", "parameters": {"query": "抽象画"}}}
+{"input": "找一些关于历史事件的图片", "output": {"tool": "image_search", "parameters": {"query": "历史事件"}}}
+{"input": "搜索一些关于熊猫的图片", "output": {"tool": "image_search", "parameters": {"query": "熊猫"}}}
+{"input": "给我一些关于旅游的图片", "output": {"tool": "image_search", "parameters": {"query": "旅游"}}}
+{"input": "帮我找一些关于科技产品的图片", "output": {"tool": "image_search", "parameters": {"query": "科技产品"}}}
+{"input": "搜一下关于瑜伽的图片", "output": {"tool": "image_search", "parameters": {"query": "瑜伽"}}}
+{"input": "我想看星空图片", "output": {"tool": "image_search", "parameters": {"query": "星空"}}}
+{"input": "找几张关于城市夜景的图片", "output": {"tool": "image_search", "parameters": {"query": "城市夜景"}}}
+{"input": "搜索一些关于中国画的作品图片", "output": {"tool": "image_search", "parameters": {"query": "中国画"}}}
+{"input": "给我看一些关于动物的图片", "output": {"tool": "image_search", "parameters": {"query": "动物"}}}
+{"input": "我要搜一些关于名胜古迹的图片", "output": {"tool": "image_search", "parameters": {"query": "名胜古迹"}}}
+{"input": "帮我找一下关于时尚穿搭的图片", "output": {"tool": "image_search", "parameters": {"query": "时尚穿搭"}}}
+{"input": "搜索关于结婚典礼的图片", "output": {"tool": "image_search", "parameters": {"query": "结婚典礼"}}}
+{"input": "给我来几张儿童插画的图片", "output": {"tool": "image_search", "parameters": {"query": "儿童插画"}}}
+{"input": "找一些关于电子音乐节的照片", "output": {"tool": "image_search", "parameters": {"query": "电子音乐节"}}}
+{"input": "我想看一些关于考古发现的图片", "output": {"tool": "image_search", "parameters": {"query": "考古发现"}}}
+{"input": "搜索关于欧洲古堡的图片", "output": {"tool": "image_search", "parameters": {"query": "欧洲古堡"}}}
+{"input": "帮我找一下关于烘焙的图片", "output": {"tool": "image_search", "parameters": {"query": "烘焙"}}}
+{"input": "搜一些关于健身锻炼的图片", "output": {"tool": "image_search", "parameters": {"query": "健身锻炼"}}}
+{"input": "我要看关于非洲草原的图片", "output": {"tool": "image_search", "parameters": {"query": "非洲草原"}}}
+{"input": "搜索一些关于水彩画的图片", "output": {"tool": "image_search", "parameters": {"query": "水彩画"}}}
+{"input": "给我几张关于圣诞节的图片", "output": {"tool": "image_search", "parameters": {"query": "圣诞节"}}}
+{"input": "找一些关于航天飞机的图片", "output": {"tool": "image_search", "parameters": {"query": "航天飞机"}}}
+{"input": "我想看一些关于日本庭院的图片", "output": {"tool": "image_search", "parameters": {"query": "日本庭院"}}}
+{"input": "搜索关于哈利波特电影的剧照", "output": {"tool": "image_search", "parameters": {"query": "哈利波特电影剧照"}}}
+{"input": "帮我搜一下关于跑车的图片，要10张", "output": {"tool": "image_search", "parameters": {"query": "跑车", "count": 10}}}
+{"input": "给我5张关于泰迪熊的图片", "output": {"tool": "image_search", "parameters": {"query": "泰迪熊", "count": 5}}}
+{"input": "搜索日落图片，顺便查一下明天北京的天气", "output": {"tool": "image_search", "parameters": {"query": "日落图片"}}}

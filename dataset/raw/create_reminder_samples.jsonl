@@ -1,0 +1,200 @@
+{"input": "提醒我明天上午10点开会", "output": {"tool": "create_reminder", "parameters": {"message": "开会", "time": "2025-04-08 10:00"}}}
+{"input": "帮我设个提醒，后天晚上8点给老妈打电话", "output": {"tool": "create_reminder", "parameters": {"message": "给老妈打电话", "time": "2025-04-09 20:00"}}}
+{"input": "我要在2025年4月10日下午2点半提醒自己吃药", "output": {"tool": "create_reminder", "parameters": {"message": "吃药", "time": "2025-04-10 14:30"}}}
+{"input": "提醒我5分钟后检查烤箱", "output": {"tool": "create_reminder", "parameters": {"message": "检查烤箱", "time": "2025-04-07 15:10"}}}
+{"input": "诶帮我记个事儿，明天早上7点起床跑步", "output": {"tool": "create_reminder", "parameters": {"message": "起床跑步", "time": "2025-04-08 07:00"}}}
+{"input": "设置提醒：今晚12点前提交作业", "output": {"tool": "create_reminder", "parameters": {"message": "提交作业", "time": "2025-04-07 23:59"}}}
+{"input": "下午4点提醒我接孩子放学", "output": {"tool": "create_reminder", "parameters": {"message": "接孩子放学", "time": "2025-04-07 16:00"}}}
+{"input": "帮我定个闹钟，明天下午3点健身", "output": {"tool": "create_reminder", "parameters": {"message": "健身", "time": "2025-04-08 15:00"}}}
+{"input": "提醒我下周一上午9点参加周会", "output": {"tool": "create_reminder", "parameters": {"message": "参加周会", "time": "2025-04-14 09:00"}}}
+{"input": "周五晚上7点提醒我去看话剧", "output": {"tool": "create_reminder", "parameters": {"message": "去看话剧", "time": "2025-04-11 19:00"}}}
+{"input": "设定提醒：2025年4月12日中午12点吃饭记得带便当", "output": {"tool": "create_reminder", "parameters": {"message": "吃饭记得带便当", "time": "2025-04-12 12:00"}}}
+{"input": "帮我记个备忘录，明天傍晚6点遛狗", "output": {"tool": "create_reminder", "parameters": {"message": "遛狗", "time": "2025-04-08 18:00"}}}
+{"input": "提醒我半个小时后吃药", "output": {"tool": "create_reminder", "parameters": {"message": "吃药", "time": "2025-04-07 14:40"}}}
+{"input": "今晚9点提醒我跟客户视频会议", "output": {"tool": "create_reminder", "parameters": {"message": "跟客户视频会议", "time": "2025-04-07 21:00"}}}
+{"input": "我要设个提醒，后天下午2点去银行办业务", "output": {"tool": "create_reminder", "parameters": {"message": "去银行办业务", "time": "2025-04-09 14:00"}}}
+{"input": "麻烦提醒我明天上午11点取快递", "output": {"tool": "create_reminder", "parameters": {"message": "取快递", "time": "2025-04-08 11:00"}}}
+{"input": "帮我创建一个提醒：下周三上午10点半项目汇报", "output": {"tool": "create_reminder", "parameters": {"message": "项目汇报", "time": "2025-04-16 10:30"}}}
+{"input": "诶，明早6点叫我起床，别忘了", "output": {"tool": "create_reminder", "parameters": {"message": "起床", "time": "2025-04-08 06:00"}}}
+{"input": "设置提醒：2025年4月20日下午5点生日聚会", "output": {"tool": "create_reminder", "parameters": {"message": "生日聚会", "time": "2025-04-20 17:00"}}}
+{"input": "提醒我明天中午12点半吃午饭，顺便午睡", "output": {"tool": "create_reminder", "parameters": {"message": "吃午饭，顺便午睡", "time": "2025-04-08 12:30"}}}
+{"input": "后天早上8点提醒我出门带伞", "output": {"tool": "create_reminder", "parameters": {"message": "出门带伞", "time": "2025-04-09 08:00"}}}
+{"input": "帮我定个提醒事项：今晚11点前把文件发到群里", "output": {"tool": "create_reminder", "parameters": {"message": "把文件发到群里", "time": "2025-04-07 23:00"}}}
+{"input": "马上提醒我：记得给花浇水", "output": {"tool": "create_reminder", "parameters": {"message": "记得给花浇水", "time": "2025-04-07 14:10"}}}
+{"input": "设置一个提醒，下个月1号上午9点交房租", "output": {"tool": "create_reminder", "parameters": {"message": "交房租", "time": "2025-05-01 09:00"}}}
+{"input": "明晚7点半提醒我看直播", "output": {"tool": "create_reminder", "parameters": {"message": "看直播", "time": "2025-04-08 19:30"}}}
+{"input": "提醒我明天早上8点开会", "output": {"tool": "create_reminder", "parameters": {"message": "开会", "time": "2025-04-16 08:00"}}}
+{"input": "帮我设个提醒，下午三点要接孩子", "output": {"tool": "create_reminder", "parameters": {"message": "接孩子", "time": "2025-04-15 15:00"}}}
+{"input": "我下周要出差，先帮我设个提醒明天晚上吃药", "output": {"tool": "create_reminder", "parameters": {"message": "吃药", "time": "2025-04-16 20:00"}}}
+{"input": "创建一个提醒，后天上午10点健身", "output": {"tool": "create_reminder", "parameters": {"message": "健身", "time": "2025-04-17 10:00"}}}
+{"input": "定个闹钟，今晚9点半提醒我交作业", "output": {"tool": "create_reminder", "parameters": {"message": "交作业", "time": "2025-04-15 21:30"}}}
+{"input": "让我记得明天下午4点去银行", "output": {"tool": "create_reminder", "parameters": {"message": "去银行", "time": "2025-04-16 16:00"}}}
+{"input": "提醒我2025-05-01 08:00出发去机场", "output": {"tool": "create_reminder", "parameters": {"message": "出发去机场", "time": "2025-05-01 08:00"}}}
+{"input": "诶，帮我记个提醒，周五晚上7点跟客户吃饭", "output": {"tool": "create_reminder", "parameters": {"message": "跟客户吃饭", "time": "2025-04-18 19:00"}}}
+{"input": "设个提醒：明天中午12点半吃药", "output": {"tool": "create_reminder", "parameters": {"message": "吃药", "time": "2025-04-16 12:30"}}}
+{"input": "提醒我下周一早上9点例会", "output": {"tool": "create_reminder", "parameters": {"message": "例会", "time": "2025-04-21 09:00"}}}
+{"input": "帮我定个时间提醒，今天下午5点开会", "output": {"tool": "create_reminder", "parameters": {"message": "开会", "time": "2025-04-15 17:00"}}}
+{"input": "记得提醒我后天早上6点起床跑步", "output": {"tool": "create_reminder", "parameters": {"message": "起床跑步", "time": "2025-04-17 06:00"}}}
+{"input": "设置提醒事项：明天晚上11点之前提交报告", "output": {"tool": "create_reminder", "parameters": {"message": "提交报告", "time": "2025-04-16 23:00"}}}
+{"input": "提醒我15分钟后开始会议（当前时间14:00）", "output": {"tool": "create_reminder", "parameters": {"message": "开始会议", "time": "2025-04-15 14:15"}}}
+{"input": "帮我创建一个提醒，主题是\"取快递\"，时间是明天上午11:20", "output": {"tool": "create_reminder", "parameters": {"message": "取快递", "time": "2025-04-16 11:20"}}}
+{"input": "提醒我今晚8点半给妈妈打电话", "output": {"tool": "create_reminder", "parameters": {"message": "给妈妈打电话", "time": "2025-04-15 20:30"}}}
+{"input": "记一下：明天下午2点开会，别迟到", "output": {"tool": "create_reminder", "parameters": {"message": "开会", "time": "2025-04-16 14:00"}}}
+{"input": "帮我设个闹钟，下周三上午10点有面试", "output": {"tool": "create_reminder", "parameters": {"message": "有面试", "time": "2025-04-23 10:00"}}}
+{"input": "提醒我2025-04-20 18:00给车加油", "output": {"tool": "create_reminder", "parameters": {"message": "给车加油", "time": "2025-04-20 18:00"}}}
+{"input": "想让你提醒我明早7点吃早餐", "output": {"tool": "create_reminder", "parameters": {"message": "吃早餐", "time": "2025-04-16 07:00"}}}
+{"input": "创建提醒：今晚12点前必须完成作业", "output": {"tool": "create_reminder", "parameters": {"message": "完成作业", "time": "2025-04-15 23:59"}}}
+{"input": "帮我定个提醒，主题是\"生日祝福\"，时间后天下午5点半", "output": {"tool": "create_reminder", "parameters": {"message": "生日祝福", "time": "2025-04-17 17:30"}}}
+{"input": "提醒我明天凌晨4点看流星雨", "output": {"tool": "create_reminder", "parameters": {"message": "看流星雨", "time": "2025-04-16 04:00"}}}
+{"input": "设置提醒事项：每周五晚上8点练吉他（第一次提醒时间）", "output": {"tool": "create_reminder", "parameters": {"message": "练吉他", "time": "2025-04-18 20:00"}}}
+{"input": "帮我记一下，明天中午12点整有个电话会议", "output": {"tool": "create_reminder", "parameters": {"message": "电话会议", "time": "2025-04-16 12:00"}}}
+{"input": "提醒我明天早上8点开会", "output": {"tool": "create_reminder", "parameters": {"message": "开会", "time": "2025-04-17 08:00"}}}
+{"input": "设置一个下午三点的闹钟提醒我吃药", "output": {"tool": "create_reminder", "parameters": {"message": "吃药", "time": "2025-04-16 15:00"}}}
+{"input": "帮我记一下，周五晚上7点跟朋友吃饭", "output": {"tool": "create_reminder", "parameters": {"message": "跟朋友吃饭", "time": "2025-04-18 19:00"}}}
+{"input": "创建提醒：明天下午5点去接孩子", "output": {"tool": "create_reminder", "parameters": {"message": "去接孩子", "time": "2025-04-17 17:00"}}}
+{"input": "提醒我今晚11点前提交作业", "output": {"tool": "create_reminder", "parameters": {"message": "提交作业", "time": "2025-04-16 23:00"}}}
+{"input": "明天上午10点有个重要电话，帮我设个提醒", "output": {"tool": "create_reminder", "parameters": {"message": "重要电话", "time": "2025-04-17 10:00"}}}
+{"input": "别忘了提醒我周六早上9点去健身房", "output": {"tool": "create_reminder", "parameters": {"message": "去健身房", "time": "2025-04-19 09:00"}}}
+{"input": "帮我设个提醒：下周一上午11点给老板发报告", "output": {"tool": "create_reminder", "parameters": {"message": "给老板发报告", "time": "2025-04-21 11:00"}}}
+{"input": "提醒我今晚8点看直播", "output": {"tool": "create_reminder", "parameters": {"message": "看直播", "time": "2025-04-16 20:00"}}}
+{"input": "设置提醒：下午2点半要参加线上会议", "output": {"tool": "create_reminder", "parameters": {"message": "参加线上会议", "time": "2025-04-16 14:30"}}}
+{"input": "明天是妈妈的生日，提醒我早上给她打电话", "output": {"tool": "create_reminder", "parameters": {"message": "给妈妈打电话祝生日快乐", "time": "2025-04-17 08:00"}}}
+{"input": "后天下午4点去医院复查，帮我记一下", "output": {"tool": "create_reminder", "parameters": {"message": "去医院复查", "time": "2025-04-18 16:00"}}}
+{"input": "提醒我每周五晚上7点半上瑜伽课", "output": {"tool": "create_reminder", "parameters": {"message": "上瑜伽课", "time": "2025-04-18 19:30"}}}
+{"input": "帮我设个明天中午12点的吃饭提醒", "output": {"tool": "create_reminder", "parameters": {"message": "吃午饭", "time": "2025-04-17 12:00"}}}
+{"input": "提醒我半小时后给客户回电话", "output": {"tool": "create_reminder", "parameters": {"message": "给客户回电话", "time": "2025-04-16 15:45"}}}
+{"input": "设置一个明天的提醒：晚上6点遛狗", "output": {"tool": "create_reminder", "parameters": {"message": "遛狗", "time": "2025-04-17 18:00"}}}
+{"input": "提醒我下周三下午3点参加面试", "output": {"tool": "create_reminder", "parameters": {"message": "参加面试", "time": "2025-04-23 15:00"}}}
+{"input": "帮我记一下：今天下午5点前要发送邮件", "output": {"tool": "create_reminder", "parameters": {"message": "发送邮件", "time": "2025-04-16 17:00"}}}
+{"input": "明天早上7点要赶飞机，设个闹钟提醒我", "output": {"tool": "create_reminder", "parameters": {"message": "赶飞机", "time": "2025-04-17 07:00"}}}
+{"input": "提醒我明天下午4点半去银行办业务", "output": {"tool": "create_reminder", "parameters": {"message": "去银行办业务", "time": "2025-04-17 16:30"}}}
+{"input": "帮我设置一个今天晚上的提醒：9点看电视剧", "output": {"tool": "create_reminder", "parameters": {"message": "看电视剧", "time": "2025-04-16 21:00"}}}
+{"input": "下周二上午10点要开部门例会，提醒我", "output": {"tool": "create_reminder", "parameters": {"message": "部门例会", "time": "2025-04-22 10:00"}}}
+{"input": "提醒我明天晚上7点半去机场接人", "output": {"tool": "create_reminder", "parameters": {"message": "去机场接人", "time": "2025-04-17 19:30"}}}
+{"input": "帮我设个提醒：今天下午2点有快递要取", "output": {"tool": "create_reminder", "parameters": {"message": "取快递", "time": "2025-04-16 14:00"}}}
+{"input": "明天下午1点有个约会，别忘了提醒我", "output": {"tool": "create_reminder", "parameters": {"message": "约会", "time": "2025-04-17 13:00"}}}
+{"input": "提醒我下午三点开会", "output": {"tool": "create_reminder", "parameters": {"message": "开会", "time": "下午三点"}}}
+{"input": "帮我设个提醒，明天早上8点起床", "output": {"tool": "create_reminder", "parameters": {"message": "起床", "time": "明天早上8点"}}}
+{"input": "创建一个提醒：周五晚上7点去健身房", "output": {"tool": "create_reminder", "parameters": {"message": "去健身房", "time": "周五晚上7点"}}}
+{"input": "设个闹钟，半小时后吃药", "output": {"tool": "create_reminder", "parameters": {"message": "吃药", "time": "半小时后"}}}
+{"input": "提醒我今晚8点给妈妈打电话", "output": {"tool": "create_reminder", "parameters": {"message": "给妈妈打电话", "time": "今晚8点"}}}
+{"input": "帮我记一下，下周一上午10点交报告", "output": {"tool": "create_reminder", "parameters": {"message": "交报告", "time": "下周一上午10点"}}}
+{"input": "帮我设置一个提醒，2025年6月1日儿童节记得买礼物", "output": {"tool": "create_reminder", "parameters": {"message": "儿童节买礼物", "time": "2025-06-01 00:00"}}}
+{"input": "别忘了明天下午2点有个面试", "output": {"tool": "create_reminder", "parameters": {"message": "面试", "time": "明天下午2点"}}}
+{"input": "提醒我每个工作日早上9点打卡", "output": {"tool": "create_reminder", "parameters": {"message": "打卡", "time": "每个工作日早上9点"}}}
+{"input": "帮我设个提醒：今晚12点前要提交作业", "output": {"tool": "create_reminder", "parameters": {"message": "提交作业", "time": "今晚12点前"}}}
+{"input": "我想创建一个提醒，标题是'买牛奶'，时间是今天下午5点半", "output": {"tool": "create_reminder", "parameters": {"message": "买牛奶", "time": "今天下午5点半"}}}
+{"input": "提醒我：3月15日下午3点去机场接人", "output": {"tool": "create_reminder", "parameters": {"message": "去机场接人", "time": "3月15日下午3点"}}}
+{"input": "帮我定个闹钟，明天上午10点45分开会用的", "output": {"tool": "create_reminder", "parameters": {"message": "开会", "time": "明天上午10点45分"}}}
+{"input": "提醒我晚上7点遛狗", "output": {"tool": "create_reminder", "parameters": {"message": "遛狗", "time": "晚上7点"}}}
+{"input": "设个提醒：2025年12月25日圣诞节记得装饰树", "output": {"tool": "create_reminder", "parameters": {"message": "圣诞节装饰树", "time": "2025-12-25 00:00"}}}
+{"input": "帮我记一下，下周三下午4点30分去牙医", "output": {"tool": "create_reminder", "parameters": {"message": "去牙医", "time": "下周三下午4点30分"}}}
+{"input": "提醒我：5分钟后把汤关火", "output": {"tool": "create_reminder", "parameters": {"message": "把汤关火", "time": "5分钟后"}}}
+{"input": "帮我创建一个提醒事项，内容：'给老板发邮件'，时间：明天上午9点", "output": {"tool": "create_reminder", "parameters": {"message": "给老板发邮件", "time": "明天上午9点"}}}
+{"input": "提醒我周末前要买机票", "output": {"tool": "create_reminder", "parameters": {"message": "买机票", "time": "周末前"}}}
+{"input": "设个提醒：2025年7月4日下午5点烧烤聚会", "output": {"tool": "create_reminder", "parameters": {"message": "烧烤聚会", "time": "2025-07-04 17:00"}}}
+{"input": "帮我设置提醒，内容是'检查邮箱'，时间设为今晚11点", "output": {"tool": "create_reminder", "parameters": {"message": "检查邮箱", "time": "今晚11点"}}}
+{"input": "提醒我明天早上6点半跑步", "output": {"tool": "create_reminder", "parameters": {"message": "跑步", "time": "明天早上6点半"}}}
+{"input": "帮我记个提醒：2小时后给客户回电话", "output": {"tool": "create_reminder", "parameters": {"message": "给客户回电话", "time": "2小时后"}}}
+{"input": "创建一个提醒：5月20日下午2点纪念日别忘了", "output": {"tool": "create_reminder", "parameters": {"message": "纪念日", "time": "5月20日下午2点"}}}
+{"input": "提醒我：2025年8月15日8点开会", "output": {"tool": "create_reminder", "parameters": {"message": "开会", "time": "2025-08-15 08:00"}}}
+{"input": "提醒我明天下午3点开会", "output": {"tool": "create_reminder", "parameters": {"message": "开会", "time": "2025-04-11 15:00"}}}
+{"input": "帮我设个闹钟，今晚8点提醒我吃药", "output": {"tool": "create_reminder", "parameters": {"message": "吃药", "time": "2025-04-10 20:00"}}}
+{"input": "创建提醒：后天上午10点参加面试", "output": {"tool": "create_reminder", "parameters": {"message": "参加面试", "time": "2025-04-12 10:00"}}}
+{"input": "记一下，周五晚上7点跟朋友吃饭", "output": {"tool": "create_reminder", "parameters": {"message": "跟朋友吃饭", "time": "2025-04-11 19:00"}}}
+{"input": "设个提醒，下周一早上9点交报告", "output": {"tool": "create_reminder", "parameters": {"message": "交报告", "time": "2025-04-14 09:00"}}}
+{"input": "帮我提醒我明天早上6点起床跑步", "output": {"tool": "create_reminder", "parameters": {"message": "起床跑步", "time": "2025-04-11 06:00"}}}
+{"input": "创建提醒事项：2025年4月15日下午2点半去银行", "output": {"tool": "create_reminder", "parameters": {"message": "去银行", "time": "2025-04-15 14:30"}}}
+{"input": "别忘了提醒我今晚12点前给客户发邮件", "output": {"tool": "create_reminder", "parameters": {"message": "给客户发邮件", "time": "2025-04-10 23:59"}}}
+{"input": "设置提醒：明晚8点看直播", "output": {"tool": "create_reminder", "parameters": {"message": "看直播", "time": "2025-04-11 20:00"}}}
+{"input": "提醒我今天下午5点去接孩子", "output": {"tool": "create_reminder", "parameters": {"message": "去接孩子", "time": "2025-04-10 17:00"}}}
+{"input": "帮我记个事，4月20号下午3点参加婚礼", "output": {"tool": "create_reminder", "parameters": {"message": "参加婚礼", "time": "2025-04-20 15:00"}}}
+{"input": "设个提醒，明天上午11点买蛋糕", "output": {"tool": "create_reminder", "parameters": {"message": "买蛋糕", "time": "2025-04-11 11:00"}}}
+{"input": "提醒我后天晚上9点有空吗？不是，是提醒我后天晚上9点打电话给妈妈", "output": {"tool": "create_reminder", "parameters": {"message": "打电话给妈妈", "time": "2025-04-12 21:00"}}}
+{"input": "创建一个提醒：明天下午2点整开会，主题是项目进度", "output": {"tool": "create_reminder", "parameters": {"message": "开会：项目进度", "time": "2025-04-11 14:00"}}}
+{"input": "帮我定个闹钟，2025年5月1日早上8点发祝福短信", "output": {"tool": "create_reminder", "parameters": {"message": "发祝福短信", "time": "2025-05-01 08:00"}}}
+{"input": "提醒事项：下周三中午12点吃午饭，不对，是要提醒我中午12点吃药", "output": {"tool": "create_reminder", "parameters": {"message": "吃药", "time": "2025-04-16 12:00"}}}
+{"input": "记一笔：明天晚上10点前完成作业", "output": {"tool": "create_reminder", "parameters": {"message": "完成作业", "time": "2025-04-11 22:00"}}}
+{"input": "帮我设个提醒，每周末清理缓存？算了，就今晚8点提醒我清理手机缓存", "output": {"tool": "create_reminder", "parameters": {"message": "清理手机缓存", "time": "2025-04-10 20:00"}}}
+{"input": "创建提醒：明天下午4点半给老板汇报", "output": {"tool": "create_reminder", "parameters": {"message": "给老板汇报", "time": "2025-04-11 16:30"}}}
+{"input": "提醒我后天上午10点检查邮箱", "output": {"tool": "create_reminder", "parameters": {"message": "检查邮箱", "time": "2025-04-12 10:00"}}}
+{"input": "设个提醒，今晚11点关灯睡觉", "output": {"tool": "create_reminder", "parameters": {"message": "关灯睡觉", "time": "2025-04-10 23:00"}}}
+{"input": "帮我记一下，4月18号下午1点约了牙医", "output": {"tool": "create_reminder", "parameters": {"message": "约了牙医", "time": "2025-04-18 13:00"}}}
+{"input": "创建提醒：明天下午3点前必须把文件发给张总", "output": {"tool": "create_reminder", "parameters": {"message": "把文件发给张总", "time": "2025-04-11 15:00"}}}
+{"input": "提醒我明天早上7点半吃早餐，然后8点出门", "output": {"tool": "create_reminder", "parameters": {"message": "吃早餐", "time": "2025-04-11 07:30"}}}
+{"input": "提醒我明天早上8点开会", "output": {"tool": "create_reminder", "parameters": {"message": "开会", "time": "2025-05-02 08:00"}}}
+{"input": "帮我设个提醒，下午三点买咖啡", "output": {"tool": "create_reminder", "parameters": {"message": "买咖啡", "time": "2025-05-01 15:00"}}}
+{"input": "我下午要开会，对了帮我设置个提醒，晚上7点吃药", "output": {"tool": "create_reminder", "parameters": {"message": "吃药", "time": "2025-05-01 19:00"}}}
+{"input": "创建提醒：后天下午5点半接孩子", "output": {"tool": "create_reminder", "parameters": {"message": "接孩子", "time": "2025-05-03 17:30"}}}
+{"input": "设个闹钟，今晚9点看比赛", "output": {"tool": "create_reminder", "parameters": {"message": "看比赛", "time": "2025-05-01 21:00"}}}
+{"input": "提醒我明天上午10点给老板打电话", "output": {"tool": "create_reminder", "parameters": {"message": "给老板打电话", "time": "2025-05-02 10:00"}}}
+{"input": "麻烦帮我记一下，周五晚上8点参加聚会", "output": {"tool": "create_reminder", "parameters": {"message": "参加聚会", "time": "2025-05-05 20:00"}}}
+{"input": "6月1号儿童节那天下午3点提醒我买礼物", "output": {"tool": "create_reminder", "parameters": {"message": "买礼物", "time": "2025-06-01 15:00"}}}
+{"input": "帮我添加一个提醒事项：明天中午12点吃饭", "output": {"tool": "create_reminder", "parameters": {"message": "吃饭", "time": "2025-05-02 12:00"}}}
+{"input": "设置提醒，下周一早上9点项目会议", "output": {"tool": "create_reminder", "parameters": {"message": "项目会议", "time": "2025-05-05 09:00"}}}
+{"input": "提醒我半小时后做运动", "output": {"tool": "create_reminder", "parameters": {"message": "做运动", "time": "2025-05-01 10:30"}}}
+{"input": "帮我记一下明天傍晚6点半去超市", "output": {"tool": "create_reminder", "parameters": {"message": "去超市", "time": "2025-05-02 18:30"}}}
+{"input": "创建提醒：今天晚上11点前要提交报告", "output": {"tool": "create_reminder", "parameters": {"message": "提交报告", "time": "2025-05-01 23:00"}}}
+{"input": "提醒我周末下午4点练习吉他", "output": {"tool": "create_reminder", "parameters": {"message": "练习吉他", "time": "2025-05-03 16:00"}}}
+{"input": "帮我设置一个提醒，2025年7月8号上午9点出发去机场", "output": {"tool": "create_reminder", "parameters": {"message": "出发去机场", "time": "2025-07-08 09:00"}}}
+{"input": "下午2点半需要给客户回电话，帮我记着", "output": {"tool": "create_reminder", "parameters": {"message": "给客户回电话", "time": "2025-05-01 14:30"}}}
+{"input": "提醒我后天早上6点晨跑", "output": {"tool": "create_reminder", "parameters": {"message": "晨跑", "time": "2025-05-03 06:00"}}}
+{"input": "帮我设个备忘录：明天晚上10点追剧", "output": {"tool": "create_reminder", "parameters": {"message": "追剧", "time": "2025-05-02 22:00"}}}
+{"input": "创建提醒事项，今晚7点半瑜伽课", "output": {"tool": "create_reminder", "parameters": {"message": "瑜伽课", "time": "2025-05-01 19:30"}}}
+{"input": "提醒我下周三下午2点去医院复查", "output": {"tool": "create_reminder", "parameters": {"message": "去医院复查", "time": "2025-05-07 14:00"}}}
+{"input": "帮我记下，今天下午5点有快递要取", "output": {"tool": "create_reminder", "parameters": {"message": "取快递", "time": "2025-05-01 17:00"}}}
+{"input": "明天早上7点叫我起床", "output": {"tool": "create_reminder", "parameters": {"message": "起床", "time": "2025-05-02 07:00"}}}
+{"input": "设置提醒：2025年8月15日中午12点生日聚餐", "output": {"tool": "create_reminder", "parameters": {"message": "生日聚餐", "time": "2025-08-15 12:00"}}}
+{"input": "帮我添加一个提醒，每天上午9点喝水（重复）", "output": {"tool": "create_reminder", "parameters": {"message": "喝水（重复）", "time": "2025-05-01 09:00"}}}
+{"input": "提醒我下个月1号早上10点交房租", "output": {"tool": "create_reminder", "parameters": {"message": "交房租", "time": "2025-06-01 10:00"}}}
+{"input": "帮我设个明天早上8点的闹钟提醒我开会", "output": {"tool": "create_reminder", "parameters": {"message": "开会", "time": "2025-03-20 08:00"}}}
+{"input": "提醒我下午3点给客户打电话", "output": {"tool": "create_reminder", "parameters": {"message": "给客户打电话", "time": "2025-03-19 15:00"}}}
+{"input": "设个提醒，后天晚上7点去健身房", "output": {"tool": "create_reminder", "parameters": {"message": "去健身房", "time": "2025-03-21 19:00"}}}
+{"input": "麻烦帮我定个提醒，今晚11点前提交报告", "output": {"tool": "create_reminder", "parameters": {"message": "提交报告", "time": "2025-03-19 23:00"}}}
+{"input": "创建提醒：周五下午5点半去接孩子", "output": {"tool": "create_reminder", "parameters": {"message": "去接孩子", "time": "2025-03-21 17:30"}}}
+{"input": "提醒我明天上午10点有个面试", "output": {"tool": "create_reminder", "parameters": {"message": "面试", "time": "2025-03-20 10:00"}}}
+{"input": "帮我记个事：周日中午12点给妈妈打电话", "output": {"tool": "create_reminder", "parameters": {"message": "给妈妈打电话", "time": "2025-03-23 12:00"}}}
+{"input": "设个明早6点半的闹钟，我要去晨跑", "output": {"tool": "create_reminder", "parameters": {"message": "去晨跑", "time": "2025-03-20 06:30"}}}
+{"input": "提醒一下，明天下午2点开项目会议", "output": {"tool": "create_reminder", "parameters": {"message": "开项目会议", "time": "2025-03-20 14:00"}}}
+{"input": "帮我设个提醒：后天上午9点去银行办业务", "output": {"tool": "create_reminder", "parameters": {"message": "去银行办业务", "time": "2025-03-21 09:00"}}}
+{"input": "创建提醒事项，下周一早上8点半出门去机场", "output": {"tool": "create_reminder", "parameters": {"message": "出门去机场", "time": "2025-03-24 08:30"}}}
+{"input": "提醒我晚上8点吃药", "output": {"tool": "create_reminder", "parameters": {"message": "吃药", "time": "2025-03-19 20:00"}}}
+{"input": "帮我定个提醒：明天中午12点给姥姥送饭", "output": {"tool": "create_reminder", "parameters": {"message": "给姥姥送饭", "time": "2025-03-20 12:00"}}}
+{"input": "设个提醒，今天下午4点半去车站接人", "output": {"tool": "create_reminder", "parameters": {"message": "去车站接人", "time": "2025-03-19 16:30"}}}
+{"input": "帮我记一下，周六晚上8点看直播", "output": {"tool": "create_reminder", "parameters": {"message": "看直播", "time": "2025-03-22 20:00"}}}
+{"input": "提醒我明天早上7点起床", "output": {"tool": "create_reminder", "parameters": {"message": "起床", "time": "2025-03-20 07:00"}}}
+{"input": "创建提醒：周四下午3点取快递", "output": {"tool": "create_reminder", "parameters": {"message": "取快递", "time": "2025-03-20 15:00"}}}
+{"input": "帮我设个提醒，下周二下午5点参加家长会", "output": {"tool": "create_reminder", "parameters": {"message": "参加家长会", "time": "2025-03-25 17:00"}}}
+{"input": "提醒我今晚10点前完成作业", "output": {"tool": "create_reminder", "parameters": {"message": "完成作业", "time": "2025-03-19 22:00"}}}
+{"input": "设个明天的提醒，下午3点半去超市购物", "output": {"tool": "create_reminder", "parameters": {"message": "去超市购物", "time": "2025-03-20 15:30"}}}
+{"input": "帮我记个事：下周三上午11点去看牙医", "output": {"tool": "create_reminder", "parameters": {"message": "去看牙医", "time": "2025-03-26 11:00"}}}
+{"input": "提醒我明天上午9点半给老板发邮件", "output": {"tool": "create_reminder", "parameters": {"message": "给老板发邮件", "time": "2025-03-20 09:30"}}}
+{"input": "设个提醒，今天下午6点去遛狗", "output": {"tool": "create_reminder", "parameters": {"message": "去遛狗", "time": "2025-03-19 18:00"}}}
+{"input": "提醒我后天下午2点取化验单", "output": {"tool": "create_reminder", "parameters": {"message": "取化验单", "time": "2025-03-21 14:00"}}}
+{"input": "帮我创建提醒：周六上午10点打扫卫生", "output": {"tool": "create_reminder", "parameters": {"message": "打扫卫生", "time": "2025-03-22 10:00"}}}
+{"input": "提醒我明天上午9点开会", "output": {"tool": "create_reminder", "parameters": {"message": "开会", "time": "2025-03-21 09:00"}}}
+{"input": "帮我设个提醒，下午3点半去接孩子", "output": {"tool": "create_reminder", "parameters": {"message": "去接孩子", "time": "2025-03-20 15:30"}}}
+{"input": "别忘了今晚8点给妈妈打电话", "output": {"tool": "create_reminder", "parameters": {"message": "给妈妈打电话", "time": "2025-03-20 20:00"}}}
+{"input": "创建提醒：明天早上7点跑步", "output": {"tool": "create_reminder", "parameters": {"message": "跑步", "time": "2025-03-21 07:00"}}}
+{"input": "提醒我交房租，这个月25号之前", "output": {"tool": "create_reminder", "parameters": {"message": "交房租", "time": "2025-03-25 00:00"}}}
+{"input": "下周一上午10点有项目会议，帮我记着", "output": {"tool": "create_reminder", "parameters": {"message": "项目会议", "time": "2025-03-24 10:00"}}}
+{"input": "设个闹钟提醒我吃药，每天中午12点", "output": {"tool": "create_reminder", "parameters": {"message": "吃药", "time": "2025-03-20 12:00"}}}
+{"input": "提醒我晚上7点看直播", "output": {"tool": "create_reminder", "parameters": {"message": "看直播", "time": "2025-03-20 19:00"}}}
+{"input": "帮我记一下，明天下午2点去银行办卡", "output": {"tool": "create_reminder", "parameters": {"message": "去银行办卡", "time": "2025-03-21 14:00"}}}
+{"input": "提醒我后天上午11点去机场接人", "output": {"tool": "create_reminder", "parameters": {"message": "去机场接人", "time": "2025-03-22 11:00"}}}
+{"input": "周五晚上8点家庭聚餐，别忘了提醒我", "output": {"tool": "create_reminder", "parameters": {"message": "家庭聚餐", "time": "2025-03-21 20:00"}}}
+{"input": "帮我设个提醒，今天下午3点交周报", "output": {"tool": "create_reminder", "parameters": {"message": "交周报", "time": "2025-03-20 15:00"}}}
+{"input": "提醒我买牛奶和面包，明天早上出门前", "output": {"tool": "create_reminder", "parameters": {"message": "买牛奶和面包", "time": "2025-03-21 07:00"}}}
+{"input": "创建提醒：下周三下午4点去图书馆还书", "output": {"tool": "create_reminder", "parameters": {"message": "去图书馆还书", "time": "2025-03-26 16:00"}}}
+{"input": "别忘了明天晚上7点半同学的婚礼", "output": {"tool": "create_reminder", "parameters": {"message": "同学的婚礼", "time": "2025-03-21 19:30"}}}
+{"input": "帮我记一下，这周六上午10点有瑜伽课", "output": {"tool": "create_reminder", "parameters": {"message": "瑜伽课", "time": "2025-03-22 10:00"}}}
+{"input": "提醒我下午5点收快递", "output": {"tool": "create_reminder", "parameters": {"message": "收快递", "time": "2025-03-20 17:00"}}}
+{"input": "设个提醒：明天中午12点吃午饭，别饿着", "output": {"tool": "create_reminder", "parameters": {"message": "吃午饭", "time": "2025-03-21 12:00"}}}
+{"input": "提醒我晚上9点给植物浇水", "output": {"tool": "create_reminder", "parameters": {"message": "给植物浇水", "time": "2025-03-20 21:00"}}}
+{"input": "帮我创建明天上午8点半的会议提醒，主题是预算讨论", "output": {"tool": "create_reminder", "parameters": {"message": "预算讨论会议", "time": "2025-03-21 08:30"}}}
+{"input": "周末要出差，帮我提醒周六早上6点出发", "output": {"tool": "create_reminder", "parameters": {"message": "周六早上6点出发", "time": "2025-03-22 06:00"}}}
+{"input": "提醒我下个月1号交信用卡账单", "output": {"tool": "create_reminder", "parameters": {"message": "交信用卡账单", "time": "2025-04-01 00:00"}}}
+{"input": "设个提醒：今天下午4点半去体检，记得空腹", "output": {"tool": "create_reminder", "parameters": {"message": "去体检，记得空腹", "time": "2025-03-20 16:30"}}}
+{"input": "帮我记一下，明天晚上8点有线上培训", "output": {"tool": "create_reminder", "parameters": {"message": "线上培训", "time": "2025-03-21 20:00"}}}
+{"input": "提醒我每天下午3点喝咖啡，今天开始", "output": {"tool": "create_reminder", "parameters": {"message": "喝咖啡", "time": "2025-03-20 15:00"}}}
+{"input": "哎，帮我设个提醒，明天下午三点提醒我开会", "output": {"tool": "create_reminder", "parameters": {"message": "提醒我开会", "time": "2025-04-12 15:00"}}}

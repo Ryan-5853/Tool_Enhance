@@ -1,0 +1,200 @@
+{"input": "把这段文字保存到文件：/home/user/notes.txt，内容是‘明天开会记得带笔记本’", "output": {"tool": "write_file", "parameters": {"path": "/home/user/notes.txt", "content": "明天开会记得带笔记本"}}}
+{"input": "帮我写个文件，路径是./data/result.txt，内容就是计算结果42", "output": {"tool": "write_file", "parameters": {"path": "./data/result.txt", "content": "42"}}}
+{"input": "把这段代码保存到/home/code/test.py：print('hello')", "output": {"tool": "write_file", "parameters": {"path": "/home/code/test.py", "content": "print('hello')"}}}
+{"input": "帮我写个备忘录，放到/my/memo.txt，内容就写‘中午记得买牛奶’", "output": {"tool": "write_file", "parameters": {"path": "/my/memo.txt", "content": "中午记得买牛奶"}}}
+{"input": "顺便把这段文字存成日志：/tmp/log.txt内容为‘服务启动成功’", "output": {"tool": "write_file", "parameters": {"path": "/tmp/log.txt", "content": "服务启动成功"}}}
+{"input": "把这段代码保存为/scripts/backup.sh：#!/bin/bash\necho 'backup started'", "output": {"tool": "write_file", "parameters": {"path": "/scripts/backup.sh", "content": "#!/bin/bash\necho 'backup started'"}}}
+{"input": "帮我写个文件，路径是/home/user/notes.txt，内容是今天开会记录", "output": {"tool": "write_file", "parameters": {"path": "/home/user/notes.txt", "content": "今天开会记录"}}}
+{"input": "保存到文件：D:\\data\\report.md，内容：# 报告\n- 第一点\n- 第二点", "output": {"tool": "write_file", "parameters": {"path": "D:\\data\\report.md", "content": "# 报告\n- 第一点\n- 第二点"}}}
+{"input": "在/tmp/test.txt里写'hello world'", "output": {"tool": "write_file", "parameters": {"path": "/tmp/test.txt", "content": "hello world"}}}
+{"input": "新建一个文件~/todo.txt，内容：买牛奶\n取快递\n写作业", "output": {"tool": "write_file", "parameters": {"path": "~/todo.txt", "content": "买牛奶\n取快递\n写作业"}}}
+{"input": "帮我把这段话存到C:\\Users\\admin\\桌面\\笔记.txt：这是一个测试文件。", "output": {"tool": "write_file", "parameters": {"path": "C:\\Users\\admin\\桌面\\笔记.txt", "content": "这是一个测试文件。"}}}
+{"input": "写入/data/config.json，内容：{\"debug\": true, \"port\": 8080}", "output": {"tool": "write_file", "parameters": {"path": "/data/config.json", "content": "{\"debug\": true, \"port\": 8080}"}}}
+{"input": "给我写个文件，路径./output.txt，内容：第一行\n第二行\n第三行", "output": {"tool": "write_file", "parameters": {"path": "./output.txt", "content": "第一行\n第二行\n第三行"}}}
+{"input": "存储到/var/log/app.log，内容：2025-01-01 12:00:00 INFO 启动完成", "output": {"tool": "write_file", "parameters": {"path": "/var/log/app.log", "content": "2025-01-01 12:00:00 INFO 启动完成"}}}
+{"input": "写文件：~/日记/2025-01-01.md，内容：今天天气真好", "output": {"tool": "write_file", "parameters": {"path": "~/日记/2025-01-01.md", "content": "今天天气真好"}}}
+{"input": "把'待办事项：1. 买菜 2. 洗衣'保存到/home/me/todo.txt", "output": {"tool": "write_file", "parameters": {"path": "/home/me/todo.txt", "content": "待办事项：1. 买菜 2. 洗衣"}}}
+{"input": "新建一个文件，位置是/root/config.ini，内容：[database]\nhost=localhost\nport=3306", "output": {"tool": "write_file", "parameters": {"path": "/root/config.ini", "content": "[database]\nhost=localhost\nport=3306"}}}
+{"input": "帮我写个readme，存到./README.md，内容：# 项目简介\n本项目用于测试", "output": {"tool": "write_file", "parameters": {"path": "./README.md", "content": "# 项目简介\n本项目用于测试"}}}
+{"input": "保存字符串'Hello, 世界！'到C:\\hello.txt", "output": {"tool": "write_file", "parameters": {"path": "C:\\hello.txt", "content": "Hello, 世界！"}}}
+{"input": "在/tmp/secret.txt里写下：password=123456", "output": {"tool": "write_file", "parameters": {"path": "/tmp/secret.txt", "content": "password=123456"}}}
+{"input": "写文件：/etc/hosts，内容：127.0.0.1 localhost", "output": {"tool": "write_file", "parameters": {"path": "/etc/hosts", "content": "127.0.0.1 localhost"}}}
+{"input": "帮我存个文件~/my_script.sh，内容：#!/bin/bash\necho \"Hello\"", "output": {"tool": "write_file", "parameters": {"path": "~/my_script.sh", "content": "#!/bin/bash\necho \"Hello\""}}}
+{"input": "写入/home/user/draft.txt，内容：这是草稿，待修改。", "output": {"tool": "write_file", "parameters": {"path": "/home/user/draft.txt", "content": "这是草稿，待修改。"}}}
+{"input": "新建一个文件/var/www/html/index.html，内容：<html><body><h1>欢迎</h1></body></html>", "output": {"tool": "write_file", "parameters": {"path": "/var/www/html/index.html", "content": "<html><body><h1>欢迎</h1></body></html>"}}}
+{"input": "把'会议记录：讨论新方案'写到D:\\会议\\2025-01-01.txt", "output": {"tool": "write_file", "parameters": {"path": "D:\\会议\\2025-01-01.txt", "content": "会议记录：讨论新方案"}}}
+{"input": "保存到文件：./data/file.txt，内容：多行内容\n第二行\n第三行", "output": {"tool": "write_file", "parameters": {"path": "./data/file.txt", "content": "多行内容\n第二行\n第三行"}}}
+{"input": "帮我写个日志文件/var/log/myapp.log，内容：ERROR: 连接超时", "output": {"tool": "write_file", "parameters": {"path": "/var/log/myapp.log", "content": "ERROR: 连接超时"}}}
+{"input": "创建文件/home/user/.bashrc，内容：alias ll='ls -la'", "output": {"tool": "write_file", "parameters": {"path": "/home/user/.bashrc", "content": "alias ll='ls -la'"}}}
+{"input": "写入/tmp/foo.txt，内容：bar", "output": {"tool": "write_file", "parameters": {"path": "/tmp/foo.txt", "content": "bar"}}}
+{"input": "写一个文件~/projects/list.txt，内容：项目A\n项目B\n项目C", "output": {"tool": "write_file", "parameters": {"path": "~/projects/list.txt", "content": "项目A\n项目B\n项目C"}}}
+{"input": "把'主题：今天天气好'存到C:\\天气.txt", "output": {"tool": "write_file", "parameters": {"path": "C:\\天气.txt", "content": "主题：今天天气好"}}}
+{"input": "保存到文件/backup/old.txt，内容：旧版本文件内容", "output": {"tool": "write_file", "parameters": {"path": "/backup/old.txt", "content": "旧版本文件内容"}}}
+{"input": "写文件：./output/report.txt，内容：2019年销售报告。", "output": {"tool": "write_file", "parameters": {"path": "./output/report.txt", "content": "2019年销售报告。"}}}
+{"input": "帮我生成一个名为test.txt的文件，里面写上'测试'", "output": {"tool": "write_file", "parameters": {"path": "test.txt", "content": "测试"}}}
+{"input": "新建文档/home/docs/readme.txt，内容：这是一个说明文档。", "output": {"tool": "write_file", "parameters": {"path": "/home/docs/readme.txt", "content": "这是一个说明文档。"}}}
+{"input": "把'1+1=2'写入到C:\\math.txt", "output": {"tool": "write_file", "parameters": {"path": "C:\\math.txt", "content": "1+1=2"}}}
+{"input": "保存到文件/tmp/notes/ideas.txt，内容：想法1\n想法2\n想法3", "output": {"tool": "write_file", "parameters": {"path": "/tmp/notes/ideas.txt", "content": "想法1\n想法2\n想法3"}}}
+{"input": "写文件：~/dotfiles/vimrc，内容：set number\nsyntax on", "output": {"tool": "write_file", "parameters": {"path": "~/dotfiles/vimrc", "content": "set number\nsyntax on"}}}
+{"input": "帮我把内容'早上好'写到/root/greeting.txt", "output": {"tool": "write_file", "parameters": {"path": "/root/greeting.txt", "content": "早上好"}}}
+{"input": "新建文件：D:\\temp\\list.txt，内容：苹果\n香蕉\n橘子", "output": {"tool": "write_file", "parameters": {"path": "D:\\temp\\list.txt", "content": "苹果\n香蕉\n橘子"}}}
+{"input": "写入/home/user/credentials.txt，内容：username: admin\npassword: admin123", "output": {"tool": "write_file", "parameters": {"path": "/home/user/credentials.txt", "content": "username: admin\npassword: admin123"}}}
+{"input": "创建文件/tmp/empty.txt，内容为空", "output": {"tool": "write_file", "parameters": {"path": "/tmp/empty.txt", "content": ""}}}
+{"input": "保存'Hello World'到~/hello.txt", "output": {"tool": "write_file", "parameters": {"path": "~/hello.txt", "content": "Hello World"}}}
+{"input": "写一个文件/var/log/access.log，内容：192.168.1.1 - - [01/Jan/2025:12:00:00] \"GET /\" 200", "output": {"tool": "write_file", "parameters": {"path": "/var/log/access.log", "content": "192.168.1.1 - - [01/Jan/2025:12:00:00] \"GET /\" 200"}}}
+{"input": "在/etc/passwd里写一行测试？不对，还是写到我自己的文件~/test.txt里，内容：test user", "output": {"tool": "write_file", "parameters": {"path": "~/test.txt", "content": "test user"}}}
+{"input": "帮我保存一下这个Python代码到~/code.py：print('hello')", "output": {"tool": "write_file", "parameters": {"path": "~/code.py", "content": "print('hello')"}}}
+{"input": "把下面的内容写到文件：路径是~/receipt.txt，内容：购买商品A 10元\n购买商品B 20元", "output": {"tool": "write_file", "parameters": {"path": "~/receipt.txt", "content": "购买商品A 10元\n购买商品B 20元"}}}
+{"input": "新建一个文件/docs/CHANGELOG.md，内容：# Changelog\n## v1.0\n- 初始版本", "output": {"tool": "write_file", "parameters": {"path": "/docs/CHANGELOG.md", "content": "# Changelog\n## v1.0\n- 初始版本"}}}
+{"input": "写一个批处理文件C:\\start.bat，内容：@echo off\nstart notepad.exe", "output": {"tool": "write_file", "parameters": {"path": "C:\\start.bat", "content": "@echo off\nstart notepad.exe"}}}
+{"input": "保存到/opt/scripts/backup.sh，内容：#!/bin/bash\ntar -czf backup.tar.gz /data", "output": {"tool": "write_file", "parameters": {"path": "/opt/scripts/backup.sh", "content": "#!/bin/bash\ntar -czf backup.tar.gz /data"}}}
+{"input": "帮我写个配置文件.env，内容：DATABASE_URL=postgres://user:pass@localhost/db", "output": {"tool": "write_file", "parameters": {"path": ".env", "content": "DATABASE_URL=postgres://user:pass@localhost/db"}}}
+{"input": "把'TODO: 学习Python'写到~/reminder.txt", "output": {"tool": "write_file", "parameters": {"path": "~/reminder.txt", "content": "TODO: 学习Python"}}}
+{"input": "新建文件/var/www/html/index.php，内容：<?php phpinfo(); ?>", "output": {"tool": "write_file", "parameters": {"path": "/var/www/html/index.php", "content": "<?php phpinfo(); ?>"}}}
+{"input": "写文件/tmp/test.json，内容：{\"name\": \"test\", \"value\": 123}", "output": {"tool": "write_file", "parameters": {"path": "/tmp/test.json", "content": "{\"name\": \"test\", \"value\": 123}"}}}
+{"input": "保存到C:\\Users\\Public\\notice.txt，内容：系统将于今晚12点维护。", "output": {"tool": "write_file", "parameters": {"path": "C:\\Users\\Public\\notice.txt", "content": "系统将于今晚12点维护。"}}}
+{"input": "帮我写一个文件~/snippet.py，内容：def hello():\n    print('hi')", "output": {"tool": "write_file", "parameters": {"path": "~/snippet.py", "content": "def hello():\n    print('hi')"}}}
+{"input": "把内容'测试数据'写入到/data/test.txt", "output": {"tool": "write_file", "parameters": {"path": "/data/test.txt", "content": "测试数据"}}}
+{"input": "把'你好世界'写入到/home/user/hello.txt", "output": {"tool": "write_file", "parameters": {"path": "/home/user/hello.txt", "content": "你好世界"}}}
+{"input": "帮我在桌面创建一个文件叫notes.txt，内容写上'今天要开会'", "output": {"tool": "write_file", "parameters": {"path": "桌面/notes.txt", "content": "今天要开会"}}}
+{"input": "诶，把这段文本存一下：'明天上午10点会议'，路径是C:\\Documents\\meeting.txt", "output": {"tool": "write_file", "parameters": {"path": "C:\\Documents\\meeting.txt", "content": "明天上午10点会议"}}}
+{"input": "记录一下：'已完成项目报告'，存到report.txt里", "output": {"tool": "write_file", "parameters": {"path": "report.txt", "content": "已完成项目报告"}}}
+{"input": "我想把'这是测试内容'写到/var/log/test.log", "output": {"tool": "write_file", "parameters": {"path": "/var/log/test.log", "content": "这是测试内容"}}}
+{"input": "帮我保存这个数据：'气温25度'到weather.txt", "output": {"tool": "write_file", "parameters": {"path": "weather.txt", "content": "气温25度"}}}
+{"input": "新建一个文件叫todo.md，内容为'洗衣服、买菜'", "output": {"tool": "write_file", "parameters": {"path": "todo.md", "content": "洗衣服、买菜"}}}
+{"input": "把'hello'写入到output.txt，路径是当前文件夹", "output": {"tool": "write_file", "parameters": {"path": "output.txt", "content": "hello"}}}
+{"input": "写个文件：D:\\backup\\config.txt，内容为'version=2.0'", "output": {"tool": "write_file", "parameters": {"path": "D:\\backup\\config.txt", "content": "version=2.0"}}}
+{"input": "将'系统日志'保存到/var/log/app.log", "output": {"tool": "write_file", "parameters": {"path": "/var/log/app.log", "content": "系统日志"}}}
+{"input": "帮我记个笔记：'本次会议结果：通过'，保存到note.txt", "output": {"tool": "write_file", "parameters": {"path": "note.txt", "content": "本次会议结果：通过"}}}
+{"input": "创建文件 summary.txt，内容为'AI技术发展迅速'", "output": {"tool": "write_file", "parameters": {"path": "summary.txt", "content": "AI技术发展迅速"}}}
+{"input": "把以下内容写入到文件：path为/home/user/data.csv，内容为'name,age\\nAlice,30'", "output": {"tool": "write_file", "parameters": {"path": "/home/user/data.csv", "content": "name,age\\nAlice,30"}}}
+{"input": "存一个文件叫config.json，里面写{'debug': true}", "output": {"tool": "write_file", "parameters": {"path": "config.json", "content": "{'debug': true}"}}}
+{"input": "帮我写个文件：位置在./src/app.py，内容为'print(\\\"Hello\\\")'", "output": {"tool": "write_file", "parameters": {"path": "./src/app.py", "content": "print(\\\"Hello\\\")"}}}
+{"input": "记录一下今天的任务：'写报告'，放进tasks.txt", "output": {"tool": "write_file", "parameters": {"path": "tasks.txt", "content": "今天的任务：写报告"}}}
+{"input": "把'测试通过'这个结果写到test_result.txt里", "output": {"tool": "write_file", "parameters": {"path": "test_result.txt", "content": "测试通过"}}}
+{"input": "创建一个新文件，路径：C:\\Users\\Public\\readme.txt，内容：'欢迎使用'", "output": {"tool": "write_file", "parameters": {"path": "C:\\Users\\Public\\readme.txt", "content": "欢迎使用"}}}
+{"input": "诶，帮我把'昨日收盘价：3500'记到一个文件里，就叫stock.txt吧", "output": {"tool": "write_file", "parameters": {"path": "stock.txt", "content": "昨日收盘价：3500"}}}
+{"input": "写个日志文件 log.txt，内容为'2025-04-01: 系统启动'", "output": {"tool": "write_file", "parameters": {"path": "log.txt", "content": "2025-04-01: 系统启动"}}}
+{"input": "把这个句子存起来：'学习使我快乐'，放到励志.txt", "output": {"tool": "write_file", "parameters": {"path": "励志.txt", "content": "学习使我快乐"}}}
+{"input": "帮我生成一个文件叫config.cfg，内容是'port=8080'", "output": {"tool": "write_file", "parameters": {"path": "config.cfg", "content": "port=8080"}}}
+{"input": "我需要把以下文本写入到 /etc/hosts：'127.0.0.1 localhost'", "output": {"tool": "write_file", "parameters": {"path": "/etc/hosts", "content": "127.0.0.1 localhost"}}}
+{"input": "保存这份报告到report_final.txt，内容就是'项目已完成'", "output": {"tool": "write_file", "parameters": {"path": "report_final.txt", "content": "项目已完成"}}}
+{"input": "把这个内容写到文件里：path是./output/data.md，内容是'# 标题\\n正文'", "output": {"tool": "write_file", "parameters": {"path": "./output/data.md", "content": "# 标题\\n正文"}}}
+{"input": "帮我记个提醒：'下午3点开会'，不过不是创建提醒，是写到文件reminder.txt", "output": {"tool": "write_file", "parameters": {"path": "reminder.txt", "content": "下午3点开会"}}}
+{"input": "我想把一句话存到磁盘上：'今天天气真好'，文件名叫weather_note.txt", "output": {"tool": "write_file", "parameters": {"path": "weather_note.txt", "content": "今天天气真好"}}}
+{"input": "写个文件 index.html，内容为'<html><body>Hello</body></html>'", "output": {"tool": "write_file", "parameters": {"path": "index.html", "content": "<html><body>Hello</body></html>"}}}
+{"input": "请将'备忘录：买牛奶'写入到/home/user/memo.txt", "output": {"tool": "write_file", "parameters": {"path": "/home/user/memo.txt", "content": "备忘录：买牛奶"}}}
+{"input": "把'翻译结果'保存到translation.txt，内容是'你好'对应'Hello'", "output": {"tool": "write_file", "parameters": {"path": "translation.txt", "content": "你好对应Hello"}}}
+{"input": "创建一个文件叫thoughts.txt，内容是我刚想的：'人生苦短'", "output": {"tool": "write_file", "parameters": {"path": "thoughts.txt", "content": "人生苦短"}}}
+{"input": "把以下内容写入到文件：路径 D:\\data\\scores.csv，内容 '数学,90\\n英语,85'", "output": {"tool": "write_file", "parameters": {"path": "D:\\data\\scores.csv", "content": "数学,90\\n英语,85"}}}
+{"input": "帮我保存这个计算结果到calc_result.txt：'2+2=4'", "output": {"tool": "write_file", "parameters": {"path": "calc_result.txt", "content": "2+2=4"}}}
+{"input": "写一个文件叫summary.md，内容是项目的总结：'项目已完成'", "output": {"tool": "write_file", "parameters": {"path": "summary.md", "content": "项目的总结：项目已完成"}}}
+{"input": "把'python代码示例'写到demo.py里，内容就是'print(\\\"Hello\\\")'", "output": {"tool": "write_file", "parameters": {"path": "demo.py", "content": "print(\\\"Hello\\\")"}}}
+{"input": "诶，帮我把这段文字存一下：'明天记得带伞'，文件名叫remind.txt放桌面", "output": {"tool": "write_file", "parameters": {"path": "桌面/remind.txt", "content": "明天记得带伞"}}}
+{"input": "把这段文字保存到 /home/user/notes.txt：今天天气真好", "output": {"tool": "write_file", "parameters": {"path": "/home/user/notes.txt", "content": "今天天气真好"}}}
+{"input": "帮我写个文件，路径是 C:\\docs\\report.txt，内容就是'项目总结：完成度90%'", "output": {"tool": "write_file", "parameters": {"path": "C:\\docs\\report.txt", "content": "项目总结：完成度90%"}}}
+{"input": "记一下：明天开会，写到 schedule.md 里", "output": {"tool": "write_file", "parameters": {"path": "schedule.md", "content": "明天开会"}}}
+{"input": "保存这个数学结果到 output.txt：3.14 * 2 = 6.28", "output": {"tool": "write_file", "parameters": {"path": "output.txt", "content": "3.14 * 2 = 6.28"}}}
+{"input": "请将以下内容写入文件 /data/log.txt：\n错误代码 404\n发生时间 2025-03-20", "output": {"tool": "write_file", "parameters": {"path": "/data/log.txt", "content": "错误代码 404\n发生时间 2025-03-20"}}}
+{"input": "帮我存个便签，路径是 ~/memo.txt，内容：买牛奶、鸡蛋、面包", "output": {"tool": "write_file", "parameters": {"path": "~/memo.txt", "content": "买牛奶、鸡蛋、面包"}}}
+{"input": "来个备忘录，路径 memo.txt，内容：周三下午3点健身房", "output": {"tool": "write_file", "parameters": {"path": "memo.txt", "content": "周三下午3点健身房"}}}
+{"input": "帮我创建一个文件叫做 todo.md，内容就是今天要完成的任务列表", "output": {"tool": "write_file", "parameters": {"path": "todo.md", "content": "今天要完成的任务列表"}}}
+{"input": "诶，帮我把这个代码片段存到 script.py：print('Hello')", "output": {"tool": "write_file", "parameters": {"path": "script.py", "content": "print('Hello')"}}}
+{"input": "保存一个空文件到 /tmp/empty.txt，内容为空", "output": {"tool": "write_file", "parameters": {"path": "/tmp/empty.txt", "content": ""}}}
+{"input": "写一个文件，路径是 notes/ideas.txt，内容：\n- 项目A优化\n- 客户反馈跟进", "output": {"tool": "write_file", "parameters": {"path": "notes/ideas.txt", "content": "- 项目A优化\n- 客户反馈跟进"}}}
+{"input": "把我刚才说的这段话存下来：今天是2023年5月，天气开始热了。存到 diary.txt", "output": {"tool": "write_file", "parameters": {"path": "diary.txt", "content": "今天是2023年5月，天气开始热了。"}}}
+{"input": "写一个文件叫 meeting_notes.txt，内容：讨论了Q2预算，决定增加10%", "output": {"tool": "write_file", "parameters": {"path": "meeting_notes.txt", "content": "讨论了Q2预算，决定增加10%"}}}
+{"input": "在桌面创建一个文件叫 hello.txt，里面写'Hello, World!'", "output": {"tool": "write_file", "parameters": {"path": "~/Desktop/hello.txt", "content": "Hello, World!"}}}
+{"input": "帮我记下来：客户的联系方式是138xxxx，放到 contacts.txt", "output": {"tool": "write_file", "parameters": {"path": "contacts.txt", "content": "客户的联系方式是138xxxx"}}}
+{"input": "保存一个日志文件，路径是 /var/log/app.log，内容：INFO: Service started", "output": {"tool": "write_file", "parameters": {"path": "/var/log/app.log", "content": "INFO: Service started"}}}
+{"input": "把以下内容写入 /root/config.ini：\n[server]\nhost=localhost\nport=8080", "output": {"tool": "write_file", "parameters": {"path": "/root/config.ini", "content": "[server]\nhost=localhost\nport=8080"}}}
+{"input": "帮我创建一个文件叫 shopping_list.txt，内容就是：苹果、香蕉、牛奶", "output": {"tool": "write_file", "parameters": {"path": "shopping_list.txt", "content": "苹果、香蕉、牛奶"}}}
+{"input": "写一个文件，路径 data/data.csv，内容：name,age\nAlice,30\nBob,25", "output": {"tool": "write_file", "parameters": {"path": "data/data.csv", "content": "name,age\nAlice,30\nBob,25"}}}
+{"input": "记录一下：明天上午10点有会议，写到 calendar.txt", "output": {"tool": "write_file", "parameters": {"path": "calendar.txt", "content": "明天上午10点有会议"}}}
+{"input": "帮我写个存钱计划到 savings.txt：每月存2000", "output": {"tool": "write_file", "parameters": {"path": "savings.txt", "content": "每月存2000"}}}
+{"input": "创建一个TODO文件，路径是 ~/todo.txt，内容是：\n1. 买咖啡\n2. 交报告", "output": {"tool": "write_file", "parameters": {"path": "~/todo.txt", "content": "1. 买咖啡\n2. 交报告"}}}
+{"input": "帮我把这个提醒事项的内容写进 reminder.txt：下午3点打电话", "output": {"tool": "write_file", "parameters": {"path": "reminder.txt", "content": "下午3点打电话"}}}
+{"input": "写一个文件叫 poem.txt，内容是一首关于春天的诗", "output": {"tool": "write_file", "parameters": {"path": "poem.txt", "content": "一首关于春天的诗"}}}
+{"input": "帮我记一下这个地址：北京市朝阳区xxx，存到 address.txt", "output": {"tool": "write_file", "parameters": {"path": "address.txt", "content": "北京市朝阳区xxx"}}}
+{"input": "写一个文件叫 temp.txt，内容暂时为空，待会我再填充", "output": {"tool": "write_file", "parameters": {"path": "temp.txt", "content": ""}}}
+{"input": "帮我把这句话存到文件里：今天天气真好", "output": {"tool": "write_file", "parameters": {"path": "note.txt", "content": "今天天气真好"}}}
+{"input": "写一个文件，路径是/home/user/readme.txt，内容就是hello world", "output": {"tool": "write_file", "parameters": {"path": "/home/user/readme.txt", "content": "hello world"}}}
+{"input": "把这个搜索结果保存到文件", "output": {"tool": "write_file", "parameters": {"path": "results.txt", "content": "搜索结果"}}}
+{"input": "把刚才查到的北京天气存成文件吧", "output": {"tool": "write_file", "parameters": {"path": "weather_beijing.txt", "content": "北京天气"}}}
+{"input": "在桌面上创建一个叫日记.txt的文件，里面写上今天开心", "output": {"tool": "write_file", "parameters": {"path": "桌面/日记.txt", "content": "今天开心"}}}
+{"input": "保存一段Python代码到code.py", "output": {"tool": "write_file", "parameters": {"path": "code.py", "content": "print('hello')"}}}
+{"input": "把我刚刚翻译的结果存下来", "output": {"tool": "write_file", "parameters": {"path": "translation.txt", "content": "翻译结果"}}}
+{"input": "写个文件，内容就是以下文字：测试一下", "output": {"tool": "write_file", "parameters": {"path": "test.txt", "content": "测试一下"}}}
+{"input": "帮我生成一个报告文件，内容随便写点", "output": {"tool": "write_file", "parameters": {"path": "report.txt", "content": "这里是一份报告"}}}
+{"input": "把这段文字存到note.txt里：别忘了买牛奶", "output": {"tool": "write_file", "parameters": {"path": "note.txt", "content": "别忘了买牛奶"}}}
+{"input": "保存一下这个说明：使用前请先阅读", "output": {"tool": "write_file", "parameters": {"path": "instructions.txt", "content": "使用前请先阅读"}}}
+{"input": "诶，帮我把刚才的聊天记录写到文件里", "output": {"tool": "write_file", "parameters": {"path": "chat_log.txt", "content": "聊天记录"}}}
+{"input": "在/var/log下创建个app.log，内容写启动成功", "output": {"tool": "write_file", "parameters": {"path": "/var/log/app.log", "content": "启动成功"}}}
+{"input": "写个文件叫todo.md，内容是- 学习\n- 运动", "output": {"tool": "write_file", "parameters": {"path": "todo.md", "content": "- 学习\n- 运动"}}}
+{"input": "保存当前日期到date.txt", "output": {"tool": "write_file", "parameters": {"path": "date.txt", "content": "2025-03-27"}}}
+{"input": "把我刚才用计算器算的结果存下来", "output": {"tool": "write_file", "parameters": {"path": "calc_result.txt", "content": "计算结果"}}}
+{"input": "创建一个config.ini文件，内容写上[database]\nhost=localhost", "output": {"tool": "write_file", "parameters": {"path": "config.ini", "content": "[database]\nhost=localhost"}}}
+{"input": "把这张图片的搜索结果存到文件里", "output": {"tool": "write_file", "parameters": {"path": "image_results.txt", "content": "图片搜索结果"}}}
+{"input": "写一个简介文件，内容是我的名字是AI助手", "output": {"tool": "write_file", "parameters": {"path": "intro.txt", "content": "我的名字是AI助手"}}}
+{"input": "帮我存一份笔记到note/ideas.txt", "output": {"tool": "write_file", "parameters": {"path": "note/ideas.txt", "content": "笔记内容"}}}
+{"input": "把天气预警信息保存下来", "output": {"tool": "write_file", "parameters": {"path": "weather_alert.txt", "content": "天气预警信息"}}}
+{"input": "写个文件test.json，内容是一个JSON对象：{\"key\":\"value\"}", "output": {"tool": "write_file", "parameters": {"path": "test.json", "content": "{\"key\":\"value\"}"}}}
+{"input": "把刚刚翻译的英文内容存到en.txt", "output": {"tool": "write_file", "parameters": {"path": "en.txt", "content": "translated content"}}}
+{"input": "保存这个提醒事项到文件：下午3点开会", "output": {"tool": "write_file", "parameters": {"path": "reminder.txt", "content": "下午3点开会"}}}
+{"input": "创建一个名为report2025.txt的文件，内容写入年度总结", "output": {"tool": "write_file", "parameters": {"path": "report2025.txt", "content": "年度总结"}}}
+{"input": "把这段代码存到script.sh里：#!/bin/bash\necho done", "output": {"tool": "write_file", "parameters": {"path": "script.sh", "content": "#!/bin/bash\necho done"}}}
+{"input": "帮我写个文件，路径是~/documents/note.txt，内容就是你好", "output": {"tool": "write_file", "parameters": {"path": "~/documents/note.txt", "content": "你好"}}}
+{"input": "把昨天的学习笔记存一下", "output": {"tool": "write_file", "parameters": {"path": "study_notes.txt", "content": "昨天的学习笔记"}}}
+{"input": "保存一段对代码的解释到一个文件", "output": {"tool": "write_file", "parameters": {"path": "code_explanation.txt", "content": "代码解释"}}}
+{"input": "在C盘根目录下创建一个readme.txt，内容写上Welcome", "output": {"tool": "write_file", "parameters": {"path": "C:/readme.txt", "content": "Welcome"}}}
+{"input": "把新闻搜索结果保存为news.txt", "output": {"tool": "write_file", "parameters": {"path": "news.txt", "content": "新闻搜索结果"}}}
+{"input": "写一个文件叫log.txt，内容记录今天的操作", "output": {"tool": "write_file", "parameters": {"path": "log.txt", "content": "今天的操作记录"}}}
+{"input": "把我刚才调用的结果保存到文件", "output": {"tool": "write_file", "parameters": {"path": "result.txt", "content": "调用结果"}}}
+{"input": "保存这个食谱到cookbook.txt：番茄炒蛋做法", "output": {"tool": "write_file", "parameters": {"path": "cookbook.txt", "content": "番茄炒蛋做法"}}}
+{"input": "创建文件data.txt，内容就是百分号数据", "output": {"tool": "write_file", "parameters": {"path": "data.txt", "content": "百分比数据"}}}
+{"input": "帮我把这个列表存成文件：苹果 香蕉 橙子", "output": {"tool": "write_file", "parameters": {"path": "list.txt", "content": "苹果 香蕉 橙子"}}}
+{"input": "写一个markdown文件，内容是# 标题\n正文", "output": {"tool": "write_file", "parameters": {"path": "article.md", "content": "# 标题\n正文"}}}
+{"input": "把空气质量报告存到air.txt", "output": {"tool": "write_file", "parameters": {"path": "air.txt", "content": "空气质量报告"}}}
+{"input": "保存这个日历事件到文件：明天10点开会", "output": {"tool": "write_file", "parameters": {"path": "event.txt", "content": "明天10点开会"}}}
+{"input": "在/tmp下创建一个temp.txt，内容随便", "output": {"tool": "write_file", "parameters": {"path": "/tmp/temp.txt", "content": "随便写的内容"}}}
+{"input": "帮我写一个配置文件，内容如下：\nserver=8080", "output": {"tool": "write_file", "parameters": {"path": "config.txt", "content": "server=8080"}}}
+{"input": "把刚刚的语法检查结果保存下来", "output": {"tool": "write_file", "parameters": {"path": "grammar_check.txt", "content": "语法检查结果"}}}
+{"input": "保存这个生成代码到generate.py", "output": {"tool": "write_file", "parameters": {"path": "generate.py", "content": "生成的代码"}}}
+{"input": "写个文件叫plan.txt，内容就是明天计划", "output": {"tool": "write_file", "parameters": {"path": "plan.txt", "content": "明天计划"}}}
+{"input": "把货币汇率换算的结果存到文件", "output": {"tool": "write_file", "parameters": {"path": "currency.txt", "content": "汇率换算结果"}}}
+{"input": "在桌面创建一个快捷方式说明文件", "output": {"tool": "write_file", "parameters": {"path": "桌面/shortcut_info.txt", "content": "快捷方式说明"}}}
+{"input": "保存这个提醒消息到reminder.txt：记得回复邮件", "output": {"tool": "write_file", "parameters": {"path": "reminder.txt", "content": "记得回复邮件"}}}
+{"input": "帮我写下这个地址到文件里：北京市朝阳区", "output": {"tool": "write_file", "parameters": {"path": "address.txt", "content": "北京市朝阳区"}}}
+{"input": "把摘要内容存到summary.txt", "output": {"tool": "write_file", "parameters": {"path": "summary.txt", "content": "摘要内容"}}}
+{"input": "创建文件version.txt，内容写上v2.0.1", "output": {"tool": "write_file", "parameters": {"path": "version.txt", "content": "v2.0.1"}}}
+{"input": "把当前时间写入time.txt", "output": {"tool": "write_file", "parameters": {"path": "time.txt", "content": "2025-03-27 10:30:00"}}}
+{"input": "把这句话保存到 /tmp/note.txt：今天天气真好", "output": {"tool": "write_file", "parameters": {"path": "/tmp/note.txt", "content": "今天天气真好"}}}
+{"input": "帮我写个文件，路径是~/todo.md，内容：买牛奶、写报告", "output": {"tool": "write_file", "parameters": {"path": "~/todo.md", "content": "买牛奶、写报告"}}}
+{"input": "记录一下，把‘会议纪要：项目进度正常’存到 /docs/meeting.txt", "output": {"tool": "write_file", "parameters": {"path": "/docs/meeting.txt", "content": "会议纪要：项目进度正常"}}}
+{"input": "在/home/user/data.csv里写入：姓名,年龄\n张三,25", "output": {"tool": "write_file", "parameters": {"path": "/home/user/data.csv", "content": "姓名,年龄\n张三,25"}}}
+{"input": "诶，帮我把‘测试通过’写到 ./result.log里", "output": {"tool": "write_file", "parameters": {"path": "./result.log", "content": "测试通过"}}}
+{"input": "新建一个文件 /etc/config.ini，内容：[database]\nhost=localhost", "output": {"tool": "write_file", "parameters": {"path": "/etc/config.ini", "content": "[database]\nhost=localhost"}}}
+{"input": "把‘Hello World’写入桌面上的 hello.txt", "output": {"tool": "write_file", "parameters": {"path": "/Desktop/hello.txt", "content": "Hello World"}}}
+{"input": "保存这段代码到 prime.py：def is_prime(n): return n > 1", "output": {"tool": "write_file", "parameters": {"path": "/prime.py", "content": "def is_prime(n): return n > 1"}}}
+{"input": "我有个便签要存：记到 /tmp/memo.txt 里，内容是：记得买水果", "output": {"tool": "write_file", "parameters": {"path": "/tmp/memo.txt", "content": "记得买水果"}}}
+{"input": "帮我写个文件叫 notes.txt，内容：第一行\n第二行", "output": {"tool": "write_file", "parameters": {"path": "/notes.txt", "content": "第一行\n第二行"}}}
+{"input": "把下面内容写入 ./config.json：{\"debug\": true}", "output": {"tool": "write_file", "parameters": {"path": "./config.json", "content": "{\"debug\": true}"}}}
+{"input": "诶，帮我把‘密码：123456’存到 secret.txt里", "output": {"tool": "write_file", "parameters": {"path": "/secret.txt", "content": "密码：123456"}}}
+{"input": "我下周要出差，先帮我把行程写到 /travel/plan.txt：周一北京，周二上海", "output": {"tool": "write_file", "parameters": {"path": "/travel/plan.txt", "content": "周一北京，周二上海"}}}
+{"input": "记录日志，把‘2025-03-20 10:00 启动服务’追加到 /var/log/app.log（注意：这里是写入，不是追加，但用户说‘记录’可能理解为写入新内容？我们按写入处理。如果用户明确说追加则不同，但这里只说记录，按覆盖写）", "output": {"tool": "write_file", "parameters": {"path": "/var/log/app.log", "content": "2025-03-20 10:00 启动服务"}}}
+{"input": "写一个Python脚本 hello.py：print('Hello')", "output": {"tool": "write_file", "parameters": {"path": "/hello.py", "content": "print('Hello')"}}}
+{"input": "把‘今天学习了机器学习’存到 study_notes.md", "output": {"tool": "write_file", "parameters": {"path": "/study_notes.md", "content": "今天学习了机器学习"}}}
+{"input": "帮我生成一个文件 /data/input.txt，内容是：12345", "output": {"tool": "write_file", "parameters": {"path": "/data/input.txt", "content": "12345"}}}
+{"input": "保存网页内容？不是，我是说帮我写一个文件叫 summary.html，内容：<h1>摘要</h1>", "output": {"tool": "write_file", "parameters": {"path": "/summary.html", "content": "<h1>摘要</h1>"}}}
+{"input": "把‘测试结果：通过率100%’写入 report.txt", "output": {"tool": "write_file", "parameters": {"path": "/report.txt", "content": "测试结果：通过率100%"}}}
+{"input": "新建一个文本文件，路径 ～/reminder.txt，内容：下午3点开会", "output": {"tool": "write_file", "parameters": {"path": "～/reminder.txt", "content": "下午3点开会"}}}
+{"input": "帮我存一下这个链接：http://example.com，写到 bookmarks.html", "output": {"tool": "write_file", "parameters": {"path": "/bookmarks.html", "content": "http://example.com"}}}
+{"input": "把‘明天记得带伞’写到 /tmp/alert.txt", "output": {"tool": "write_file", "parameters": {"path": "/tmp/alert.txt", "content": "明天记得带伞"}}}
+{"input": "写文件：/opt/data.csv 内容：a,b,c\n1,2,3", "output": {"tool": "write_file", "parameters": {"path": "/opt/data.csv", "content": "a,b,c\n1,2,3"}}}
+{"input": "诶，能不能帮我写个日记？存在 diary/2025-03-20.md，内容：今天很开心", "output": {"tool": "write_file", "parameters": {"path": "diary/2025-03-20.md", "content": "今天很开心"}}}
+{"input": "我有个想法，帮我写到 idea.txt：开发一个新工具", "output": {"tool": "write_file", "parameters": {"path": "/idea.txt", "content": "开发一个新工具"}}}
+{"input": "把‘配置项：port=8080’写到 /etc/myapp.conf", "output": {"tool": "write_file", "parameters": {"path": "/etc/myapp.conf", "content": "配置项：port=8080"}}}
+{"input": "保存这个数学公式到 formula.txt：E=mc^2", "output": {"tool": "write_file", "parameters": {"path": "/formula.txt", "content": "E=mc^2"}}}
+{"input": "帮我把‘上午10点检查服务器’写到 schedule.txt", "output": {"tool": "write_file", "parameters": {"path": "/schedule.txt", "content": "上午10点检查服务器"}}}
+{"input": "创建一个文件 /logs/error.log，内容：Error: timeout", "output": {"tool": "write_file", "parameters": {"path": "/logs/error.log", "content": "Error: timeout"}}}
+{"input": "写一个 Markdown 文件 README.md，内容：# 项目简介\n这是一个示例", "output": {"tool": "write_file", "parameters": {"path": "/README.md", "content": "# 项目简介\n这是一个示例"}}}

@@ -1,0 +1,200 @@
+{"input": "计算 2+2", "output": {"tool": "calculator", "parameters": {"expression": "2+2"}}}
+{"input": "帮我算一下 15 乘以 37", "output": {"tool": "calculator", "parameters": {"expression": "15*37"}}}
+{"input": "100除以4等于多少", "output": {"tool": "calculator", "parameters": {"expression": "100/4"}}}
+{"input": "诶，帮我算算 3的平方加4的平方", "output": {"tool": "calculator", "parameters": {"expression": "3^2+4^2"}}}
+{"input": "我买了3件衣服每件45元，总共多少钱？", "output": {"tool": "calculator", "parameters": {"expression": "3*45"}}}
+{"input": "从家到公司距离12公里，骑自行车时速15公里，需要多少分钟？", "output": {"tool": "calculator", "parameters": {"expression": "12/15*60"}}}
+{"input": "计算 (8+6)*2", "output": {"tool": "calculator", "parameters": {"expression": "(8+6)*2"}}}
+{"input": "2的10次方是多少", "output": {"tool": "calculator", "parameters": {"expression": "2^10"}}}
+{"input": "帮我算下 123456789 加 987654321", "output": {"tool": "calculator", "parameters": {"expression": "123456789+987654321"}}}
+{"input": "根号下144等于多少", "output": {"tool": "calculator", "parameters": {"expression": "sqrt(144)"}}}
+{"input": "今天买了两个西瓜，每个8.5元，一共多少钱？顺便帮我查查明天的天气", "output": {"tool": "calculator", "parameters": {"expression": "2*8.5"}}}
+{"input": "一打鸡蛋12个，我买了5打，总共有多少个？", "output": {"tool": "calculator", "parameters": {"expression": "12*5"}}}
+{"input": "求值：sin(30度)是多少", "output": {"tool": "calculator", "parameters": {"expression": "sin(30*pi/180)"}}}
+{"input": "计算一下 1/3+1/4", "output": {"tool": "calculator", "parameters": {"expression": "1/3+1/4"}}}
+{"input": "我的体重75公斤，身高1.8米，BMI是多少？", "output": {"tool": "calculator", "parameters": {"expression": "75/(1.8^2)"}}}
+{"input": "100元打八折后是多少", "output": {"tool": "calculator", "parameters": {"expression": "100*0.8"}}}
+{"input": "帮我算一下圆面积，半径是5", "output": {"tool": "calculator", "parameters": {"expression": "pi*5^2"}}}
+{"input": "2的平方根加3的平方根等于多少", "output": {"tool": "calculator", "parameters": {"expression": "sqrt(2)+sqrt(3)"}}}
+{"input": "从10数到20的和是多少？", "output": {"tool": "calculator", "parameters": {"expression": "10+11+12+13+14+15+16+17+18+19+20"}}}
+{"input": "计算 0.1+0.2", "output": {"tool": "calculator", "parameters": {"expression": "0.1+0.2"}}}
+{"input": "三角形边长3,4,5，求面积", "output": {"tool": "calculator", "parameters": {"expression": "0.5*3*4"}}}
+{"input": "把华氏98.6度转换成摄氏", "output": {"tool": "calculator", "parameters": {"expression": "(98.6-32)*5/9"}}}
+{"input": "一杯咖啡25元，我买了两杯还有一块蛋糕18元，总共多少钱？", "output": {"tool": "calculator", "parameters": {"expression": "25*2+18"}}}
+{"input": "三年期定期存款年利率3%，存1万，到期利息多少？", "output": {"tool": "calculator", "parameters": {"expression": "10000*0.03*3"}}}
+{"input": "求0-9的阶乘和，也就是0!+1!+2!+...+9!", "output": {"tool": "calculator", "parameters": {"expression": "factorial(0)+factorial(1)+factorial(2)+factorial(3)+factorial(4)+factorial(5)+factorial(6)+factorial(7)+factorial(8)+factorial(9)"}}}
+{"input": "2加3等于多少", "output": {"tool": "calculator", "parameters": {"expression": "2+3"}}}
+{"input": "100减去25", "output": {"tool": "calculator", "parameters": {"expression": "100-25"}}}
+{"input": "7乘以8", "output": {"tool": "calculator", "parameters": {"expression": "7*8"}}}
+{"input": "144除以12", "output": {"tool": "calculator", "parameters": {"expression": "144/12"}}}
+{"input": "5的平方", "output": {"tool": "calculator", "parameters": {"expression": "5^2"}}}
+{"input": "根号81", "output": {"tool": "calculator", "parameters": {"expression": "sqrt(81)"}}}
+{"input": "3的4次方", "output": {"tool": "calculator", "parameters": {"expression": "3^4"}}}
+{"input": "计算一下 123 + 456 - 789", "output": {"tool": "calculator", "parameters": {"expression": "123+456-789"}}}
+{"input": "帮我算个账，买了3件衣服每件200，还买了2条裤子每条150，一共多少钱", "output": {"tool": "calculator", "parameters": {"expression": "3*200+2*150"}}}
+{"input": "诶，帮我算算8折后是多少，原价250", "output": {"tool": "calculator", "parameters": {"expression": "250*0.8"}}}
+{"input": "计算一下圆周率乘以10", "output": {"tool": "calculator", "parameters": {"expression": "pi*10"}}}
+{"input": "100除以3等于多少，取两位小数", "output": {"tool": "calculator", "parameters": {"expression": "100/3"}}}
+{"input": "2的10次方是多少", "output": {"tool": "calculator", "parameters": {"expression": "2^10"}}}
+{"input": "sin30度是多少", "output": {"tool": "calculator", "parameters": {"expression": "sin(30)"}}}
+{"input": "我的工资是5000，扣税10%，实际到手多少", "output": {"tool": "calculator", "parameters": {"expression": "5000*(1-0.1)"}}}
+{"input": "房间长5米宽4米，面积多少", "output": {"tool": "calculator", "parameters": {"expression": "5*4"}}}
+{"input": "把3.14和2.86相加", "output": {"tool": "calculator", "parameters": {"expression": "3.14+2.86"}}}
+{"input": "计算56除以7再乘以3", "output": {"tool": "calculator", "parameters": {"expression": "56/7*3"}}}
+{"input": "帮我算算1000块钱分成3份，每份多少钱", "output": {"tool": "calculator", "parameters": {"expression": "1000/3"}}}
+{"input": "2的0.5次方是多少", "output": {"tool": "calculator", "parameters": {"expression": "2^0.5"}}}
+{"input": "100的平方根", "output": {"tool": "calculator", "parameters": {"expression": "sqrt(100)"}}}
+{"input": "77加88加99", "output": {"tool": "calculator", "parameters": {"expression": "77+88+99"}}}
+{"input": "计算一下-5的绝对值", "output": {"tool": "calculator", "parameters": {"expression": "abs(-5)"}}}
+{"input": "计算1+2+3+4+5+6+7+8+9+10", "output": {"tool": "calculator", "parameters": {"expression": "1+2+3+4+5+6+7+8+9+10"}}}
+{"input": "帮我算个简单题，25乘以4再除以2", "output": {"tool": "calculator", "parameters": {"expression": "25*4/2"}}}
+{"input": "计算 2+3", "output": {"tool": "calculator", "parameters": {"expression": "2+3"}}}
+{"input": "帮我算一下 15 乘以 4", "output": {"tool": "calculator", "parameters": {"expression": "15*4"}}}
+{"input": "100减去37等于多少", "output": {"tool": "calculator", "parameters": {"expression": "100-37"}}}
+{"input": "算算 2 的 10 次方", "output": {"tool": "calculator", "parameters": {"expression": "2^10"}}}
+{"input": "根号下 144 是多少", "output": {"tool": "calculator", "parameters": {"expression": "sqrt(144)"}}}
+{"input": "诶帮我算一下 456 + 789", "output": {"tool": "calculator", "parameters": {"expression": "456+789"}}}
+{"input": "我买了3个苹果每个5块，总共多少钱？", "output": {"tool": "calculator", "parameters": {"expression": "3*5"}}}
+{"input": "今天气温28度明天降5度，明天多少度？", "output": {"tool": "calculator", "parameters": {"expression": "28-5"}}}
+{"input": "圆周率乘以10等于多少", "output": {"tool": "calculator", "parameters": {"expression": "pi*10"}}}
+{"input": "计算 1/3 的小数形式", "output": {"tool": "calculator", "parameters": {"expression": "1/3"}}}
+{"input": "2.5 乘以 4.8 等于多少", "output": {"tool": "calculator", "parameters": {"expression": "2.5*4.8"}}}
+{"input": "帮我算一下我的工资：时薪20干了8小时，再减去税10%", "output": {"tool": "calculator", "parameters": {"expression": "20*8*(1-0.1)"}}}
+{"input": "9的平方根", "output": {"tool": "calculator", "parameters": {"expression": "sqrt(9)"}}}
+{"input": "1000除以7的余数", "output": {"tool": "calculator", "parameters": {"expression": "1000%7"}}}
+{"input": "算一下 2+2*2 注意运算顺序", "output": {"tool": "calculator", "parameters": {"expression": "2+2*2"}}}
+{"input": "3的阶乘是多少", "output": {"tool": "calculator", "parameters": {"expression": "factorial(3)"}}}
+{"input": "一家三口每人吃2个包子，总共吃几个？", "output": {"tool": "calculator", "parameters": {"expression": "3*2"}}}
+{"input": "如果我有50元，买了2本书每本15元，还剩多少？", "output": {"tool": "calculator", "parameters": {"expression": "50-2*15"}}}
+{"input": "计算 0.1+0.2 精确结果", "output": {"tool": "calculator", "parameters": {"expression": "0.1+0.2"}}}
+{"input": "帮我算 log10(100)", "output": {"tool": "calculator", "parameters": {"expression": "log10(100)"}}}
+{"input": "sin(30度)的值是多少", "output": {"tool": "calculator", "parameters": {"expression": "sin(30*pi/180)"}}}
+{"input": "计算 123456789 * 987654321", "output": {"tool": "calculator", "parameters": {"expression": "123456789*987654321"}}}
+{"input": "昨天走了8000步，今天走了12000步，两天一共多少步？", "output": {"tool": "calculator", "parameters": {"expression": "8000+12000"}}}
+{"input": "9.99 加上 1.01 再乘以 2", "output": {"tool": "calculator", "parameters": {"expression": "(9.99+1.01)*2"}}}
+{"input": "计算 1+2+3+4+5+6+7+8+9+10", "output": {"tool": "calculator", "parameters": {"expression": "1+2+3+4+5+6+7+8+9+10"}}}
+{"input": "25乘以4等于多少", "output": {"tool": "calculator", "parameters": {"expression": "25*4"}}}
+{"input": "帮我算一下 128 加 56", "output": {"tool": "calculator", "parameters": {"expression": "128+56"}}}
+{"input": "诶，300除以15得啥来着？", "output": {"tool": "calculator", "parameters": {"expression": "300/15"}}}
+{"input": "2的10次方是多少", "output": {"tool": "calculator", "parameters": {"expression": "2^10"}}}
+{"input": "计算 9.99 乘以 8.88", "output": {"tool": "calculator", "parameters": {"expression": "9.99*8.88"}}}
+{"input": "根号 144 等于几", "output": {"tool": "calculator", "parameters": {"expression": "sqrt(144)"}}}
+{"input": "一百减三十七", "output": {"tool": "calculator", "parameters": {"expression": "100-37"}}}
+{"input": "帮我算下 1+2+3+4+5 的总和", "output": {"tool": "calculator", "parameters": {"expression": "1+2+3+4+5"}}}
+{"input": "sin 30 度 等于多少", "output": {"tool": "calculator", "parameters": {"expression": "sin(30)"}}}
+{"input": "计算 2的8次方再加100", "output": {"tool": "calculator", "parameters": {"expression": "2^8+100"}}}
+{"input": "数学题： (15+7)*3 等于什么", "output": {"tool": "calculator", "parameters": {"expression": "(15+7)*3"}}}
+{"input": "0.1 加 0.2 精确结果是多少", "output": {"tool": "calculator", "parameters": {"expression": "0.1+0.2"}}}
+{"input": "从100里减去55再除以5", "output": {"tool": "calculator", "parameters": {"expression": "(100-55)/5"}}}
+{"input": "帮我算算 123456789 乘以 987654321", "output": {"tool": "calculator", "parameters": {"expression": "123456789*987654321"}}}
+{"input": "百分比： 20 是 50 的百分之几", "output": {"tool": "calculator", "parameters": {"expression": "20/50*100"}}}
+{"input": "圆的面积公式半径5，计算下", "output": {"tool": "calculator", "parameters": {"expression": "3.14159*5^2"}}}
+{"input": "求 -3 的绝对值再平方", "output": {"tool": "calculator", "parameters": {"expression": "abs(-3)^2"}}}
+{"input": "计算 2/3 + 1/6 的结果", "output": {"tool": "calculator", "parameters": {"expression": "2/3+1/6"}}}
+{"input": "log10(1000) 等于多少", "output": {"tool": "calculator", "parameters": {"expression": "log10(1000)"}}}
+{"input": "谁帮我算下今天的股票涨跌幅？啊不用，帮我算 7 的 5 次方", "output": {"tool": "calculator", "parameters": {"expression": "7^5"}}}
+{"input": "我的购物车有3件商品各25元再打8折，总价是多少", "output": {"tool": "calculator", "parameters": {"expression": "3*25*0.8"}}}
+{"input": "年利率5%存1000块一年后连本带利多少", "output": {"tool": "calculator", "parameters": {"expression": "1000*(1+0.05)"}}}
+{"input": "解方程 2x+3=11 求x，但你先帮我算 2+3 吧", "output": {"tool": "calculator", "parameters": {"expression": "2+3"}}}
+{"input": "10的负3次方", "output": {"tool": "calculator", "parameters": {"expression": "10^-3"}}}
+{"input": "计算 100 的平方根再乘以 π", "output": {"tool": "calculator", "parameters": {"expression": "sqrt(100)*3.14159"}}}
+{"input": "3加5等于多少", "output": {"tool": "calculator", "parameters": {"expression": "3+5"}}}
+{"input": "帮我算一下 12 * 7", "output": {"tool": "calculator", "parameters": {"expression": "12*7"}}}
+{"input": "一百除以四", "output": {"tool": "calculator", "parameters": {"expression": "100/4"}}}
+{"input": "计算 2 的 10 次方", "output": {"tool": "calculator", "parameters": {"expression": "2^10"}}}
+{"input": "25的平方根是多少", "output": {"tool": "calculator", "parameters": {"expression": "sqrt(25)"}}}
+{"input": "sin 30度", "output": {"tool": "calculator", "parameters": {"expression": "sin(30)"}}}
+{"input": "帮我算 (3+4)*2 的结果", "output": {"tool": "calculator", "parameters": {"expression": "(3+4)*2"}}}
+{"input": "456 + 789 - 123", "output": {"tool": "calculator", "parameters": {"expression": "456+789-123"}}}
+{"input": "一打鸡蛋12个，三打一共多少个", "output": {"tool": "calculator", "parameters": {"expression": "12*3"}}}
+{"input": "我买了3个苹果每个5元，总共多少钱", "output": {"tool": "calculator", "parameters": {"expression": "3*5"}}}
+{"input": "算一下 0.5 * 0.2", "output": {"tool": "calculator", "parameters": {"expression": "0.5*0.2"}}}
+{"input": "2/3 + 1/6 等于多少", "output": {"tool": "calculator", "parameters": {"expression": "2/3+1/6"}}}
+{"input": "帮我算 15% 的 200 是多少", "output": {"tool": "calculator", "parameters": {"expression": "200*0.15"}}}
+{"input": "明天要交房租，算一下这个月电费：度数差100，单价0.6元", "output": {"tool": "calculator", "parameters": {"expression": "100*0.6"}}}
+{"input": "6的阶乘", "output": {"tool": "calculator", "parameters": {"expression": "factorial(6)"}}}
+{"input": "计算 log10(100)", "output": {"tool": "calculator", "parameters": {"expression": "log10(100)"}}}
+{"input": "半径为5的圆的面积", "output": {"tool": "calculator", "parameters": {"expression": "pi*5^2"}}}
+{"input": "帮我算个税：月薪15000，扣除5000后按10%税率再减210速算扣除数", "output": {"tool": "calculator", "parameters": {"expression": "(15000-5000)*0.1-210"}}}
+{"input": "一公里等于多少米？不用算，帮我算一下2.5公里是多少米", "output": {"tool": "calculator", "parameters": {"expression": "2.5*1000"}}}
+{"input": "请问 2的平方根 加上 3的平方根 是多少", "output": {"tool": "calculator", "parameters": {"expression": "sqrt(2)+sqrt(3)"}}}
+{"input": "100! 太大了，帮我算 10! 就行", "output": {"tool": "calculator", "parameters": {"expression": "factorial(10)"}}}
+{"input": "3.14 乘以 2 的平方", "output": {"tool": "calculator", "parameters": {"expression": "3.14*2^2"}}}
+{"input": "(-5) 的绝对值", "output": {"tool": "calculator", "parameters": {"expression": "abs(-5)"}}}
+{"input": "帮我算一下这个表达式：e^(2*ln(3))", "output": {"tool": "calculator", "parameters": {"expression": "exp(2*ln(3))"}}}
+{"input": "我今天去超市买了3瓶牛奶每瓶8元，2袋面包每袋12元，一共多少钱", "output": {"tool": "calculator", "parameters": {"expression": "3*8+2*12"}}}
+{"input": "帮我算一下123加456等于多少", "output": {"tool": "calculator", "parameters": {"expression": "123+456"}}}
+{"input": "计算2的10次方", "output": {"tool": "calculator", "parameters": {"expression": "2^10"}}}
+{"input": "诶，帮我算个账，100块钱打八折是多少？", "output": {"tool": "calculator", "parameters": {"expression": "100*0.8"}}}
+{"input": "看看这个数学题：15乘以24再加上36", "output": {"tool": "calculator", "parameters": {"expression": "15*24+36"}}}
+{"input": "我今天买了3个苹果，每个5元，总共多少钱？", "output": {"tool": "calculator", "parameters": {"expression": "3*5"}}}
+{"input": "计算一下2/3加上1/6的结果", "output": {"tool": "calculator", "parameters": {"expression": "2/3+1/6"}}}
+{"input": "帮我算一个数的平方根：144", "output": {"tool": "calculator", "parameters": {"expression": "sqrt(144)"}}}
+{"input": "我需要算一下房贷月供，贷款100万，利率4.9%，30年，等额本息，月供多少？", "output": {"tool": "calculator", "parameters": {"expression": "1000000*0.049/12*(1+0.049/12)^360/((1+0.049/12)^360-1)"}}}
+{"input": "算一下1到100的和", "output": {"tool": "calculator", "parameters": {"expression": "sum(1..100)"}}}
+{"input": "数学题：一个圆的半径是5厘米，面积是多少？", "output": {"tool": "calculator", "parameters": {"expression": "pi*5^2"}}}
+{"input": "帮我算3.14乘以2.5", "output": {"tool": "calculator", "parameters": {"expression": "3.14*2.5"}}}
+{"input": "我今天跑了5公里，明天跑7公里，后天跑3公里，三天一共跑了多少？", "output": {"tool": "calculator", "parameters": {"expression": "5+7+3"}}}
+{"input": "计算一下这个表达式：(8+2)*5", "output": {"tool": "calculator", "parameters": {"expression": "(8+2)*5"}}}
+{"input": "帮我算一下如果每天存10元，一年后有多少钱？", "output": {"tool": "calculator", "parameters": {"expression": "10*365"}}}
+{"input": "平方根计算：0.25", "output": {"tool": "calculator", "parameters": {"expression": "sqrt(0.25)"}}}
+{"input": "我要算一笔账：收入8000，支出3500，结余多少？", "output": {"tool": "calculator", "parameters": {"expression": "8000-3500"}}}
+{"input": "计算一下2的8次方", "output": {"tool": "calculator", "parameters": {"expression": "2^8"}}}
+{"input": "帮我算算这个三角形面积：底6高4", "output": {"tool": "calculator", "parameters": {"expression": "0.5*6*4"}}}
+{"input": "计算77除以11的结果", "output": {"tool": "calculator", "parameters": {"expression": "77/11"}}}
+{"input": "我想算一下500的20%是多少", "output": {"tool": "calculator", "parameters": {"expression": "500*0.2"}}}
+{"input": "用计算器算：3.14 * 5^2", "output": {"tool": "calculator", "parameters": {"expression": "3.14*5^2"}}}
+{"input": "帮我算一下如果本金10000，年利率5%，存3年，复利，最终本息是多少？", "output": {"tool": "calculator", "parameters": {"expression": "10000*(1+0.05)^3"}}}
+{"input": "3的立方等于多少", "output": {"tool": "calculator", "parameters": {"expression": "3^3"}}}
+{"input": "计算一下-5的绝对值", "output": {"tool": "calculator", "parameters": {"expression": "abs(-5)"}}}
+{"input": "帮我算个简单的：1000除以25", "output": {"tool": "calculator", "parameters": {"expression": "1000/25"}}}
+{"input": "计算 23 + 45", "output": {"tool": "calculator", "parameters": {"expression": "23 + 45"}}}
+{"input": "帮我算一下 3.14 * 2", "output": {"tool": "calculator", "parameters": {"expression": "3.14 * 2"}}}
+{"input": "100除以8等于多少", "output": {"tool": "calculator", "parameters": {"expression": "100 / 8"}}}
+{"input": "2的10次方是多少？", "output": {"tool": "calculator", "parameters": {"expression": "2^10"}}}
+{"input": "计算 12%7 的结果", "output": {"tool": "calculator", "parameters": {"expression": "12 % 7"}}}
+{"input": "sqrt(144) 等于？", "output": {"tool": "calculator", "parameters": {"expression": "sqrt(144)"}}}
+{"input": "帮我算个账，256加389等于？", "output": {"tool": "calculator", "parameters": {"expression": "256 + 389"}}}
+{"input": "昨天买了3斤苹果每斤5元，一共多少钱", "output": {"tool": "calculator", "parameters": {"expression": "3 * 5"}}}
+{"input": "请问 1024*768 是多少像素？", "output": {"tool": "calculator", "parameters": {"expression": "1024 * 768"}}}
+{"input": "算一下 (5+3)*2 得多少", "output": {"tool": "calculator", "parameters": {"expression": "(5+3)*2"}}}
+{"input": "给我算算 7! 等于什么", "output": {"tool": "calculator", "parameters": {"expression": "7!"}}}
+{"input": "帮我计算 3^3+4^2", "output": {"tool": "calculator", "parameters": {"expression": "3^3+4^2"}}}
+{"input": "今天花了50元，然后又赚了30元，净收入是多少？", "output": {"tool": "calculator", "parameters": {"expression": "-50 + 30"}}}
+{"input": "sin(30) 的值是多少？", "output": {"tool": "calculator", "parameters": {"expression": "sin(30)"}}}
+{"input": "log10(1000) 等于几", "output": {"tool": "calculator", "parameters": {"expression": "log10(1000)"}}}
+{"input": "计算 0.1 + 0.2 精确结果", "output": {"tool": "calculator", "parameters": {"expression": "0.1 + 0.2"}}}
+{"input": "我有10个苹果，吃掉3个，还剩几个？", "output": {"tool": "calculator", "parameters": {"expression": "10 - 3"}}}
+{"input": "请计算 2^64 是多少", "output": {"tool": "calculator", "parameters": {"expression": "2^64"}}}
+{"input": "帮我算一下1加到100等于多少", "output": {"tool": "calculator", "parameters": {"expression": "1+2+3+100"}}}
+{"input": "45分钟等于多少秒？", "output": {"tool": "calculator", "parameters": {"expression": "45 * 60"}}}
+{"input": "我今年25岁，10年后多少岁？", "output": {"tool": "calculator", "parameters": {"expression": "25 + 10"}}}
+{"input": "圆周率π约等于3.14159，请问2π是多少？", "output": {"tool": "calculator", "parameters": {"expression": "2 * 3.14159"}}}
+{"input": "计算绝对值 -5 等于多少", "output": {"tool": "calculator", "parameters": {"expression": "abs(-5)"}}}
+{"input": "勾股定理，直角边3和4，斜边是多少？", "output": {"tool": "calculator", "parameters": {"expression": "sqrt(3^2+4^2)"}}}
+{"input": "请问 1/3 的小数形式是什么？", "output": {"tool": "calculator", "parameters": {"expression": "1/3"}}}
+{"input": "3加5等于几", "output": {"tool": "calculator", "parameters": {"expression": "3+5"}}}
+{"input": "帮我算一下123乘以456", "output": {"tool": "calculator", "parameters": {"expression": "123*456"}}}
+{"input": "计算2的10次方", "output": {"tool": "calculator", "parameters": {"expression": "2^10"}}}
+{"input": "100除以7是多少", "output": {"tool": "calculator", "parameters": {"expression": "100/7"}}}
+{"input": "根号下144", "output": {"tool": "calculator", "parameters": {"expression": "sqrt(144)"}}}
+{"input": "sin30度", "output": {"tool": "calculator", "parameters": {"expression": "sin(30)"}}}
+{"input": "25的平方根", "output": {"tool": "calculator", "parameters": {"expression": "sqrt(25)"}}}
+{"input": "嗯...帮我算个东西，8加9乘以2", "output": {"tool": "calculator", "parameters": {"expression": "8+9*2"}}}
+{"input": "我今天买了3个苹果，每个5元，总共多少钱？", "output": {"tool": "calculator", "parameters": {"expression": "3*5"}}}
+{"input": "从100里减去37再加15", "output": {"tool": "calculator", "parameters": {"expression": "100-37+15"}}}
+{"input": "计算圆的面积，半径是5，π取3.14", "output": {"tool": "calculator", "parameters": {"expression": "3.14*5^2"}}}
+{"input": "12.5% of 80", "output": {"tool": "calculator", "parameters": {"expression": "0.125*80"}}}
+{"input": "2/3加上1/6", "output": {"tool": "calculator", "parameters": {"expression": "2/3+1/6"}}}
+{"input": "log10(1000)", "output": {"tool": "calculator", "parameters": {"expression": "log10(1000)"}}}
+{"input": "我下周要出差，帮我算一下差旅费，每天500元，出差5天总共多少", "output": {"tool": "calculator", "parameters": {"expression": "500*5"}}}
+{"input": "约等于，12345除以99", "output": {"tool": "calculator", "parameters": {"expression": "12345/99"}}}
+{"input": "计算梯形的面积，上底3，下底7，高4，公式(上底+下底)*高/2", "output": {"tool": "calculator", "parameters": {"expression": "(3+7)*4/2"}}}
+{"input": "5的阶乘是多少", "output": {"tool": "calculator", "parameters": {"expression": "5!"}}}
+{"input": "今天温度35摄氏度，转换成华氏度", "output": {"tool": "calculator", "parameters": {"expression": "35*9/5+32"}}}
+{"input": "如果我有200元，每天花15元，能花几天？", "output": {"tool": "calculator", "parameters": {"expression": "200/15"}}}
+{"input": "本金100万，年利率4.5%，一年利息多少钱", "output": {"tool": "calculator", "parameters": {"expression": "1000000*0.045"}}}
+{"input": "27的三次方根", "output": {"tool": "calculator", "parameters": {"expression": "27^(1/3)"}}}
+{"input": "计算一下： (15-3)*4/2", "output": {"tool": "calculator", "parameters": {"expression": "(15-3)*4/2"}}}
+{"input": "a=3,b=4,求a平方加b平方等于多少？", "output": {"tool": "calculator", "parameters": {"expression": "3^2+4^2"}}}
+{"input": "如果一件衣服打8折后是80元，原价多少？", "output": {"tool": "calculator", "parameters": {"expression": "80/0.8"}}}
