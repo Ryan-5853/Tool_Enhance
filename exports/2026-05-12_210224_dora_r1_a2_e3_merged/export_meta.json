@@ -1,0 +1,7 @@
+{
+  "base_model": "/home/ryan/Tool_Enhance/Qwen2.5-0.5B-Instruct",
+  "adapter": "/home/ryan/Tool_Enhance/train/runs/2026-05-12_210224_dora_r1_a2_e3/checkpoints/dora",
+  "merged_from": "LORA",
+  "use_dora": true,
+  "dtype": "float16"
+}

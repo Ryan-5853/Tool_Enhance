@@ -158,3 +158,36 @@ Tool_Enhance/
 - `train/data.py` 和两个评测入口都使用同一套确定性分层切分逻辑，按样本类型和输入长度分桶保持大致平衡
 - 评测默认 `max_length=4096`，与训练配置对齐；如果改小，需要同时看长样本分桶结果
 - 所有历史原始 `summary.json` 结果都不应和新的 `correct_summary.json` 直接对比
+
+## 行为对照 WebUI
+
+仓库内置一个轻量 WebUI，用来直观对比微调前后模型的输出行为。它会把同一个 `system prompt` 和同一个 `user prompt` 同时发送给两个 llama.cpp / OpenAI 兼容后端，并自动标记 JSON 是否合法、输出是否纯净、格式/结构问题数量，以及左右 JSON 的关键差异。
+
+```bash
+# 先分别启动两个 OpenAI 兼容推理后端，例如 llama.cpp server:
+#   http://127.0.0.1:8000/v1
+#   http://127.0.0.1:8001/v1
+
+cd /home/ryan/Tool_Enhance
+.venv/bin/python3 webui/app.py
+```
+
+浏览器打开：
+
+```text
+http://127.0.0.1:7860
+```
+
+可选环境变量：
+
+```bash
+export LLMUI_LEFT_NAME=Base
+export LLMUI_LEFT_BASE_URL=http://127.0.0.1:8000/v1
+export LLMUI_LEFT_MODEL=base
+
+export LLMUI_RIGHT_NAME=Finetuned
+export LLMUI_RIGHT_BASE_URL=http://127.0.0.1:8001/v1
+export LLMUI_RIGHT_MODEL=finetuned
+```
+
+更多说明见 [webui/README.md](webui/README.md)。
